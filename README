@@ -1,0 +1,168 @@
+Big Data ETL & Real-Time Streaming With Docker
+
+This project implements an end-to-end Big Data pipeline using Apache Pig, Hive, Spark (PySpark Streaming), MinIO S3 storage, and MySQL Metastore, deployed through Docker containers.
+
+The workflow processes sales datasets using an ETL pipeline, stores results in Hive tables, and performs real-time streaming analytics using Spark + Streamlit visualization.
+
+📦 1. Environment Setup
+🔹 Start Hadoop + Pig + Hive + Spark Container
+docker pull suhothayan/hadoop-spark-pig-hive:2.9.2
+
+docker run -it -p 50070:50070 -p 8088:8088 -p 8080:8080 \
+suhothayan/hadoop-spark-pig-hive:2.9.2 bash
+
+
+Inside the container:
+
+pig        # Run ETL scripts
+hive       # Create tables / run queries
+pyspark    # Spark interactive / streaming jobs
+
+🔹 MinIO (Object Storage – Runs Separately)
+docker run -p 9000:9000 -p 9001:9001 \
+-e "MINIO_ROOT_USER=admin" \
+-e "MINIO_ROOT_PASSWORD=password" \
+-v ~/minio/data:/data \
+minio/minio server /data --console-address ":9001"
+
+
+📌 Access MinIO dashboard: http://localhost:9001
+
+📌 Upload raw sales files into a MinIO bucket (e.g., sales-bucket)
+
+🔹 MySQL Hive Metastore Configuration
+MySQL Container (Example)
+docker run --name hive-metastore-db -e MYSQL_ROOT_PASSWORD=root \
+-e MYSQL_DATABASE=metastore -e MYSQL_USER=hive -e MYSQL_PASSWORD=hivepassword \
+-p 3306:3306 -d mysql:5.7
+
+
+Hive connects using:
+
+jdbc:mysql://hive-metastore-db:3306/metastore
+username: hive
+password: hivepassword
+
+Add to hive-site.xml
+<property>
+  <name>javax.jdo.option.ConnectionURL</name>
+  <value>jdbc:mysql://hive-metastore-db:3306/metastore</value>
+</property>
+
+<property>
+  <name>javax.jdo.option.ConnectionUserName</name>
+  <value>hive</value>
+</property>
+
+<property>
+  <name>javax.jdo.option.ConnectionPassword</name>
+  <value>hivepassword</value>
+</property>
+
+Launching Hive Metastore
+hive --service metastore &
+
+🔥 2. Data Pipeline Workflow
+graph TD;
+A[Raw Sales Data in MinIO] --> B[ETL using Apache Pig];
+B --> C[Hive Tables + Joins];
+C --> D[Spark Streaming - Real Time];
+D --> E[Live Dashboard on Streamlit];
+
+📂 Architecture Overview
+    MinIO (Raw Data) 
+        ↓
+    Pig ETL
+        ↓
+    Hive Tables (MySQL Metastore)
+        ↓
+    Spark Streaming (Real Time)
+
+
+
+📂 Project Structure
+BigData-Streaming-Project/
+├── configs/
+│   ├── core-site.xml
+│   └── hive-site.xml
+│
+├── Data/
+│   ├── Accounts.xlsx
+│   ├── Produits.xlsx
+│   └── Vente.xlsx
+│
+├── DataSet/
+│   ├── Accounts_uncleaned.avro
+│   ├── Plant_Produits_uncleaned.csv
+│   └── Products_Vente_uncleaned.json
+│
+├── Docker/
+│   └── docker-compose.yml
+│
+├── ParquetConversion/
+│   ├── Accounts_Conversion_Scripts.py
+│   ├── Produit_Conversion_Script.py
+│   └── Vente_Conversion_Scripts.py
+│
+├── PigScripts/
+│   ├── clean_Accounts.pig
+│   ├── clean_fact.pig
+│   └── PigScript_Produits.pig
+│
+├── spark_jobs/
+│   ├── spark_stream_sales.py
+│   └── live_plot_streaming_line.py
+│
+├── sparkpy/                   # additional scripts/tests
+│   └── test.py
+│
+└── README.md
+
+
+
+▶️ Running the Pipeline
+🔸 Run ETL with Pig
+pig scripts/etl_sales.pig
+
+🔸 Create Hive Tables
+hive -f scripts/create_hive_tables.sql
+
+⚡ Real-Time Streaming Execution
+Terminal 1 – Start Spark Streaming Job
+rm -f /tmp/sales_stream.csv
+nohup spark-submit /root/spark_jobs/spark_stream_sales.py > /tmp/spark.log 2>&1 &
+tail -f /tmp/spark.log
+
+Terminal 2 – Run Live Visualization Dashboard
+export LC_ALL=C.UTF-8
+export LANG=C.UTF-8
+streamlit run /root/spark_jobs/live_plot_streaming.py \
+--server.port 8051 --server.address 0.0.0.0 --server.headless true
+
+
+Dashboard will be available at:
+🔗 http://localhost:8051
+
+📽 Demo Video
+[▶ Watch Live Demo](https://your-link-here.com)
+
+
+or show GIF preview:
+
+![Streaming Demo](demo.gif)
+
+🛠 Technologies Used
+Component	Tools
+Storage	MinIO S3
+Processing	Pig, Spark, PySpark
+Warehouse	Hive + MySQL Metastore
+Deployment	Docker
+Visualization	Streamlit
+Filesystem	HDFS
+🚀 Future Enhancements
+
+Kafka real-time ingestion
+
+Airflow automation
+
+Grafana/Superset reporting dashboards

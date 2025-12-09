@@ -1,0 +1,132 @@
+
+
+from pyspark.sql import SparkSession
+from pyspark.sql.functions import col, sum as _sum, count, avg, window
+import matplotlib.pyplot as plt
+import matplotlib.animation as animation
+from datetime import datetime
+import time
+import pandas as pd
+
+# Configuration Spark avec Hive
+park = SparkSession.builder \
+    .appName("ProductsSalesStreaming") \
+    .config("spark.sql.warehouse.dir", "/user/hive/warehouse") \
+    .config("spark.hadoop.fs.s3a.access.key", "minioadmin") \
+    .config("spark.hadoop.fs.s3a.secret.key", "minioadmin") \
+    .config("spark.hadoop.fs.s3a.endpoint", "http://localhost:9000") \
+    .config("spark.hadoop.fs.s3a.path.style.access", "true") \
+    .enableHiveSupport() \
+    .getOrCreate()
+
+# Lire toutes les données de la table Hive
+df = spark.sql("SELECT * FROM products_vente ORDER BY date_time")
+total_rows = df.count()
+print(f"Total rows to stream: {total_rows}")
+
+# Convertir en Pandas pour le streaming simulé
+pdf = df.toPandas()
+
+# Préparation des graphiques
+fig, axes = plt.subplots(2, 2, figsize=(15, 10))
+fig.suptitle('Streaming Analytics - Products Sales', fontsize=16)
+
+# Données accumulées pour les graphiques
+sales_data = {'date': [], 'sales': [], 'quantity': []}
+region_data = {}
+channel_data = {}
+
+def update_graphs(frame_num, row_index):
+    """Mise à jour des graphiques avec nouvelle ligne de données"""
+    
+    if row_index[0] >= len(pdf):
+        return
+    
+    # Récupérer la ligne courante
+    row = pdf.iloc[row_index[0]]
+    
+    # Accumuler les données
+    sales_data['date'].append(row['date_time'])
+    sales_data['sales'].append(row['sales_usd'])
+    sales_data['quantity'].append(row['quantity'])
+    
+    # Données par région
+    region = row['region']
+    if region not in region_data:
+        region_data[region] = 0
+    region_data[region] += row['sales_usd']
+    
+    # Données par canal
+    channel = row['sales_channel']
+    if channel not in channel_data:
+        channel_data[channel] = 0
+    channel_data[channel] += row['sales_usd']
+    
+    # Clear tous les axes
+    for ax in axes.flat:
+        ax.clear()
+    
+    # Graph 1: Sales Over Time
+    axes[0, 0].plot(sales_data['date'], sales_data['sales'], 'b-', linewidth=2)
+    axes[0, 0].set_title(f'Sales Over Time (Row {row_index[0]+1}/{len(pdf)})')
+    axes[0, 0].set_xlabel('Date')
+    axes[0, 0].set_ylabel('Sales (USD)')
+    axes[0, 0].tick_params(axis='x', rotation=45)
+    axes[0, 0].grid(True, alpha=0.3)
+    
+    # Graph 2: Quantity Over Time
+    axes[0, 1].plot(sales_data['date'], sales_data['quantity'], 'g-', linewidth=2)
+    axes[0, 1].set_title('Quantity Sold Over Time')
+    axes[0, 1].set_xlabel('Date')
+    axes[0, 1].set_ylabel('Quantity')
+    axes[0, 1].tick_params(axis='x', rotation=45)
+    axes[0, 1].grid(True, alpha=0.3)
+    
+    # Graph 3: Sales by Region
+    regions = list(region_data.keys())
+    values = list(region_data.values())
+    axes[1, 0].bar(regions, values, color='skyblue', edgecolor='navy')
+    axes[1, 0].set_title('Total Sales by Region')
+    axes[1, 0].set_xlabel('Region')
+    axes[1, 0].set_ylabel('Sales (USD)')
+    axes[1, 0].tick_params(axis='x', rotation=45)
+    
+    # Graph 4: Sales by Channel
+    channels = list(channel_data.keys())
+    ch_values = list(channel_data.values())
+    colors = plt.cm.Pastel1(range(len(channels)))
+    axes[1, 1].pie(ch_values, labels=channels, autopct='%1.1f%%', colors=colors)
+    axes[1, 1].set_title('Sales Distribution by Channel')
+    
+    plt.tight_layout()
+    
+    # Afficher les statistiques dans la console
+    print(f"\n--- Row {row_index[0]+1}/{len(pdf)} ---")
+    print(f"Date: {row['date_time']}")
+    print(f"Product ID: {row['product_id']}")
+    print(f"Sales: ${row['sales_usd']:.2f}")
+    print(f"Quantity: {row['quantity']}")
+    print(f"Region: {row['region']}")
+    print(f"Channel: {row['sales_channel']}")
+    print(f"Total Accumulated Sales: ${sum(sales_data['sales']):.2f}")
+    
+    row_index[0] += 1
+
+# Index courant
+current_row = [0]
+
+# Animation avec intervalle de 5 secondes (5000 ms)
+ani = animation.FuncAnimation(
+    fig, 
+    update_graphs, 
+    fargs=(current_row,),
+    interval=5000,  # 5 secondes entre chaque ligne
+    repeat=False,
+    cache_frame_data=False
+)
+
+plt.show()
+
+# Fermer la session Spark
+spark.stop()
+print("\nStreaming terminé!")

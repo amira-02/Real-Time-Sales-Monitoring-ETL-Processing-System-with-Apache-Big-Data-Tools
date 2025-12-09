@@ -1,0 +1,1206 @@
+Product_Family,Product_Family_Id,Product_Group,Product_Group_id,Product_Name,Product_Name_id,Product_Size,Produt_Type,Notes,Quality_Rating,Season
+Cucurbitaceae,1051.0,Gray's Bur Cucumber,3293.0,Chamaesyce celastroides (Boiss.) Croizat & O. Deg. var. celastroides,2000.0,Small,Landscape,,Low,Summer
+Platanaceae,1138.0,Arizona Sycamore,3658.0,Tetraplasandra waimeae Wawra,2001.0,Medium,Outdoor,,High,Winter
+Scrophulariaceae,1167.0,Little Elephantshead,3876.0,Iris √ónelsonii Randolph,2002.0,Small,Outdoor,,High,Autumn
+Euphorbiaceae,1065.0,'ekoko,3357.0,Acanthus L.,2003.0,Large,Outdoor,,Low,Spring
+Amaranthaceae,1006.0,Philoxerus,3017.0,Aplectrum hyemale (Muhl. ex Willd.) Torr.,2004.0,Medium,Landscape,,Low,Spring
+Asteraceae,1020.0,Greene's Hawkweed,3095.0,Parkia bicolor A. Chev.,2005.0,Medium,Indoor,,Low,Summer
+Thelypteridaceae,1180.0,Resinous Maiden Fern,3913.0,Oryza glaberrima Steud.,2006.0,Small,Landscape,,High,Winter
+Poaceae,1140.0,Mission Grass,3691.0,Agapanthus L'H√©r.,2007.0,,Outdoor,,High,Autumn
+Rosaceae,1160.0,Albertville Hawthorn,3797.0,Agave L.,2008.0,Medium,Indoor,,High,Summer
+Caprifoliaceae,1038.0,Possumhaw,3243.0,Neofuscelia ahtii (Essl.) Essl.,2009.0,Large,Outdoor,,High,Autumn
+Fabaceae,1066.0,Longstalk Clover,3403.0,Scutellaria alabamensis Alexander,2010.0,Large,Landscape,,Low,Summer
+Pertusariaceae,1133.0,Wulfen's Pore Lichen,3647.0,Viola wailenalenae (Rock) Skottsb.,2011.0,,Landscape,,Low,Autumn
+Asteraceae,1020.0,Spotted Joe Pye Weed,3137.0,Crataegus mendosa Beadle,2012.0,Large,Outdoor,,Low,Autumn
+Agavaceae,1003.0,Redflower False Yucca,3013.0,Plantago princeps Cham. & Schltdl.,2013.0,,Indoor,,Medium,Winter
+Poaceae,1140.0,Greenland Alkaligrass,3683.0,Lathyrus vestitus Nutt. ssp. alefeldii (T.G. White) Broich,2014.0,Medium,Outdoor,,Medium,Autumn
+Poaceae,1140.0,Church's Wildrye,3672.0,Draba aleutica Ekman ex Hult√©n,2015.0,Medium,Indoor,,Low,Summer
+Iridaceae,1088.0,Annual Blue-eyed Grass,3482.0,Lomatium caruifolium (Hook. & Arn.) J.M. Coult. & Rose var. denticulatum (Jeps.) Jeps.,2016.0,,Outdoor,,High,Spring
+Verbenaceae,1189.0,Tuberous Vervain,3932.0,Boykinia aconitifolia Nutt.,2017.0,Large,Indoor,,High,Spring
+Fabaceae,1066.0,Utah Sweetvetch,3430.0,Mimulus ringens L. var. colpophilus Fernald,2018.0,Large,Indoor,,Medium,Winter
+Salicaceae,1164.0,Greenscale Willow,3852.0,Astragalus alpinus L. var. alpinus,2019.0,Medium,Indoor,,Medium,Autumn
+Fabaceae,1066.0,Cima Milkvetch,3382.0,Alyssum simplex Rudolphi,2020.0,Medium,Landscape,,Medium,Spring
+Fabaceae,1066.0,Argentine Screwbean,3371.0,Carissa macrocarpa (Eckl.) A. DC.,2021.0,Small,Landscape,,Medium,Winter
+Polypodiaceae,1144.0,Resurrection Fern,3753.0,Leptochloa panicoides (J. Presl) Hitchc.,2022.0,Large,Landscape,,High,Autumn
+Fabaceae,1066.0,Alpine Milkvetch,3368.0,Amblystegium varium (Hedw.) Lindb.,2023.0,Large,Landscape,,Low,Autumn
+Rosaceae,1160.0,Desert Rose,3806.0,Sambucus nigra L. ssp. canadensis (L.) R. Bolli,2024.0,Small,Indoor,,Low,Autumn
+Polygonaceae,1143.0,Reveal's Buckwheat,3745.0,"Phragmites australis (Cav.) Trin. ex Steud. ssp. americanus Saltonst., P.M. Peterson & Soreng",2025.0,Medium,Landscape,,Medium,Winter
+Garryaceae,1070.0,Eggleaf Silktassel,3447.0,Aneilema R. Br.,2026.0,Small,Landscape,,High,Autumn
+Cyperaceae,1053.0,Manyspike Flatsedge,3314.0,Aniba Aubl.,2027.0,Small,Outdoor,,Medium,Winter
+Ophioglossaceae,1124.0,Little Grapefern,3608.0,Sisyrinchium rosulatum E.P. Bicknell,2028.0,Large,Landscape,,Medium,Spring
+Rosaceae,1160.0,Shinyleaf Meadowsweet,3824.0,Eriogonum annuum Nutt.,2029.0,Large,Landscape,,Low,Summer
+Gentianaceae,1071.0,Autumn Dwarf Gentian,3448.0,Lipochaeta remyi A. Gray,2030.0,Large,Outdoor,,Medium,Autumn
+Cyperaceae,1053.0,Sedge,3319.0,Phlox drummondii Hook.,2031.0,Small,Indoor,,High,Spring
+Marattiaceae,1109.0,Smooth Potato Fern,3564.0,Anthracothecium Hampe ex A. Massal.,2032.0,Large,Indoor,,Low,Summer
+Salicaceae,1164.0,Diamondleaf Willow,3850.0,Silene uralensis (Rupr.) Bocquet ssp. attenuata (Farr) McNeill,2033.0,Medium,Landscape,,Low,Summer
+Grimmiaceae,1076.0,Grimmia Dry Rock Moss,3457.0,Astragalus obscurus S. Watson,2034.0,Medium,Landscape,,Medium,Summer
+Grimmiaceae,1076.0,Grimmia Dry Rock Moss,3457.0,Oxytropis arctica R. Br.,2035.0,Small,Outdoor,,Medium,Autumn
+Hydrophyllaceae,1083.0,Tricardia,3476.0,Salix arctica Pall.,2036.0,Medium,Indoor,,High,Autumn
+Grimmiaceae,1076.0,Grimmia Dry Rock Moss,3457.0,Prosopis strombulifera (Lam.) Benth.,2037.0,Medium,Landscape,,Low,Autumn
+Rosaceae,1160.0,Catalina Island Mountain Mahogany,3802.0,Alnus oblongifolia Torr.,2038.0,Large,Indoor,,High,Autumn
+Asteraceae,1020.0,Sneezeweed,3136.0,Myosurus cupulatus S. Watson,2039.0,Small,Landscape,,Low,Spring
+Asteraceae,1020.0,Awapa Fleabane,3059.0,Senecio arizonicus Greene,2040.0,Large,Landscape,,Medium,Winter
+Poaceae,1140.0,Skeletongrass,3710.0,Pleopeltis thyssanolepis (A. Braun ex Klotzsch) Andrews & Windham [excluded],2041.0,Large,Outdoor,,Medium,Summer
+Roccellaceae,1159.0,Reinkella Lichen,3795.0,Platanus wrightii S. Watson,2042.0,Large,Landscape,,Medium,Spring
+Asteraceae,1020.0,Spotted Knapweed,3138.0,Ivesia arizonica (Eastw. ex J.T. Howell) Ertter var. arizonica,2043.0,Small,Indoor,,Medium,Autumn
+Caryophyllaceae,1039.0,Awl-leaf Pearlwort,3246.0,Aphanostephus skirrhobasis (DC.) Trel. var. kidderi (S.F. Blake) B.L. Turner,2044.0,Medium,Landscape,,High,Winter
+Malpighiaceae,1106.0,Azotacaballo,3553.0,Balsamorhiza sagittata (Pursh) Nutt.,2045.0,Large,Indoor,,High,Spring
+Gesneriaceae,1072.0,Windyridge Cyrtandra,3452.0,Arthothelium pruinascens Zahlbr.,2046.0,Small,Indoor,,Low,Autumn
+Onagraceae,1122.0,Wingleaf Primrose-willow,3604.0,Pilea trianthemoides (Sw.) Lindl.,2047.0,,Outdoor,,Low,Winter
+Parmeliaceae,1129.0,Parmelinopsis,3641.0,Fraxinus L.,2048.0,Small,Outdoor,,Low,Winter
+Hydrocharitaceae,1082.0,Nechamandra,3464.0,Linum austriacum L.,2049.0,Large,Outdoor,,Low,Spring
+Gentianaceae,1071.0,Catchfly Prairie Gentian,3449.0,Betula platyphylla Sukaczev var. platyphylla,2050.0,Large,Outdoor,,Medium,Summer
+Polemoniaceae,1141.0,Skypilot,3729.0,Atrichum altecristatum (Renauld & Cardot) Smyth & Smyth,2051.0,Small,Outdoor,,High,Summer
+Icacinaceae,1087.0,Palo De Cana,3480.0,Pisonia brunoniana Endl.,2052.0,Large,Outdoor,,High,Autumn
+Onagraceae,1122.0,Farewell To Spring,3598.0,Cyperus trinervis R. Br.,2053.0,Small,Landscape,,Low,Spring
+Polemoniaceae,1141.0,Phlox,3727.0,Corallorhiza odontorhiza (Willd.) Poir. var. odontorhiza,2054.0,Large,Indoor,,Medium,Spring
+Poaceae,1140.0,Kamanomano,3688.0,Gentianella amarella (L.) B√∂rner,2055.0,Large,Outdoor,,Medium,Autumn
+Hydrophyllaceae,1083.0,Baby Blue Eyes,3467.0,Erigeron awapensis S.L. Welsh,2056.0,Medium,Indoor,,Medium,Autumn
+Dicranaceae,1055.0,Dicranella Moss,3327.0,Sagina subulata (Sw.) C. Presl,2057.0,,Outdoor,,Medium,Spring
+Brassicaceae,1027.0,Newberry's Twinpod,3197.0,Malpighia coccigera L.,2058.0,Large,Outdoor,,Low,Autumn
+Myrtaceae,1117.0,Large-leaf Yellow Teatree,3575.0,Nemophila Nutt.,2059.0,Medium,Outdoor,,High,Autumn
+Rosaceae,1160.0,Toringo Crab,3829.0,Correa backhousiana Hook.,2060.0,Large,Landscape,,High,Autumn
+Asteraceae,1020.0,Eaton's Fleabane,3080.0,Platonia esculenta (Arruda) Rickett & Stafleu,2061.0,Medium,Landscape,,High,Winter
+Lamiaceae,1091.0,Reverchon's False Pennyroyal,3501.0,Paspalum notatum Fluegg√© var. saurae Parodi,2062.0,Small,Indoor,,Low,Autumn
+Dicranaceae,1055.0,Dicranum Moss,3328.0,Paronychia baldwinii (Torr. & A. Gray) Fenzl ex Walp. ssp. baldwinii,2063.0,Small,Indoor,,Medium,Spring
+Lamiaceae,1091.0,Feather River Monardella,3494.0,Eleocharis baldwinii (Torr.) Chapm.,2064.0,Large,Landscape,,Low,Winter
+Chenopodiaceae,1041.0,Valley Saltbush,3267.0,Linaria spartea (L.) Chaz.,2065.0,Medium,Indoor,,Low,Autumn
+Orthotrichaceae,1127.0,Groutiella Moss,3623.0,Trifolium depauperatum Desv. var. amplectens (Torr. & A. Gray) S. Watson,2066.0,Medium,Landscape,,Medium,Spring
+Iridaceae,1088.0,Wild Iris,3484.0,Thelotrema lepadinum (Ach.) Ach.,2067.0,Small,Landscape,,Medium,Spring
+Poaceae,1140.0,Indian Woodoats,3687.0,Quercus √óheterophylla Michx. f. (pro sp.),2068.0,Small,Indoor,,Low,Summer
+Fabaceae,1066.0,Cascade Clover,3380.0,Bartramidula Bruch & Schimp.,2069.0,Large,Outdoor,,High,Summer
+Cucurbitaceae,1051.0,Slender Cyclanthera,3297.0,Bartramiopsis Kindb.,2070.0,Small,Outdoor,,Medium,Winter
+Campanulaceae,1035.0,Tubeflower Bluecup,3235.0,Serjania polyphylla (L.) Radlk.,2071.0,Small,Landscape,,High,Summer
+Grossulariaceae,1077.0,Spreading Gooseberry,3459.0,Rubus exeter L.H. Bailey,2072.0,Small,Landscape,,Low,Winter
+Scrophulariaceae,1167.0,Parrothead Indian Paintbrush,3881.0,Clarkia rostrata W.S. Davis,2073.0,Small,Outdoor,,Medium,Summer
+Cyperaceae,1053.0,Australian Flatsedge,3300.0,Asclepias scaposa Vail,2074.0,Large,Outdoor,,High,Summer
+Asteraceae,1020.0,Prairie False Willow,3116.0,Usnea stuppea (Rasanen) Mot.,2075.0,Small,Indoor,,High,Spring
+Asteraceae,1020.0,Prairie Fleabane,3117.0,Usnea mirabilis Mot.,2076.0,Small,Landscape,,Low,Winter
+Fabaceae,1066.0,Prairie Lespedeza,3413.0,Usnea dimorpha (M√ºll. Arg.) Mot.,2077.0,Large,Indoor,,Low,Summer
+Onagraceae,1122.0,Desert Suncup,3597.0,Kolkwitzia amabilis Graebn.,2078.0,Medium,Landscape,,Medium,Autumn
+Rutaceae,1163.0,Backhous Fuchsia,3843.0,Packera castoreus (S.L. Welsh) Kartesz,2079.0,Small,Outdoor,,Low,Summer
+Rhachitheciaceae,1156.0,Rhachithecium Moss,3789.0,Ichnanthus P. Beauv.,2080.0,Small,Outdoor,,Low,Autumn
+Rosaceae,1160.0,Elegant Cinquefoil,3809.0,Ipomoea tiliacea (Willd.) Choisy,2081.0,Large,,,Low,Summer
+Orchidaceae,1125.0,Guadeloupe Bonnet Orchid,3614.0,Lotus benthamii Greene,2082.0,Small,Indoor,,Low,Summer
+Poaceae,1140.0,Gulf Cockspur Grass,3684.0,Lotus crassifolius (Benth.) Greene var. crassifolius,2083.0,Small,Outdoor,,High,Winter
+Poaceae,1140.0,Gulf Cockspur Grass,3684.0,Lupinus polyphyllus Lindl. ssp. polyphyllus,2084.0,Large,Outdoor,,Medium,Autumn
+Lycopodiaceae,1104.0,Yewleaf Clubmoss,3551.0,Renealmia occidentalis (Sw.) Sweet,2085.0,Small,Outdoor,,High,Spring
+Candelariaceae,1036.0,Eggyolk Lichen,3236.0,Commelina dianthifolia Delile var. dianthifolia,2086.0,,Indoor,,Medium,Spring
+Chenopodiaceae,1041.0,Valley Saltbush,3267.0,Veronica persica Poir.,2087.0,Medium,Outdoor,,Low,Spring
+Pottiaceae,1149.0,Tortula Moss,3765.0,Citrus limetta Risso,2088.0,Large,Indoor,,Medium,Summer
+Chenopodiaceae,1041.0,Fremont's Goosefoot,3264.0,Dioscorea dumetorum (Kunth) Pax,2089.0,Small,Outdoor,,Low,Summer
+Polemoniaceae,1141.0,Downy Phlox,3724.0,Celastrus L.,2090.0,Large,Outdoor,,High,Winter
+Poaceae,1140.0,Rice Barnyardgrass,3707.0,Setaria nigrirostris (Nees) T. Dur. & Schinz,2091.0,Medium,Outdoor,,High,Summer
+Rosaceae,1160.0,Lookout Mountain Blackberry,3816.0,Ballota nigra L. var. alba (L.) Sm.,2092.0,Medium,Outdoor,,Medium,Spring
+Dryopteridaceae,1060.0,Woodfern,3345.0,Avicennia germinans (L.) L.,2093.0,Medium,Outdoor,,High,Spring
+Brassicaceae,1027.0,Globe Yellowcress,3192.0,Diospyros digyna Jacq.,2094.0,Small,Indoor,,Medium,Summer
+Crassulaceae,1049.0,Manystem Liveforever,3289.0,Ocotea foeniculacea Mez,2095.0,Medium,Outdoor,,Low,Autumn
+Araliaceae,1014.0,'ohe Kiko 'ola,3042.0,Thunbergia alata Bojer ex Sims,2096.0,Medium,Indoor,,Medium,Winter
+Clusiaceae,1044.0,Bacury,3276.0,Pterocaulon Elliott,2097.0,Medium,Outdoor,,High,Spring
+Scrophulariaceae,1167.0,Littleleaf Bush Penstemon,3878.0,Isoetes melanospora Engelm.,2098.0,Small,Landscape,,Low,Summer
+Funariaceae,1069.0,Funaria Moss,3446.0,Cystopteris √óillinoensis R.C. Moran,2099.0,Small,Outdoor,,Low,Spring
+Gyalectaceae,1078.0,Dimple Lichen,3460.0,Silene scaposa B.L. Rob. var. scaposa,2100.0,Medium,Outdoor,,High,Winter
+Violaceae,1191.0,Feltleaf Violet,3941.0,Fuirena coerulescens Steud.,2101.0,Small,Indoor,,High,Winter
+Alismataceae,1005.0,Guyanese Arrowhead,3016.0,Baptisia australis (L.) R. Br. var. aberrans (Larisey) M. Mendenhall,2102.0,Medium,Landscape,,Medium,Summer
+Pteridaceae,1151.0,Goldback Fern,3770.0,Vaccinium √ómargarettiae Ashe (pro sp.),2103.0,Small,Outdoor,,High,Spring
+Orchidaceae,1125.0,Hachuela,3615.0,Senna artemisioides (Gaudich. ex DC.) Randell ssp. helmsii (Symon) Randell,2104.0,Medium,Outdoor,,High,Spring
+Poaceae,1140.0,Bahiagrass,3663.0,Solidago uliginosa Nutt. var. linoides (Torr. & A. Gray) Fernald,2105.0,Large,Outdoor,,High,Autumn
+Ranunculaceae,1155.0,Yellow Woodland Anemone,3788.0,Korthalsella remyana v. Tiegh.,2106.0,Small,Outdoor,,Medium,Winter
+Orchidaceae,1125.0,Wullschlaegelia,3621.0,Viola lanceolata L. ssp. lanceolata,2107.0,Large,Indoor,,High,Summer
+Gomphillaceae,1073.0,Tricharia Lichen,3453.0,Salix pedicellaris Pursh,2108.0,Large,Landscape,,High,Summer
+Fabaceae,1066.0,Pentaclethra,3410.0,Opegrapha bonplandii F√©e,2109.0,Large,Indoor,,Low,Winter
+Rosaceae,1160.0,Chamise,3803.0,Borago L.,2110.0,Large,Outdoor,,Low,Spring
+Selaginellaceae,1168.0,Riddell's Spikemoss,3896.0,Dichanthelium boscii (Poir.) Gould & C.A. Clark,2111.0,Large,Landscape,,High,Spring
+Poaceae,1140.0,Slimspike Threeawn,3711.0,Montia bostockii (A.E. Porsild) S.L. Welsh,2112.0,Small,Indoor,,Medium,Spring
+Cistaceae,1042.0,Chisos Mountain Pinweed,3270.0,Brachythecium trachypodium (Brid.) Schimp.,2113.0,Medium,Indoor,,Medium,Winter
+Cactaceae,1032.0,Chisos Mountain Pricklypear,3217.0,Brachythecium campestre (M√ºll. Hal.) Schimp.,2114.0,Medium,Outdoor,,Low,Spring
+Verbenaceae,1189.0,Latin American Mock Vervain,3930.0,Phacelia ramosissima Douglas ex Lehm. var. subglabra M. Peck,2115.0,,Indoor,,Medium,Autumn
+Grossulariaceae,1077.0,Orange Gooseberry,3458.0,Artocarpus altilis (Parkinson) Fosberg,2116.0,Small,Indoor,,High,Summer
+Iridaceae,1088.0,Abbeville Iris,3481.0,Ruellia caerulea Morong,2117.0,Large,Indoor,,Medium,Winter
+Parmeliaceae,1129.0,Louisiana Parmotrema Lichen,3638.0,Stachys latidens Small ex Britton,2118.0,Large,Indoor,,High,Winter
+Orchidaceae,1125.0,Clamshell Orchid,3611.0,Brassica juncea (L.) Czern.,2119.0,Medium,Indoor,,Low,Autumn
+Fabaceae,1066.0,Haematoxylum,3398.0,Lathyrus lanszwertii Kellogg var. brownii (Eastw.) Jeps.,2120.0,Medium,Indoor,,High,Summer
+Polemoniaceae,1141.0,Coral Ipomopsis,3723.0,Bryum violaceum Crundw. & Nyholm,2121.0,Medium,Outdoor,,Low,Autumn
+Cornaceae,1048.0,Redosier Dogwood,3286.0,Plantago coronopus L.,2122.0,Small,Outdoor,,Low,Summer
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Leersia monandra Sw.,2123.0,,Indoor,,High,Autumn
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Setaria adhaerens (Forssk.) Chiov.,2124.0,Large,Landscape,,Low,Autumn
+Pteridaceae,1151.0,Indian's Dream,3771.0,Quercus macrocarpa Michx.,2125.0,Large,Outdoor,,High,Winter
+Araliaceae,1014.0,Palo De Vaca,3044.0,Okenia hypogaea Schltdl. & Cham.,2126.0,Medium,Indoor,,High,Autumn
+Apiaceae,1011.0,Spreading Hedgeparsley,3033.0,Rubus bushii L.H. Bailey,2127.0,Medium,Landscape,,High,Winter
+Iridaceae,1088.0,Annual Blue-eyed Grass,3482.0,Lomatium marginatum (Benth.) J.M. Coult. & Rose var. purpureum Jeps.,2128.0,Small,Landscape,,High,Autumn
+Verrucariaceae,1190.0,Thelidium Lichen,3936.0,Stenaria butterwickiae (Terrell) Terrell,2129.0,Large,Indoor,,Low,Autumn
+Parmeliaceae,1129.0,Fendler's Tuckermannopsis Lichen,3635.0,Carex buxbaumii Wahlenb.,2130.0,Large,Landscape,,Medium,Summer
+Acarosporaceae,1001.0,Cracked Lichen,3008.0,Buxbaumia aphylla Hedw.,2131.0,Medium,Outdoor,,Medium,Autumn
+Acanthaceae,1000.0,Night And Afternoon,3005.0,Bunchosia glandulifera (Jacq.) Kunth,2132.0,Small,Outdoor,,High,Spring
+Fabaceae,1066.0,Michaux's Snoutbean,3405.0,Antitrichia californica Sull.,2133.0,Medium,Indoor,,High,Winter
+Rosaceae,1160.0,Catalina Ironwood,3801.0,Mahonia pinnata (Lag.) Fedde ssp. pinnata,2134.0,Large,Landscape,,Low,Summer
+Lamiaceae,1091.0,Alabama Skullcap,3489.0,Acer negundo L. var. californicum (Torr. & A. Gray) Sarg.,2135.0,Large,Outdoor,,Medium,Autumn
+Chenopodiaceae,1041.0,Pitseed Goosefoot,3265.0,Orobanche californica Cham. & Schltdl. ssp. grandis Heckard,2136.0,Medium,Landscape,,Medium,Autumn
+Caryophyllaceae,1039.0,Baldwin's Nailwort,3247.0,Helianthella californica A. Gray,2137.0,Small,Indoor,,Low,Spring
+Ranunculaceae,1155.0,Eschscholtz's Buttercup,3782.0,Marah fabaceus (Naud.) Naud. ex Greene,2138.0,Small,Landscape,,High,Winter
+Bryaceae,1028.0,Pohlia Moss,3213.0,Eschscholzia californica Cham.,2139.0,Small,Landscape,,High,Winter
+Campanulaceae,1035.0,Jasione,3229.0,Caloncoba Gilg,2140.0,Medium,Landscape,,Medium,Autumn
+Rutaceae,1163.0,Lava Melicope,3845.0,Phacelia calthifolia Brand,2141.0,Medium,Outdoor,,High,Summer
+Cyperaceae,1053.0,Fringed Sedge,3309.0,Dryobalanops C.F. Gaertn.,2142.0,Large,Outdoor,,Medium,Winter
+Cyperaceae,1053.0,Baldwin's Spikerush,3301.0,Solidago altissima L.,2143.0,Large,Outdoor,,High,Spring
+Scrophulariaceae,1167.0,Ballast Toadflax,3864.0,Lactuca canadensis L.,2144.0,Small,Indoor,,Low,Spring
+Physciaceae,1134.0,Diplotomma Lichen,3648.0,Spergularia canadensis (Pers.) G. Don,2145.0,Small,Landscape,,Medium,Summer
+Bryaceae,1028.0,Hagen's Bryum Moss,3210.0,Acacia holosericea A. Cunn. ex G. Don,2146.0,,Outdoor,,Low,Winter
+Scrophulariaceae,1167.0,Elmer's Snapdragon,3870.0,Dudleya candelabrum Rose,2147.0,Small,Landscape,,Medium,Summer
+Fabaceae,1066.0,Manystem Pea,3404.0,Aniba bracteata (Nees) Mez,2148.0,Medium,Outdoor,,Low,Spring
+Scrophulariaceae,1167.0,Fernleaved Pedicularis,3871.0,Carex capitata L. ssp. arctogena (Harry Sm.) Hiitonen,2149.0,Large,Indoor,,High,Autumn
+Malvaceae,1107.0,Yucatan Flymallow,3562.0,Amomum Roxb.,2150.0,Small,Outdoor,,High,Winter
+Fabaceae,1066.0,Balloon Sack Clover,3372.0,Cyclachaena xanthiifolia (Nutt.) Fresen.,2151.0,Medium,Landscape,,High,Autumn
+Verrucariaceae,1190.0,Zahlbruckner's Earth Lichen,3937.0,Kallstroemia pubescens (G. Don) Dandy,2152.0,Medium,Outdoor,,Medium,Spring
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Eustachys paspaloides (Vahl) Lanza & Mattei ssp. caribaea (Spreng.) Nowack,2153.0,Medium,Outdoor,,Low,Spring
+Thelotremataceae,1179.0,Barnacle Lichen,3912.0,Elephantopus carolinianus Raeusch.,2154.0,Small,Outdoor,,Medium,Summer
+Scrophulariaceae,1167.0,Snow Indian Paintbrush,3889.0,Delphinium carolinianum Walter,2155.0,Large,,,High,Summer
+Acanthaceae,1000.0,Acanthus,3000.0,Elytraria caroliniensis (J.F. Gmel.) Pers. var. angustifolia (Fernald) S.F. Blake,2156.0,Small,Indoor,,Medium,Autumn
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Arthraxon P. Beauv.,2157.0,Large,Indoor,,High,Spring
+Anacardiaceae,1008.0,Smooth Sumac,3023.0,Ramalina paludosa B. Moore,2158.0,Medium,Outdoor,,Medium,Summer
+Loasaceae,1101.0,Hairy Blazingstar,3546.0,Trifolium eriocephalum Nutt. ssp. cascadense J.M. Gillett,2159.0,Large,Landscape,,High,Winter
+Ericaceae,1063.0,Stanford's Manzanita,3354.0,Lyonothamnus floribundus A. Gray,2160.0,Large,Indoor,,Low,Spring
+Acanthaceae,1000.0,Starhorn,3007.0,Cercocarpus traskiae Eastw.,2161.0,Small,Indoor,,Low,Winter
+Hydrophyllaceae,1083.0,Kaweah River Phacelia,3470.0,Eustoma exaltatum (L.) Salisb. ex G. Don,2162.0,Large,Indoor,,Medium,Autumn
+Poaceae,1140.0,Prairie Sandreed,3703.0,Usnea cavernosa Tuck.,2163.0,Medium,Indoor,,High,Spring
+Polygonaceae,1143.0,Annual Buckwheat,3736.0,Cymopterus minimus (Mathias) Mathias,2164.0,Medium,Landscape,,Medium,Autumn
+Asteraceae,1020.0,Hairy False Goldenaster,3096.0,Chamaecytisus Link,2165.0,Large,Outdoor,,Medium,Spring
+Liliaceae,1098.0,Starry False Lily Of The Valley,3536.0,Adenostoma fasciculatum Hook. & Arn. var. obtusifolium S. Watson,2166.0,Medium,Landscape,,Low,Summer
+Fagaceae,1067.0,Bartram Oak,3435.0,Anthemis L.,2167.0,Medium,Outdoor,,High,Winter
+Bartramiaceae,1021.0,Bartramidula Moss,3157.0,Erigeron versicolor (Greenm.) G.L. Nesom,2168.0,Large,Landscape,,High,Autumn
+Boraginaceae,1025.0,Showy Stickseed,3178.0,Eriogonum dasyanthemum Torr. & A. Gray,2169.0,Medium,Landscape,,Medium,Winter
+Poaceae,1140.0,Wheatgrass,3717.0,Solanum xanti A. Gray var. xanti,2170.0,Large,Landscape,,High,Spring
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Paspalidium chapmanii (Vasey) Pohl,2171.0,Small,Indoor,,Low,Spring
+Fabaceae,1066.0,Stinking Milkvetch,3424.0,Rosa laevigata Michx.,2172.0,Medium,Landscape,,Low,Winter
+Fagaceae,1067.0,Fernow Oak,3439.0,Carex cherokeensis Schwein.,2173.0,Small,Indoor,,Medium,Spring
+Liliaceae,1098.0,Glossyseed Yellow Star-grass,3522.0,Elatine chilensis A. Gray,2174.0,Small,Outdoor,,Low,Winter
+Polytrichaceae,1145.0,Bartramiopsis Moss,3755.0,Callistephus chinensis (L.) Nees,2175.0,Medium,Indoor,,High,Autumn
+Chenopodiaceae,1041.0,Wheelscale Saltbush,3268.0,Lycium chinense Mill.,2176.0,Large,Indoor,,Low,Spring
+Asteraceae,1020.0,Rattlesnakeroot,3121.0,Pinus massoniana Lamb.,2177.0,Large,Indoor,,Low,Summer
+Polypodiaceae,1144.0,Arizona Scaly Polypody,3752.0,Alocasia cucullata (Lour.) G. Don,2178.0,Small,Landscape,,High,Summer
+Asteraceae,1020.0,Coulter's Brickellbush,3074.0,Canarium album (Lour.) Rausch.,2179.0,Small,Outdoor,,Low,Autumn
+Asteraceae,1020.0,Shrubby Alkaliaster,3130.0,Rumex orthoneurus Rech. f.,2180.0,Small,Outdoor,,Medium,Winter
+Scrophulariaceae,1167.0,Keckiella,3875.0,Gentianella wislizeni (Engelm.) J.M. Gillett,2181.0,,Landscape,,High,Summer
+Asteraceae,1020.0,Woodland Lettuce,3152.0,Glandularia chiricahensis Umber,2182.0,Medium,Landscape,,Low,Spring
+Caryophyllaceae,1039.0,Valley Schiedea,3257.0,Limosella pubiflora Pennell,2183.0,Small,Outdoor,,Low,Winter
+Sapindaceae,1165.0,Basketwood,3853.0,Flyriella parryi (A. Gray) R.M. King & H. Rob.,2184.0,Large,Indoor,,High,Winter
+Viscaceae,1192.0,Dwarf Mistletoe,3947.0,Lechea mensalis Hodgdon,2185.0,Large,Outdoor,,Medium,Summer
+Boraginaceae,1025.0,Cretan Viper's Bugloss,3166.0,Opuntia chisosensis (Anthony) D.J. Ferguson,2186.0,Medium,Landscape,,Medium,Autumn
+Rubiaceae,1161.0,Intermountain Bedstraw,3834.0,Quercus gravesii Sudw.,2187.0,Small,Landscape,,High,Summer
+Lichinaceae,1097.0,Pyrenopsis Lichen,3518.0,Solorina octospora (Arnold) Arnold,2188.0,Small,Indoor,,High,Spring
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Elymus churchii J.J.N. Campb.,2189.0,Large,Landscape,,Medium,Winter
+Cyperaceae,1053.0,Hairy Flatsedge,3310.0,Astragalus cimae M.E. Jones var. cimae,2190.0,Medium,Landscape,,High,Spring
+Brassicaceae,1027.0,Phoenicaulis,3199.0,Prosthechea cochleata (L.) W.E. Higgins var. cochleata,2191.0,Medium,Outdoor,,Medium,Summer
+Asteraceae,1020.0,Garden Cosmos,3088.0,Woodsia √ógracilis (G. Lawson) Butters,2192.0,Large,Indoor,,Low,Spring
+Asteraceae,1020.0,Chamomile,3068.0,Cryptantha elata (Eastw.) Payson,2193.0,Medium,Indoor,,Low,Autumn
+Boraginaceae,1025.0,Forget-me-not,3167.0,Cliftonia Banks ex C.F. Gaertn.,2194.0,Medium,Indoor,,Low,Spring
+Capparaceae,1037.0,Falseteeth,3238.0,Cuscuta epithymum (L.) L.,2195.0,Small,Indoor,,Medium,Autumn
+Asteraceae,1020.0,Western Showy Aster,3148.0,Selaginella selaginoides (L.) P. Beauv. ex Mart. & Schrank,2196.0,Small,Landscape,,Low,Autumn
+Caryophyllaceae,1039.0,Stitchwort,3256.0,Ivesia lycopodioides A. Gray,2197.0,Medium,Landscape,,Medium,Summer
+Euphorbiaceae,1065.0,Variable Sandmat,3365.0,Castilleja affinis Hook. & Arn. ssp. affinis,2198.0,Medium,Landscape,,Low,Summer
+Fabaceae,1066.0,Drew's Silky Lupine,3388.0,Suaeda tampicensis (Standl.) Standl.,2199.0,Small,Landscape,,High,Summer
+Rosaceae,1160.0,Baton Rouge Blackberry,3799.0,Deinandra corymbosa (DC.) B.G. Baldw.,2200.0,Small,,,High,Autumn
+Sterculiaceae,1173.0,Theobroma,3906.0,Coffea L.,2201.0,Large,Indoor,,Low,Winter
+Scrophulariaceae,1167.0,Snowqueen,3890.0,Ranunculus coloradensis (L.D. Benson) L.D. Benson,2202.0,Small,Outdoor,,Low,Summer
+Polemoniaceae,1141.0,Yellow Woollystar,3733.0,Phoradendron macrophyllum (Engelm.) Cockerell ssp. macrophyllum,2203.0,Small,Outdoor,,Medium,Autumn
+Fabaceae,1066.0,Snowy River Wattle,3421.0,Aquilegia L.,2204.0,Large,Indoor,,High,Spring
+Asteraceae,1020.0,Disc Mayweed,3076.0,Stellaria media (L.) Vill. ssp. neglecta (Weihe) Murb.,2205.0,Small,Indoor,,Medium,Summer
+Brassicaceae,1027.0,Alyssum,3186.0,Conardia compacta (M√ºll. Hal.) H. Rob.,2206.0,Medium,Outdoor,,Low,Spring
+Apiaceae,1011.0,Mock Parsley,3031.0,Allium vineale L. ssp. compactum (Thuill.) Coss. & Germ.,2207.0,Medium,Landscape,,Medium,Summer
+Fabaceae,1066.0,Wilson's Milkvetch,3432.0,Astrothelium confusum M√ºll. Arg.,2208.0,Medium,Outdoor,,Low,Autumn
+Poaceae,1140.0,Small Japanese Silver Grass,3713.0,Barbula convoluta Hedw.,2209.0,Medium,Landscape,,Medium,Summer
+Ranunculaceae,1155.0,Oriental Virginsbower,3784.0,Eucalyptus microtheca F. Muell.,2210.0,Medium,Outdoor,,High,Winter
+Nyctaginaceae,1120.0,Hairy Four O'clock,3588.0,Copaifera L.,2211.0,Large,Indoor,,High,Winter
+Brassicaceae,1027.0,Serpentine Bittercress,3202.0,Ipomopsis ramosa Al Schneid. & Bregar,2212.0,Large,Indoor,,Medium,Spring
+Pedaliaceae,1131.0,Desert Unicorn-plant,3645.0,Symphoricarpos orbiculatus Moench,2213.0,Small,Outdoor,,Low,Spring
+Lamiaceae,1091.0,Origanum,3500.0,Corymbia K.D. Hill & L.A.S. Johnson,2214.0,Large,Outdoor,,Medium,Spring
+Fabaceae,1066.0,Derris,3385.0,Capparis corymbosa Lam.,2215.0,Small,Indoor,,Low,Autumn
+Onagraceae,1122.0,Beaked Clarkia,3596.0,Tanacetum balsamita L.,2216.0,Medium,Landscape,,Medium,Summer
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Cottea Kunth,2217.0,Medium,Indoor,,High,Autumn
+Asclepiadaceae,1018.0,Bear Mountain Milkweed,3053.0,Brickellia coulteri A. Gray,2218.0,Small,Outdoor,,Low,Autumn
+Agavaceae,1003.0,Agave,3012.0,Acarospora aeruginosa Hasse,2219.0,Large,Outdoor,,Medium,Autumn
+Brassicaceae,1027.0,Golden Bladderpod,3193.0,Vaccinium crassifolium Andrews ssp. crassifolium,2220.0,Large,,,Medium,Winter
+Asteraceae,1020.0,Changing Fleabane,3069.0,Echium creticum L.,2221.0,Large,Indoor,,High,Winter
+Myrtaceae,1117.0,Shining Gum,3581.0,Polygala penaea L.,2222.0,Small,Indoor,,High,Autumn
+Rubiaceae,1161.0,Fevertree,3833.0,Cyperus tenuis Sw.,2223.0,Medium,Indoor,,High,Summer
+Pleomassariaceae,1139.0,Eopyrenula Lichen,3659.0,Crocynia pyxinoides Nyl.,2224.0,Small,Landscape,,High,Autumn
+Polygonaceae,1143.0,Slender Woolly Buckwheat,3747.0,Porpidia crustulata (Ach.) Hertel & Knoph,2225.0,Small,Outdoor,,Medium,Winter
+Poaceae,1140.0,Wimmera Ryegrass,3719.0,Umbilicaria crustulosa (Ach.) Frey,2226.0,Large,Outdoor,,High,Summer
+Simmondsiaceae,1169.0,Jojoba,3897.0,Laetia procera (Poepp.) Eichl.,2227.0,Medium,Outdoor,,Medium,Winter
+Chenopodiaceae,1041.0,Dysphania,3263.0,Cladonia pachycladodes Vain.,2228.0,Small,Indoor,,Medium,Winter
+Asteraceae,1020.0,Eared Indian Plantain,3079.0,Cladonia humilis (With.) J.R. Laundon,2229.0,Small,Outdoor,,Medium,Spring
+Salicaceae,1164.0,Eared Willow,3851.0,Cladonia gracilis (L.) Willd. ssp. gracilis,2230.0,,Indoor,,Medium,Autumn
+Solorinellaceae,1171.0,Solorinella Lichen,3903.0,Ranunculus sceleratus L. var. multifidus Nutt.,2231.0,Medium,Outdoor,,High,Summer
+Brassicaceae,1027.0,Fewflower Draba,3189.0,Scleria pauciflora Muhl. ex Willd. var. curtissii (Britton) Fairey,2232.0,Medium,Landscape,,Low,Winter
+Fabaceae,1066.0,Piedmont Breadroot,3411.0,Eurystyles Wawra,2233.0,Medium,Indoor,,High,Winter
+Thymelaeaceae,1181.0,Variableleaf False Ohelo,3915.0,Penstemon richardsonii Douglas ex Lindl. var. dentatus (D.D. Keck) Cronquist,2234.0,Medium,Outdoor,,High,Winter
+Hymeneliaceae,1084.0,Rimmed Lichen,3477.0,Dichanthelium dichotomum (L.) Gould var. breve (Hitchc. & Chase) Gould & C.A. Clark,2235.0,Small,Outdoor,,High,Spring
+Asteraceae,1020.0,Golden-yarrow,3091.0,Arctostaphylos tomentosa (Pursh) Lindl. ssp. daciticola P.V. Wells,2236.0,Medium,Landscape,,Medium,Autumn
+Asteraceae,1020.0,Ironweed,3102.0,Quercus dentata Thunb.,2237.0,Medium,,,Medium,Summer
+Parmeliaceae,1129.0,Beard Lichen,3631.0,Chrysanthemum majus (Desf.) Asch.,2238.0,Medium,Indoor,,High,Winter
+Ranunculaceae,1155.0,Cursed Buttercup,3781.0,Campanula glomerata L.,2239.0,Small,Outdoor,,High,Spring
+Asteraceae,1020.0,Hairy Goldenrod,3097.0,Lotus nevadensis (S. Watson) Greene var. davidsonii (Greene) Isely,2240.0,Small,Landscape,,Medium,Summer
+Scrophulariaceae,1167.0,Hairy Indian Paintbrush,3873.0,Derris Lour.,2241.0,Small,Indoor,,Medium,Summer
+Nyctaginaceae,1120.0,Southwestern Ringstem,3590.0,Ceanothus greggii A. Gray,2242.0,Medium,Indoor,,Low,Winter
+Rosaceae,1160.0,Strawberry,3827.0,Rosa stellata Wooton ssp. stellata,2243.0,Large,,,Medium,Summer
+Scrophulariaceae,1167.0,Parry's Beardtongue,3882.0,Camissonia boothii (Douglas ex Lehm.) P.H. Raven ssp. desertorum (Munz) P.H. Raven,2244.0,Medium,Indoor,,High,Winter
+Pyrenulaceae,1153.0,Pyrenocollema Lichen,3774.0,Proboscidea althaeifolia (Benth.) Decne.,2245.0,Medium,Outdoor,,High,Autumn
+Ranunculaceae,1155.0,Vasevine,3786.0,Collinsia callosa Parish,2246.0,Large,,,Low,Spring
+Betulaceae,1023.0,Arizona Alder,3159.0,Alstonia macrophylla Wall. ex G. Don,2247.0,Medium,Outdoor,,High,Winter
+Ditrichaceae,1058.0,Trichodon Moss,3333.0,Salix planifolia Pursh ssp. planifolia,2248.0,Large,Landscape,,High,Autumn
+Pottiaceae,1149.0,Trichostomum Moss,3766.0,Salix planifolia Pursh,2249.0,Large,Outdoor,,Low,Autumn
+Polygonaceae,1143.0,Fowler's Knotweed,3739.0,Dicranella heteromalla (Hedw.) Schimp.,2250.0,Large,Indoor,,Medium,Winter
+Poaceae,1140.0,Foxtail Pricklegrass,3681.0,Dicranum majus Sm.,2251.0,Small,Landscape,,High,Spring
+Orchidaceae,1125.0,Lady's Tresses,3616.0,Gyalecta erythrozona Lettau,2252.0,Small,Outdoor,,Medium,Spring
+Asteraceae,1020.0,Queen-devil Hawkweed,3120.0,Diplotomma penichrum (Tuck.) Szat.,2253.0,Large,Outdoor,,Low,Summer
+Parmeliaceae,1129.0,Beard Lichen,3631.0,Matricaria discoidea DC.,2254.0,Large,Indoor,,Low,Summer
+Liliaceae,1098.0,Striped Barbados Lily,3537.0,Crataegus distincta Kruschke,2255.0,Small,Landscape,,High,Winter
+Oleaceae,1121.0,Privet,3595.0,Parmotrema dominicanum (Vain.) Hale,2256.0,Large,Indoor,,High,Summer
+Dryopteridaceae,1060.0,Onetooth Woodfern,3341.0,Micarea Fr.,2257.0,Medium,Indoor,,Medium,Winter
+Dryopteridaceae,1060.0,Lime Fern,3339.0,Trichomanes punctatum Poir.,2258.0,Large,Landscape,,Medium,Autumn
+Poaceae,1140.0,Hairy Panicgrass,3685.0,Lupinus albifrons Benth. var. douglasii (J. Agardh) C.P. Sm.,2259.0,Large,Indoor,,Low,Autumn
+Caryophyllaceae,1039.0,Hairy Rupturewort,3251.0,Lathyrus japonicus Willd. var. pubescens Hartm.,2260.0,Small,Outdoor,,High,Winter
+Physciaceae,1134.0,Rinodina Lichen,3649.0,Danthonia sericea Nutt.,2261.0,Medium,Landscape,,Low,Autumn
+Saxifragaceae,1166.0,Whiplash Saxifrage,3862.0,Lycium puberulum A. Gray,2262.0,Large,Indoor,,Medium,Autumn
+Cyperaceae,1053.0,Curtiss' Nutrush,3307.0,Lobelia puberula Michx. var. pauciflora Bush,2263.0,Large,Indoor,,Medium,Winter
+Brassicaceae,1027.0,Serpentine Draba,3203.0,Phlox pilosa L.,2264.0,Large,Outdoor,,High,Spring
+Ranunculaceae,1155.0,Yellow Columbine,3787.0,Viola pubescens Aiton,2265.0,Medium,Landscape,,High,Autumn
+Liliaceae,1098.0,Hairy Solomon's Seal,3524.0,Lupinus adsurgens E. Drew var. adsurgens,2266.0,Large,Outdoor,,High,Spring
+Physciaceae,1134.0,Rinodina Lichen,3649.0,Sporobolus R. Br.,2267.0,Medium,Landscape,,High,Summer
+Orchidaceae,1125.0,Adam And Eve,3609.0,Ruellia drushelii Tharp & F.A. Barkley,2268.0,,Landscape,,High,Summer
+Dryopteridaceae,1060.0,Cliff Fern,3336.0,Lesquerella congesta Rollins,2269.0,,Outdoor,,High,Winter
+Poaceae,1140.0,Proso Millet,3704.0,Hypogymnia duplicata (Ach.) Rass.,2270.0,Small,Outdoor,,High,Autumn
+Polygonaceae,1143.0,Garden Rhubarb,3740.0,Elaphoglossum petiolatum (Sw.) Urb. var. dussii (Underw. ex Maxon) Proctor,2271.0,Small,Outdoor,,Medium,Autumn
+Parmeliaceae,1129.0,Beard Lichen,3631.0,Crepis nana Richardson ssp. nana,2272.0,Small,Indoor,,Medium,Summer
+Poaceae,1140.0,Lovegrass Tridens,3690.0,Hedeoma nana (Torr.) Briq. ssp. macrocalyx W.S. Stewart,2273.0,Small,,,Low,Winter
+Scrophulariaceae,1167.0,Littleflower Penstemon,3877.0,Iris pumila L.,2274.0,Small,Landscape,,Low,Summer
+Asteraceae,1020.0,Yellowflower Tarweed,3156.0,Arceuthobium M. Bieb.,2275.0,Large,Outdoor,,Medium,Summer
+Caprifoliaceae,1038.0,Beautybush,3240.0,Senecio fremontii Torr. & A. Gray var. occidentalis A. Gray,2276.0,Small,Landscape,,Low,Winter
+Lichinaceae,1097.0,Hairy Thread Lichen,3517.0,Calliandra humilis Benth. var. humilis,2277.0,,Indoor,,Medium,Spring
+Poaceae,1140.0,Dropseed,3676.0,Dysphania R. Br.,2278.0,Small,Outdoor,,Medium,Spring
+Asteraceae,1020.0,Beaver Mountain Ragwort,3060.0,Parasenecio auriculatus (DC.) J.R. Grant,2279.0,Large,Outdoor,,Low,Autumn
+Rubiaceae,1161.0,Tropical Mexican Clover,3838.0,Salix aurita L.,2280.0,Medium,Landscape,,High,Spring
+Asteraceae,1020.0,White Doll's Daisy,3150.0,Solanum mauritianum Scop.,2281.0,Large,Outdoor,,High,Autumn
+Liliaceae,1098.0,Goldencrest,3523.0,Arctostaphylos glandulosa Eastw. ssp. glaucomollis P.V. Wells,2282.0,Medium,Indoor,,High,Autumn
+Poaceae,1140.0,Bedgrass,3664.0,Erigeron eatonii A. Gray var. eatonii,2283.0,Medium,Landscape,,Medium,Autumn
+Hydrophyllaceae,1083.0,Low Phacelia,3471.0,Galeopsis speciosa Mill.,2284.0,Small,Outdoor,,High,Winter
+Onagraceae,1122.0,Wolf's Evening Primrose,3605.0,Valerianella texana Dyal,2285.0,Small,Indoor,,Medium,Spring
+Dryopteridaceae,1060.0,Striped Twinsorus Fern,3343.0,Rubus moluccanus L. [excluded],2286.0,Medium,Outdoor,,Low,Summer
+Asteraceae,1020.0,Hairy Wedelia,3098.0,Astragalus oophorus S. Watson var. caulescens (M.E. Jones) M.E. Jones,2287.0,Small,Outdoor,,Low,Winter
+Thelenellaceae,1178.0,Julella Lichen,3911.0,Garrya ovata Benth.,2288.0,Small,Outdoor,,Low,Autumn
+Fabaceae,1066.0,Davidson's Bird's-foot Trefoil,3384.0,Candelariella efflorescens R.C. Harris & W.R. Buck,2289.0,Small,Landscape,,Low,Spring
+Scrophulariaceae,1167.0,Sudetic Lousewort,3891.0,Potentilla concinna Richardson var. bicrenata (Rydb.) S.L. Welsh & B.C. Johnst.,2290.0,Small,Indoor,,Medium,Summer
+Rhamnaceae,1157.0,Hairyfruit Chewstick,3791.0,Lupinus elegans Kunth,2291.0,Medium,Indoor,,Medium,Spring
+Asteraceae,1020.0,Koolau Range Beggarticks,3104.0,Graphis elegans (Borrer ex Sm.) Ach.,2292.0,Large,Outdoor,,High,Winter
+Convolvulaceae,1047.0,Bejuco De Puerco,3283.0,Solidago latissimifolia Mill.,2293.0,Small,Outdoor,,Medium,Summer
+Boraginaceae,1025.0,Livermore Stickseed,3171.0,Juncus elliottii Chapm. var. elliottii,2294.0,Medium,Landscape,,Medium,Autumn
+Fabaceae,1066.0,Velvet Leaf Senna,3431.0,Sairocarpus elmeri (Rothm.) D.A. Sutton,2295.0,Large,Landscape,,Low,Summer
+Fabaceae,1066.0,Bentham's Broom,3373.0,Solidago ulmifolia Muhl. ex Willd. var. microphylla A. Gray,2296.0,,Indoor,,Medium,Autumn
+Fabaceae,1066.0,Big Deervetch,3374.0,Solidago ulmifolia Muhl. ex Willd.,2297.0,Large,Landscape,,High,Summer
+Fabaceae,1066.0,Bigleaf Lupine,3375.0,Erigeron engelmannii A. Nelson var. engelmannii,2298.0,Large,Indoor,,Low,Spring
+Asteraceae,1020.0,Resindot Sunflower,3122.0,Eopyrenula R.C. Harris,2299.0,Medium,,,High,Winter
+Poaceae,1140.0,Somerset Hair Grass,3714.0,Ranunculus eschscholtzii Schltdl. var. eschscholtzii,2300.0,Large,Landscape,,High,Winter
+Physciaceae,1134.0,Rinodina Lichen,3649.0,Cynodon aethiopicus W.D. Clayton & Harlan,2301.0,Medium,Indoor,,Low,Autumn
+Asteraceae,1020.0,Hall's Columbiadoria,3099.0,Lupinus luteus L.,2302.0,Medium,Landscape,,Medium,Winter
+Physciaceae,1134.0,Rinodina Lichen,3649.0,Panicum dichotomiflorum Michx. var. puritanorum Svens.,2303.0,Small,Outdoor,,Low,Summer
+Myrtaceae,1117.0,River Bottlebrush,3579.0,Pleuropogon sabinei R. Br.,2304.0,Small,Outdoor,,High,Autumn
+Asteraceae,1020.0,Annual Nehe,3055.0,Tilingia ajanensis Regel & Tiling,2305.0,Large,Landscape,,Low,Winter
+Rhamnaceae,1157.0,Desert Ceanothus,3790.0,Capparis flexuosa (L.) L.,2306.0,Large,Indoor,,Medium,Autumn
+Uncertain Ascomycota Family,1186.0,Arthothelium Lichen,3920.0,Chamaerops L.,2307.0,Large,Landscape,,High,Summer
+Euphorbiaceae,1065.0,Parry's Sandmat,3359.0,Clarkia amoena (Lehm.) A. Nelson & J.F. Macbr. ssp. caurina (Abrams ex Piper) F.H. Lewis & M.E. Lewis,2308.0,Small,Outdoor,,Low,Spring
+Asteraceae,1020.0,Low Rough Aster,3107.0,Monardella stebbinsii Hardham & Bartel,2309.0,Small,Indoor,,High,Spring
+Menyanthaceae,1110.0,Yellow Floatingheart,3565.0,Viola tomentosa M.S. Baker & J.C. Clausen,2310.0,Small,Outdoor,,High,Autumn
+Scrophulariaceae,1167.0,Prostrate Speedwell,3884.0,Tuckermannopsis fendleri (Nyl.) Hale,2311.0,Small,,,Medium,Summer
+Malvaceae,1107.0,Velvetleaf,3557.0,Pedicularis cystopteridifolia Rydb.,2312.0,Small,Landscape,,Low,Winter
+Parmeliaceae,1129.0,Island Cetraria Lichen,3637.0,Quercus √ófernowii Trel.,2313.0,Large,Landscape,,Medium,Winter
+Cyperaceae,1053.0,Thickhead Sedge,3324.0,Pinckneya bracteata (W. Bartram) Raf.,2314.0,Small,Landscape,,Low,Summer
+Boraginaceae,1025.0,Cliffdweller's Cryptantha,3165.0,Draba pauciflora R. Br.,2315.0,Large,Landscape,,Low,Summer
+Zingiberaceae,1194.0,Bijao,3949.0,Helianthus occidentalis Riddell,2316.0,Small,Outdoor,,High,Summer
+Asteraceae,1020.0,Woodland Monolopia,3153.0,Citharexylum √óperkinsii Moldenke,2317.0,Small,Landscape,,Medium,Summer
+Commelinaceae,1046.0,Birdbill Dayflower,3282.0,Calendula arvensis L.,2318.0,Small,Landscape,,High,Winter
+Cyrillaceae,1054.0,Cliftonia,3326.0,Brassica rapa L. var. amplexicaulis Tanaka & Ono,2319.0,Small,Landscape,,High,Autumn
+Scrophulariaceae,1167.0,Birdeye Speedwell,3865.0,Sonchus arvensis L.,2320.0,Large,Indoor,,Low,Spring
+Bryaceae,1028.0,Klinggraeff's Bryum Moss,3211.0,Adenophorus hymenophylloides (Kaulf.) Hook. & Grev.,2321.0,Small,Indoor,,Medium,Winter
+Poaceae,1140.0,Small Fescue,3712.0,Stuckenia filiformis (Pers.) B√∂rner ssp. filiformis,2322.0,Small,Outdoor,,Low,Winter
+Asteraceae,1020.0,Elmleaf Goldenrod,3082.0,Dudleya edulis (Nutt.) Moran,2323.0,,Indoor,,High,Winter
+Liliaceae,1098.0,New Mexican Nodding Onion,3530.0,Huperzia selago (L.) Bernh. ex Schrank & Mart. var. densa Trevis.,2324.0,Medium,Indoor,,Medium,Summer
+Ericaceae,1063.0,Creeping Blueberry,3350.0,Cabomba palaeformis Fassett,2325.0,Large,Landscape,,High,Spring
+Urticaceae,1187.0,Artillery Plant,3923.0,Caryota L.,2326.0,Medium,Outdoor,,Low,Spring
+Rutaceae,1163.0,Bitter Orange,3844.0,Euthamia graminifolia (L.) Nutt. var. graminifolia,2327.0,Large,Outdoor,,Low,Summer
+Asteraceae,1020.0,Hall's Woolly Sunflower,3100.0,Lupinus affinis J. Agardh,2328.0,Small,Indoor,,Low,Winter
+Myrtaceae,1117.0,River Redgum,3580.0,Tripsacum floridanum Porter ex Vasey,2329.0,Medium,Outdoor,,Medium,Spring
+Rosaceae,1160.0,Hansen's Cinquefoil,3810.0,Tephrosia florida (F.G. Dietr.) C.E. Wood,2330.0,Large,Landscape,,High,Autumn
+Asteraceae,1020.0,Fewleaf Sunflower,3084.0,Scleria lithosperma (L.) Sw.,2331.0,Medium,Landscape,,Medium,Winter
+Liliaceae,1098.0,Harvest Brodiaea,3525.0,Astragalus obcordatus Elliott,2332.0,Large,Outdoor,,Medium,Winter
+Rosaceae,1160.0,Arizona Whitefeather,3798.0,Tetraplasandra flynnii Lowry & K.R. Wood,2333.0,Medium,Landscape,,High,Spring
+Polygonaceae,1143.0,Chaparral Buckwheat,3737.0,Myosotis L.,2334.0,Medium,Landscape,,Low,Spring
+Acanthaceae,1000.0,Shrubby Whitevein,3006.0,Polygonum fowleri B.L. Rob. ssp. hudsonianum (S.J. Wolf & McNeill) Costea & Tardif,2335.0,Large,Indoor,,Low,Summer
+Fabaceae,1066.0,Riverbar Bird's-foot Trefoil,3416.0,Crypsis alopecuroides (Piller & Mitterp.) Schrad.,2336.0,Small,Landscape,,Medium,Autumn
+Myrtaceae,1117.0,Smithton Peppermint Gum,3582.0,Adiantum fragile Sw. var. fragile,2337.0,Medium,Landscape,,High,Summer
+Boraginaceae,1025.0,Mojave Popcornflower,3173.0,Fritillaria liliacea Lindl.,2338.0,Large,Outdoor,,Medium,Summer
+Acanthaceae,1000.0,Drushel's Wild Petunia,3004.0,Chenopodium fremontii S. Watson,2339.0,Large,Landscape,,High,Summer
+Verbenaceae,1189.0,Fiddlewood,3929.0,Carex crinita Lam. var. crinita,2340.0,Small,Indoor,,High,Spring
+Cuscutaceae,1052.0,Clover Dodder,3298.0,Thysanocarpus Hook.,2341.0,Large,Landscape,,Medium,Autumn
+Solanaceae,1170.0,Chaparral Nightshade,3898.0,Plagiobothrys fulvus (Hook. & Arn.) I.M. Johnst. var. campestris (Greene) I.M. Johnst.,2342.0,Large,Outdoor,,Medium,Autumn
+Liliaceae,1098.0,Jones' Rainlily,3526.0,Funaria hygrometrica Hedw.,2343.0,Small,Indoor,,Medium,Summer
+Dioscoreaceae,1056.0,Bitter Yam,3331.0,Cosmos bipinnatus Cav.,2344.0,Large,Indoor,,High,Spring
+Asteraceae,1020.0,Shrubland Dubautia,3131.0,Rheum rhabarbarum L.,2345.0,Large,Indoor,,Low,Spring
+Fabaceae,1066.0,Pigeon Bundleflower,3412.0,Pteroglossaspis ecristata (Fernald) Rolfe,2346.0,Medium,Outdoor,,Low,Summer
+Parmeliaceae,1129.0,Michaux's Beard Lichen,3640.0,"Pseudoleskea incurvata (Hedw.) Loeske var. gigantea (E. Lawton) H.A. Crum, Steere & L.E. Anderson",2347.0,Large,Landscape,,High,Autumn
+Poaceae,1140.0,Chapman's Bristlegrass,3671.0,Macromeria D. Don,2348.0,Large,Outdoor,,Medium,Spring
+Campanulaceae,1035.0,Robust Lobelia,3232.0,Gigantochloa Kurz ex Munro,2349.0,Large,,,High,Spring
+Celastraceae,1040.0,Bittersweet,3260.0,Cirsium gilense Wooton & Standl.,2350.0,,Landscape,,Low,Autumn
+Limnanthaceae,1099.0,White Meadowfoam,3542.0,Sphagnum girgensohnii Russow,2351.0,Small,Indoor,,High,Summer
+Boraginaceae,1025.0,Pasture Heliotrope,3176.0,Epilobium glaberrimum Barbey ssp. glaberrimum,2352.0,Medium,Outdoor,,High,Spring
+Arecaceae,1015.0,Fan Palm,3046.0,Cuscuta potosina Schaffn.,2353.0,Small,Landscape,,Medium,Spring
+Selaginellaceae,1168.0,Club Spikemoss,3895.0,Rorippa globosa (Turcz. ex Fisch. & C.A. Mey.) Hayek,2354.0,Medium,Landscape,,Low,Spring
+Myrsinaceae,1116.0,Molokai Colicwood,3572.0,Hypoxis sessilis L.,2355.0,Small,Outdoor,,High,Winter
+Poaceae,1140.0,Black Bristlegrass,3665.0,Tragopogon √óneohybridus Farw.,2356.0,Small,,,Medium,Summer
+Asteraceae,1020.0,Smooth Beggartick,3135.0,Pityrogramma √ómackenneyi W.H. Wagner,2357.0,Large,Landscape,,High,Summer
+Rosaceae,1160.0,Clubmoss Mousetail,3805.0,Lesquerella aurea Wooton,2358.0,Small,Indoor,,Low,Winter
+Lamiaceae,1091.0,Black Horehound,3490.0,Eriophyllum confertiflorum (DC.) A. Gray var. tanacetiflorum (Greene) Jeps.,2359.0,Small,Indoor,,High,Spring
+Annonaceae,1009.0,Monodora,3024.0,Lophiola aurea Ker Gawl.,2360.0,Large,,,Medium,Autumn
+Rosaceae,1160.0,Small Burnet,3826.0,Talinum gooddingii P. Wilson,2361.0,Medium,Indoor,,High,Autumn
+Poaceae,1140.0,Siberian Oatgrass,3709.0,Eriogonum umbellatum Torr. var. goodmanii Reveal,2362.0,Medium,Landscape,,Low,Summer
+Rubiaceae,1161.0,Venus' Pride,3839.0,Gratiola graniticola D. Estes,2363.0,,Outdoor,,Low,Autumn
+Verbenaceae,1189.0,Black Mangrove,3927.0,Perityle cinerea (A. Gray) A. Powell,2364.0,Small,Outdoor,,High,Summer
+Poaceae,1140.0,Ethiopian Dogstooth Grass,3677.0,Sicyos cucumerinus A. Gray,2365.0,Medium,Indoor,,High,Winter
+Gentianaceae,1071.0,Harvestbells,3451.0,Galactia heterophylla A. Gray,2366.0,Small,Outdoor,,Medium,Summer
+Uncertain Ascomycota Family,1186.0,Hassea Lichen,3921.0,Trifolium canescens Willd.,2367.0,Small,Indoor,,High,Spring
+Cyperaceae,1053.0,Serpentine Sedge,3320.0,Phlox griseola Wherry ssp. griseola,2368.0,Medium,Indoor,,Medium,Winter
+Ebenaceae,1061.0,Black Sapote,3346.0,Centaurea scabiosa L.,2369.0,Medium,Landscape,,Medium,Spring
+Parmeliaceae,1129.0,Cavern Beard Lichen,3632.0,Alnus viridis (Chaix) DC.,2370.0,Large,,,Medium,Summer
+Lauraceae,1092.0,Black Sweetwood,3508.0,Chrysogonum virginianum L. var. virginianum,2371.0,,Indoor,,Medium,Winter
+Tiliaceae,1182.0,Luehea,3916.0,Monardella viridis Jeps. ssp. viridis,2372.0,Medium,Outdoor,,High,Winter
+Caprifoliaceae,1038.0,Coralberry,3241.0,Pohlia elongata Hedw. var. greenii (Brid.) Shaw,2373.0,,,,Medium,Spring
+Acanthaceae,1000.0,Blackeyed Susan Vine,3001.0,Hieracium greenei A. Gray,2374.0,Large,Landscape,,Medium,Autumn
+Roccellaceae,1159.0,Roccella Lichen,3796.0,Puccinellia groenlandica T.J. S√∏rensen,2375.0,Small,Landscape,,Low,Summer
+Dryopteridaceae,1060.0,Tryon's Woodsia,3344.0,Salix chlorolepis Fernald,2376.0,Large,Landscape,,High,Autumn
+Rubiaceae,1161.0,Kopa,3835.0,Grimmia torngakiana Brass. & Hedderson,2377.0,Medium,Landscape,,High,Spring
+Cyperaceae,1053.0,Kral's Sedge,3311.0,Grimmia hamulosa Lesq.,2378.0,Small,Outdoor,,Low,Autumn
+Caryophyllaceae,1039.0,La Plata Sandspurry,3252.0,Grimmia elongata Kaulf.,2379.0,Large,Landscape,,Low,Autumn
+Rhizocarpaceae,1158.0,Poeltinula Lichen,3794.0,Groutiella tumidula (Mitt.) Vitt,2380.0,Medium,Landscape,,Low,Autumn
+Cyperaceae,1053.0,Pine Barren Beaksedge,3316.0,Pleurothallis domingensis Cogn.,2381.0,Large,Landscape,,Medium,Winter
+Poaceae,1140.0,Rock Panicgrass,3708.0,Echinochloa crus-pavonis (Kunth) Schult. var. crus-pavonis,2382.0,Small,Landscape,,Low,Spring
+Cyperaceae,1053.0,Rockdwelling Sedge,3318.0,Echinochloa crus-pavonis (Kunth) Schult.,2383.0,Small,Outdoor,,Medium,Winter
+Apiaceae,1011.0,Alkali Desertparsley,3027.0,Sagittaria guayanensis Kunth,2384.0,Small,Indoor,,Medium,Summer
+Cactaceae,1032.0,Pineapple Cactus,3220.0,Pelexia Poit. ex Lindl.,2385.0,Small,Outdoor,,High,Autumn
+Uncertain Ascomycota Family,1186.0,Hassea Lichen,3921.0,Haematoxylum L.,2386.0,Large,Indoor,,High,Winter
+Myrtaceae,1117.0,Corymbia,3574.0,Bryum hagenii Limpr.,2387.0,Small,Indoor,,Low,Autumn
+Brachytheciaceae,1026.0,Nelson's Brachythecium Moss,3184.0,Mentzelia hirsutissima S. Watson,2388.0,Medium,Landscape,,High,Summer
+Asteraceae,1020.0,Blackroot,3061.0,Heterotheca villosa (Pursh) Shinners var. sierrablancensis Semple,2389.0,Medium,Indoor,,Medium,Summer
+Asteraceae,1020.0,Field Marigold,3085.0,Cyperus dentoniae G. Tucker,2390.0,Large,Outdoor,,Medium,Autumn
+Fabaceae,1066.0,Parish's Milkvetch,3408.0,Mirabilis hirsuta (Pursh) MacMill.,2391.0,Medium,Indoor,,High,Winter
+Isoetaceae,1089.0,Blackspore Quillwort,3486.0,Solidago hispida Muhl. ex Willd. var. hispida,2392.0,Small,Landscape,,Medium,Spring
+Verbenaceae,1189.0,Vervain,3933.0,Castilleja tenuis (A. Heller) T.I. Chuang & Heckard,2393.0,Large,Outdoor,,Medium,Summer
+Euphorbiaceae,1065.0,Roemer's Spurge,3361.0,Panicum hirsutum Sw.,2394.0,Small,Landscape,,High,Spring
+Rosaceae,1160.0,Distinct Hawthorn,3807.0,Herniaria hirsuta L. ssp. hirsuta,2395.0,Small,Outdoor,,High,Spring
+Dryopteridaceae,1060.0,Monte Guilarte Hollyfern,3340.0,Polygonatum pubescens (Willd.) Pursh,2396.0,Large,Indoor,,Medium,Spring
+Lecanoraceae,1093.0,Miriquidica Lichen,3512.0,Ephebe hispidula (Ach.) Horwood,2397.0,Medium,Indoor,,Low,Winter
+Isoetaceae,1089.0,Blackspore Quillwort,3486.0,Wedelia acapulcensis Kunth var. hispida (Kunth) Strother,2398.0,Large,Indoor,,Low,Autumn
+Nyctaginaceae,1120.0,Southwestern Ringstem,3590.0,Gouania hillebrandii Oliv. ex Hillebr.,2399.0,Large,Outdoor,,High,Autumn
+Dryopteridaceae,1060.0,Bladderfern,3335.0,Columbiadoria hallii (A. Gray) G.L. Nesom,2400.0,Medium,Landscape,,High,Autumn
+Caryophyllaceae,1039.0,Blue Mountain Catchfly,3248.0,Eriophyllum lanatum (Pursh) Forbes var. hallii Constance,2401.0,Medium,Landscape,,High,Winter
+Polygonaceae,1143.0,Sulphur-flower Buckwheat,3748.0,Potentilla glandulosa Lindl. ssp. hansenii (Greene) D.D. Keck,2402.0,Medium,Landscape,,Medium,Winter
+Poaceae,1140.0,Montezuma Melicgrass,3692.0,Brodiaea elegans Hoover ssp. elegans,2403.0,Large,Indoor,,Low,Spring
+Rosaceae,1160.0,Kellogg's Klamath Plum,3814.0,Gentiana saponaria L. var. latidens House,2404.0,Medium,Landscape,,Medium,Spring
+Malvaceae,1107.0,Winecup,3560.0,Hassea Zahlbr.,2405.0,Medium,Indoor,,Low,Winter
+Polygonaceae,1143.0,Winged Buckwheat,3751.0,Hassea bacillosa (Nyl.) Zahlbr.,2406.0,Medium,,,High,Autumn
+Chenopodiaceae,1041.0,Siberian Saltbush,3266.0,Eriogonum umbellatum Torr. var. hausknechtii (Dammer) M.E. Jones,2407.0,Large,Landscape,,Low,Summer
+Hippocastanaceae,1080.0,Red Buckeye,3462.0,Peperomia latifolia Miq.,2408.0,Small,Indoor,,High,Summer
+Cyperaceae,1053.0,Blue Umbrella-sedge,3302.0,Hieracium √óbrachiatum Bethel. ex DC.,2409.0,Large,Outdoor,,Medium,Summer
+Vitaceae,1193.0,Summer Grape,3948.0,Crataegus √ósimulata Sarg.,2410.0,,Landscape,,Medium,Spring
+Portulacaceae,1147.0,Sunbright,3761.0,Crataegus √óimmanis Ashe (pro sp.),2411.0,Large,Indoor,,Medium,Spring
+Polygonaceae,1143.0,Hausknecht's Buckwheat,3742.0,Trifolium haydenii Porter,2412.0,Large,Landscape,,Medium,Summer
+Saxifragaceae,1166.0,Tufted Alpine Saxifrage,3860.0,Saxifraga nelsoniana D. Don ssp. cascadensis (Calder & Savile) Hult√©n,2413.0,Large,Outdoor,,Medium,Winter
+Cucurbitaceae,1051.0,Luffa,3296.0,Scutellaria ovata Hill ssp. pseudoarguta Epling,2414.0,Small,Outdoor,,Medium,Spring
+Lamiaceae,1091.0,Small Coastal Germander,3503.0,Lewisia cotyledon (S. Watson) B.L. Rob. var. heckneri (Morton) Munz,2415.0,Small,Outdoor,,Low,Spring
+Asteraceae,1020.0,Viper Beggarticks,3144.0,Gratiola L.,2416.0,Large,Indoor,,High,Autumn
+Boraginaceae,1025.0,Siberian Sea Rosemary,3179.0,Eriogonum heermannii Durand & Hilg. var. heermannii,2417.0,Small,Landscape,,High,Autumn
+Liliaceae,1098.0,Wild Tulip,3541.0,Daphnopsis helleriana Urb.,2418.0,Small,Outdoor,,Medium,Winter
+Orchidaceae,1125.0,Giant Orchid,3613.0,Hemidictyum C. Presl,2419.0,Large,Indoor,,Medium,Spring
+Cactaceae,1032.0,Roetter's Hedgehog Cactus,3221.0,Achnatherum hendersonii (Vasey) Barkworth,2420.0,Large,,,Medium,Summer
+Ranunculaceae,1155.0,Arizona Mousetail,3777.0,Vinca herbacea Waldst. & Kit.,2421.0,Medium,Indoor,,High,Winter
+Fabaceae,1066.0,European Yellow Lupine,3392.0,Sicyos herbstii (H. St. John) Telford,2422.0,Small,Indoor,,Low,Autumn
+Nyctaginaceae,1120.0,Winged Four O'clock,3591.0,Heterocyphelium Vain.,2423.0,Large,Outdoor,,Medium,Spring
+Myrtaceae,1117.0,Red Ironbark,3578.0,Piper dilatatum Rich.,2424.0,Medium,Landscape,,Low,Spring
+Hydrophyllaceae,1083.0,Sunloving Phacelia,3475.0,Prunus ilicifolia (Nutt. ex Hook. & Arn.) D. Dietr. ssp. ilicifolia,2425.0,Large,Outdoor,,Low,Autumn
+Valerianaceae,1188.0,Palmer's Cornsalad,3926.0,Homaliadelphus Dix. & P. Varde,2426.0,Small,Indoor,,Medium,Autumn
+Scrophulariaceae,1167.0,Desertmountain Blue Eyed Mary,3869.0,Lonicera √óheckrottii Rehder,2427.0,Medium,Landscape,,Medium,Summer
+Portulacaceae,1147.0,Goodding's Fameflower,3759.0,Arctostaphylos hookeri G. Don,2428.0,Small,Landscape,,High,Autumn
+Cucurbitaceae,1051.0,Lagenaria,3295.0,Hookeria lucens (Hedw.) Sm.,2429.0,,Outdoor,,Medium,Spring
+Orchidaceae,1125.0,Small Prescott Orchid,3619.0,Molendoa hornschuchiana (Hook.) Lindb. ex Limpr.,2430.0,Medium,Landscape,,Low,Spring
+Lauraceae,1092.0,Aniba,3507.0,Anthoceros adscendens Lehm. & Lindenb.,2431.0,Large,Landscape,,High,Summer
+Parmeliaceae,1129.0,Parmotrema Lichen,3642.0,Chionanthus holdridgei (Camp & Monachino) Stearn,2432.0,Large,Landscape,,High,Autumn
+Pterobryaceae,1152.0,Pohl's Pireella Moss,3772.0,Ulota hutchinsiae (Sm.) Hammar var. hutchinsiae,2433.0,Medium,Indoor,,Medium,Spring
+Convolvulaceae,1047.0,Island False Bindweed,3284.0,Quercus √ósmallii Trel.,2434.0,Small,Outdoor,,Low,Autumn
+Convolvulaceae,1047.0,Island False Bindweed,3284.0,Quercus √óschuettei Trel.,2435.0,Medium,Landscape,,Medium,Spring
+Violaceae,1191.0,Isodendrion,3943.0,Quercus √ópalmeriana A. Camus,2436.0,Small,Indoor,,High,Autumn
+Violaceae,1191.0,Isodendrion,3943.0,Quercus √óhowellii Tucker,2437.0,Small,Landscape,,Medium,Spring
+Asteraceae,1020.0,Sweetsultan,3139.0,Rosa √ópalustriformis Rydb. (pro sp.),2438.0,Medium,Indoor,,High,Winter
+Scrophulariaceae,1167.0,Yellow Indian Paintbrush,3894.0,Viola √óbissellii House,2439.0,Large,Outdoor,,Low,Winter
+Apocynaceae,1012.0,Amatungulu,3037.0,Hygrohypnum subeugyrium (Renauld & Cardot) Broth.,2440.0,Medium,Indoor,,Medium,Autumn
+Cyperaceae,1053.0,Limestone Meadow Sedge,3312.0,Hypnum cupressiforme Hedw. var. julaceum Brid.,2441.0,Large,Indoor,,Low,Summer
+Asteraceae,1020.0,Prostrate Tropic Daisy,3118.0,Hypotrachyna densirhizinata (Kurok.) Hale,2442.0,Medium,Landscape,,Medium,Spring
+Piperaceae,1136.0,Hawai'i Peperomia,3652.0,Desmanthus illinoensis (Michx.) MacMill. ex B.L. Rob. & Fernald,2443.0,Large,Indoor,,Medium,Summer
+Fabaceae,1066.0,Rollins' Clover,3417.0,Chasmanthium latifolium (Michx.) Yates,2444.0,Large,Landscape,,Medium,Winter
+Scrophulariaceae,1167.0,Smooth Penstemon,3888.0,Aspidotis densa (Brack.) Lellinger,2445.0,Medium,Indoor,,High,Winter
+Brachytheciaceae,1026.0,Isothecium Moss,3183.0,Quercus wislizeni A. DC. var. wislizeni,2446.0,Large,Landscape,,High,Winter
+Asteraceae,1020.0,Thickleaf Ragwort,3141.0,Galium serpenticum Dempster ssp. puberulum (Piper) Dempster & Ehrend.,2447.0,Large,Indoor,,Medium,Winter
+Fabaceae,1066.0,Blue Wild Indigo,3376.0,Vernonia √óconcinna Gleason (pro sp.),2448.0,Large,Landscape,,Medium,Autumn
+Lobariaceae,1102.0,Pseudocyphellaria Lichen,3547.0,Cetraria islandica (L.) Ach. ssp. crispiformis (Rasanen) Karnefelt,2449.0,Medium,Landscape,,Low,Spring
+Fabaceae,1066.0,Elegant Lupine,3391.0,Calystegia macrostegia (Greene) Brummitt ssp. arida (Greene) Brummitt,2450.0,Medium,Indoor,,High,Spring
+Primulaceae,1150.0,Yellow Loosestrife,3768.0,Isodendrion A. Gray,2451.0,Medium,Outdoor,,Low,Spring
+Fagaceae,1067.0,Chisos Red Oak,3437.0,Isothecium alopecuroides (Dubois) Isov.,2452.0,Medium,Indoor,,Low,Summer
+Asteraceae,1020.0,Hawkweed,3101.0,Chamaecrista glandulosa (L.) Greene var. glandulosa,2453.0,Medium,Landscape,,Medium,Autumn
+Orchidaceae,1125.0,Custard Orchid,3612.0,Jasione L.,2454.0,Medium,Landscape,,Low,Summer
+Hydrocharitaceae,1082.0,Western Waterweed,3466.0,Simmondsia chinensis (Link) C.K. Schneid.,2455.0,Large,Outdoor,,Low,Autumn
+Fabaceae,1066.0,Sonora Lupine,3422.0,Aquilegia jonesii Parry var. jonesii,2456.0,Small,Indoor,,Low,Winter
+Cactaceae,1032.0,Mooncactus,3219.0,Cooperia jonesii Cory,2457.0,Large,,,High,Spring
+Boraginaceae,1025.0,Wild Comfrey,3181.0,Julella vitrispora (Cooke & Harkness) M.E. Barr,2458.0,Small,Indoor,,Medium,Summer
+Asteraceae,1020.0,Rooseveltweed,3123.0,Cenchrus agrimonioides Trin. var. agrimonioides,2459.0,Medium,Indoor,,Medium,Winter
+Asteraceae,1020.0,Leafy Rockdaisy,3106.0,Phacelia egena (Greene ex Brand) Greene ex J.T. Howell,2460.0,Large,Outdoor,,Medium,Summer
+Cistaceae,1042.0,Virginia Pinweed,3272.0,Keckiella Straw,2461.0,Large,Landscape,,High,Winter
+Fabaceae,1066.0,Sweetvetch,3425.0,Prunus subcordata Benth. var. kelloggii Lemmon,2462.0,Small,Indoor,,Low,Autumn
+Ericaceae,1063.0,Blueberry,3349.0,Senecio eremophilus Richardson var. kingii (Rydb.) Greenm.,2463.0,Small,Outdoor,,Medium,Autumn
+Polygalaceae,1142.0,Crevajosa,3734.0,Echinocereus triglochidiatus Engelm.,2464.0,Small,Indoor,,Medium,Spring
+Capparaceae,1037.0,Corymbose Caper,3237.0,Bryum klinggraeffii Schimp.,2465.0,Medium,Indoor,,Low,Spring
+Fabaceae,1066.0,Blunt-leaf Cassia,3377.0,Bidens asymmetrica (Levl.) Sherff,2466.0,Large,Indoor,,High,Autumn
+Polygonaceae,1143.0,Nevada Buckwheat,3744.0,Labordia cyrtandrae (Baill.) H. St. John,2467.0,Large,Outdoor,,Medium,Winter
+Boraginaceae,1025.0,Thicksepal Cryptantha,3180.0,Hedyotis schlechtendahliana Steud. ssp. waimeae (Wawra) W.L. Wagner & Lorence,2468.0,Medium,Indoor,,Low,Spring
+Brassicaceae,1027.0,Field Mustard,3190.0,Carex kraliana Naczi & Bryson,2469.0,Large,Outdoor,,High,Autumn
+Parmeliaceae,1129.0,Dominican Parmotrema Lichen,3633.0,Spergularia platensis (Camb.) Fenzl,2470.0,Large,Outdoor,,Medium,Summer
+Rosaceae,1160.0,Hawthorn,3811.0,Astragalus lackschewitzii Lavin & H. Marriott,2471.0,Small,Outdoor,,High,Winter
+Poaceae,1140.0,Mossgrass,3693.0,Tulipa clusiana DC.,2472.0,Large,Landscape,,Medium,Summer
+Scrophulariaceae,1167.0,Pineland False Foxglove,3883.0,Spiranthes √óitchetuckneensis P.M. Brown,2473.0,Medium,Indoor,,Medium,Summer
+Asteraceae,1020.0,Pineland False Sunflower,3115.0,Schiedeella Schltr.,2474.0,Large,Indoor,,Medium,Spring
+Cistaceae,1042.0,Pineland Pinweed,3271.0,Laelia Lindl.,2475.0,Small,Outdoor,,Low,Summer
+Poaceae,1140.0,Fall Panicgrass,3678.0,Lagenaria Ser.,2476.0,Medium,Outdoor,,Low,Autumn
+Asteraceae,1020.0,Bog Goldenrod,3062.0,Liatris lancifolia (Greene) Kittell,2477.0,Medium,Landscape,,Medium,Summer
+Euphorbiaceae,1065.0,Marble Canyon Spurge,3358.0,Nectandra coriacea (Sw.) Griseb.,2478.0,Large,Outdoor,,Low,Spring
+Rubiaceae,1161.0,Needleleaf Bluet,3837.0,Linum elongatum (Small) Winkl.,2479.0,Medium,Landscape,,Medium,Spring
+Bryaceae,1028.0,Orthodontium Moss,3212.0,Leptospermum morrisonii J. Thomp.,2480.0,Large,Outdoor,,High,Spring
+Asteraceae,1020.0,Woodland Tidytips,3154.0,Glandularia tenera (Spreng.) Cabrera,2481.0,Medium,Outdoor,,Medium,Winter
+Polemoniaceae,1141.0,Towering Jacob's-ladder,3732.0,Melicope reflexa (H. St. John) T.G. Hartley & B.C. Stone,2482.0,Large,Indoor,,Medium,Spring
+Viscaceae,1192.0,Bog Korthal Mistletoe,3945.0,Perityle rupestris (A. Gray) Shinners var. rupestris,2483.0,Large,Indoor,,Low,Winter
+Lamiaceae,1091.0,Mexican Skullcap,3499.0,Lecidea plebeja Nyl.,2484.0,Medium,Outdoor,,Low,Spring
+Scrophulariaceae,1167.0,Maritime Eyebright,3879.0,Lecidella effugiens (Nilson) Knoph & Hertel,2485.0,Small,Outdoor,,Medium,Autumn
+Collemataceae,1045.0,Luzon Jelly Lichen,3279.0,Monarda citriodora Cerv. ex Lag. ssp. austromontana (Epling) Scora,2486.0,Large,Outdoor,,Low,Summer
+Polygonaceae,1143.0,White Mountain Buckwheat,3750.0,Sphagnum lescurii Sull.,2487.0,Small,Indoor,,High,Summer
+Rosaceae,1160.0,Cherokee Rose,3804.0,Cordia lima (Desv.) Roem. & Schult.,2488.0,Large,Indoor,,High,Autumn
+Parmeliaceae,1129.0,Parmotrema Lichen,3642.0,Syringa L.,2489.0,Small,Landscape,,Medium,Summer
+Myrtaceae,1117.0,Mottlecah,3576.0,Liriope Lour.,2490.0,Large,Indoor,,High,Winter
+Leskeaceae,1095.0,Giant Pseudoleskea Moss,3515.0,Cyclopeltis semicordata (Sw.) J. Sm.,2491.0,Medium,Outdoor,,High,Autumn
+Asteraceae,1020.0,Field Sowthistle,3086.0,Carex granularis Muhl. ex Willd.,2492.0,Large,Outdoor,,Medium,Summer
+Pteridaceae,1151.0,Fragile Maidenhair,3769.0,Dicranella lindigiana (Hampe) Mitt.,2493.0,Medium,Outdoor,,High,Spring
+Myristicaceae,1115.0,Virola,3570.0,Pedicularis attollens A. Gray ssp. protogyna Pennell,2494.0,Small,Landscape,,Low,Winter
+Poaceae,1140.0,Petioled Fountaingrass,3701.0,Botrychium simplex E. Hitchc.,2495.0,Small,Landscape,,Medium,Spring
+Polytrichaceae,1145.0,Atrichum Moss,3754.0,Hexastylis arifolia (Michx.) Small var. arifolia,2496.0,Small,Outdoor,,Low,Spring
+Malvaceae,1107.0,Viscid Mallow,3558.0,Penstemon procerus Douglas ex Graham,2497.0,Small,Indoor,,High,Winter
+Arecaceae,1015.0,Syagrus,3049.0,Horkelia fusca Lindl. ssp. pseudocapitata (Rydb. ex Howell) D.D. Keck,2498.0,Small,Indoor,,High,Winter
+Grammitidaceae,1074.0,Filmy Kihifern,3454.0,Scleria oligantha Michx.,2499.0,Medium,Outdoor,,Medium,Spring
+Aizoaceae,1004.0,Vredenberg Ice Plant,3015.0,Penstemon fruticosus (Pursh) Greene var. scouleri (Lindl.) Cronquist,2500.0,Medium,Outdoor,,High,Summer
+Blechnaceae,1024.0,Rooting Chainfern,3163.0,Phalaris minor Retz.,2501.0,Small,Landscape,,High,Spring
+Cyperaceae,1053.0,Cherokee Sedge,3305.0,Hackelia pinetorum (Greene ex A. Gray) I.M. Johnst. var. pinetorum,2502.0,Large,Landscape,,Medium,Summer
+Scrophulariaceae,1167.0,Cutleaf Beardtongue,3868.0,Lobelia √óspeciosa Sweet var. speciosa,2503.0,Large,Landscape,,High,Spring
+Rosaceae,1160.0,Hawthorn,3811.0,Trifolium longipes Nutt. ssp. longipes,2504.0,Small,Landscape,,Medium,Summer
+Aceraceae,1002.0,Sycamore Maple,3011.0,Rubus trux Ashe,2505.0,Large,Outdoor,,High,Autumn
+Fabaceae,1066.0,Psophocarpus,3414.0,Parmotrema louisianae (Hale) Hale,2506.0,Medium,Indoor,,High,Spring
+Liliaceae,1098.0,Rosepink Zephyrlily,3533.0,Tridens eragrostoides (Vasey & Scribn.) Nash,2507.0,Large,Indoor,,Medium,Spring
+Lecideaceae,1094.0,Lecidea Lichen,3514.0,Phacelia humilis Torr. & A. Gray var. humilis,2508.0,Medium,Landscape,,High,Summer
+Violaceae,1191.0,Bog White Violet,3939.0,Eurybia radula (Aiton) G.L. Nesom,2509.0,Large,,,High,Summer
+Arthoniaceae,1017.0,Willey's Dot Lichen,3052.0,Luehea speciosa Willd.,2510.0,Small,Indoor,,High,Autumn
+Poaceae,1140.0,False Semaphoregrass,3679.0,Luffa operculata (L.) Cogn.,2511.0,Large,Indoor,,Low,Winter
+Rosaceae,1160.0,Eelkek,3808.0,Collema furfuraceum (Arnold) Du Rietz var. luzonense (Rasanen) Degel.,2512.0,Small,Outdoor,,High,Winter
+Scrophulariaceae,1167.0,Coast Indian Paintbrush,3867.0,Arabis lyrata L.,2513.0,Small,,,Low,Summer
+Chenopodiaceae,1041.0,Coastal Seepweed,3262.0,Rorippa curvisiliqua (Hook.) Besser ex Britton var. lyrata (Nutt.) M. Peck ex C.L. Hitchc.,2514.0,Large,Outdoor,,Medium,Spring
+Euphorbiaceae,1065.0,Poinsettia,3360.0,Macleaya R. Br.,2515.0,Medium,Indoor,,Medium,Winter
+Amblystegiaceae,1007.0,Amblystegium Moss,3019.0,Calliergon macounii Karcz. Iixo,2516.0,Large,Outdoor,,Medium,Winter
+Cladoniaceae,1043.0,Cup Lichen,3273.0,Acicarpha tribuloides Juss.,2517.0,Medium,Landscape,,High,Winter
+Oleaceae,1121.0,Ash,3592.0,Calyptronoma Griseb.,2518.0,Small,Indoor,,Low,Autumn
+Rubiaceae,1161.0,Yunnan Luculia,3841.0,Curcuma amada Roxb.,2519.0,Small,Outdoor,,Low,Winter
+Elatinaceae,1062.0,Chilean Waterwort,3347.0,Lithospermum multiflorum Torr. ex A. Gray,2520.0,Medium,Indoor,,Low,Summer
+Potamogetonaceae,1148.0,Fineleaf Pondweed,3762.0,Cyperus polystachyos Rottb. var. miser K√ºk.,2521.0,Small,Indoor,,High,Winter
+Asteraceae,1020.0,Elmleaf Goldenrod,3082.0,Dudleya multicaulis (Rose) Moran,2522.0,Large,Outdoor,,Medium,Summer
+Fabaceae,1066.0,Hayden's Clover,3399.0,Lathyrus polymorphus Nutt. ssp. polymorphus var. hapemanii (A. Nelson) C.L. Hitchc.,2523.0,Medium,Landscape,,High,Autumn
+Fabaceae,1066.0,Gray's Milkpea,3396.0,Euphorbia aaron-rossii A.H. Holmgren & N.H. Holmgren,2524.0,Large,Indoor,,High,Spring
+Arecaceae,1015.0,Wai'oli Valley Pritchardia,3050.0,Euphrasia tetraquetra (Br√©biss.) Arrond.,2525.0,Small,Outdoor,,High,Winter
+Asteraceae,1020.0,Oregon False Goldenaster,3111.0,Ardisia Sw.,2526.0,Small,Outdoor,,Low,Winter
+Poaceae,1140.0,Cypress Panicgrass,3674.0,Downingia concolor Greene var. tricolor (Greene) Jeps.,2527.0,,Outdoor,,Low,Spring
+Passifloraceae,1130.0,Red Passion-flower,3644.0,Peperomia maxonii C. DC.,2528.0,Large,Indoor,,High,Autumn
+Solanaceae,1170.0,Puerto Rico Raintree,3902.0,Melanelia olivacea (L.) Eassl.,2529.0,Large,Indoor,,Medium,Summer
+Polygonaceae,1143.0,Waldo Buckwheat,3749.0,Penstemon davidsonii Greene var. menziesii (D.D. Keck) Cronquist,2530.0,Large,Landscape,,High,Winter
+Asteraceae,1020.0,Coastal Tarweed,3072.0,Descurainia pinnata (Walter) Britton ssp. menziesii (DC.) Detling,2531.0,Medium,Outdoor,,Low,Autumn
+Onagraceae,1122.0,Redspot Clarkia,3601.0,Plantago australis Lam. ssp. hirtella (Kunth) Rahn,2532.0,Large,Landscape,,Low,Autumn
+Brassicaceae,1027.0,Lyrate Rockcress,3194.0,Salvia longistyla Benth.,2533.0,Medium,Landscape,,High,Winter
+Brassicaceae,1027.0,Lyrateleaf Yellowcress,3195.0,Scutellaria potosina Brandegee ssp. platyphylla Epling,2534.0,Small,,,High,Autumn
+Lythraceae,1105.0,Pukamole,3552.0,Usnea michauxii I. Tav.,2535.0,,Landscape,,High,Spring
+Saxifragaceae,1166.0,Heartleaf Saxifrage,3855.0,Rhynchosia michauxii Vail,2536.0,Large,Indoor,,Medium,Spring
+Myrsinaceae,1116.0,Marlberry,3571.0,Miriquidica leucophaea (Fl√∂rke ex Rabenh.) Hertel & Rambold,2537.0,Medium,Outdoor,,Medium,Autumn
+Campanulaceae,1035.0,Maroonspot Calicoflower,3231.0,Miriquidica Hertel & Rambold,2538.0,Small,Indoor,,High,Autumn
+Physciaceae,1134.0,Rosette Lichen,3650.0,Pennisetum polystachion (L.) Schult.,2539.0,Medium,Landscape,,Medium,Summer
+Polemoniaceae,1141.0,Annual Phlox,3722.0,Apiastrum angustifolium Nutt.,2540.0,Large,Indoor,,High,Winter
+Asteraceae,1020.0,China Aster,3070.0,Plagiobothrys jonesii A. Gray,2541.0,Large,Outdoor,,Medium,Winter
+Crassulaceae,1049.0,Oregon Stonecrop,3290.0,Myrsine pukooensis (Levl.) Hosaka,2542.0,Large,Landscape,,Medium,Spring
+Poaceae,1140.0,American Common Reed,3662.0,Monodora Dunal,2543.0,Small,,,High,Spring
+Boraginaceae,1025.0,Giant-trumpets,3169.0,Polystichum calderonense Proctor,2544.0,Medium,Indoor,,Low,Winter
+Brassicaceae,1027.0,Rough Draba,3201.0,Melica montezumae Piper,2545.0,Large,Indoor,,High,Summer
+Cyperaceae,1053.0,Crevice Flatsedge,3306.0,Harrisia martinii (Labour.) Britton,2546.0,Medium,Indoor,,High,Spring
+Rosaceae,1160.0,Roughfruit Berry,3822.0,Coleanthus Seidel,2547.0,Large,Landscape,,Low,Winter
+Liliaceae,1098.0,Osceola's Plume,3531.0,Eucalyptus macrocarpa Hook.,2548.0,Small,Indoor,,High,Spring
+Lamiaceae,1091.0,Heartleaf Skullcap,3496.0,Erythrina poeppigiana (Walp.) O.F. Cook,2549.0,Small,Outdoor,,Low,Autumn
+Hydrocharitaceae,1082.0,Ottelia,3465.0,Calyptranthes Sw.,2550.0,Medium,Indoor,,Low,Summer
+Asteraceae,1020.0,Roughleaf Coneflower,3124.0,Eragrostis lugens Nees,2551.0,Large,Outdoor,,Low,Summer
+Micareaceae,1111.0,Dot Lichen,3566.0,Cerastium terrae-novae Fernald & Wiegand,2552.0,Small,Outdoor,,Low,Winter
+Lamiaceae,1091.0,Spearmint,3505.0,Ceanothus gloriosus J.T. Howell var. porrectus J.T. Howell,2553.0,Small,Outdoor,,Low,Summer
+Saxifragaceae,1166.0,Roundleaf Alumroot,3856.0,Muhlenbergia Schreb.,2554.0,Large,Outdoor,,Low,Summer
+Fabaceae,1066.0,Mountain Immortelle,3406.0,Muilla S. Watson ex Benth.,2555.0,Small,Outdoor,,High,Spring
+Boraginaceae,1025.0,Roundleaf Stoneseed,3177.0,Festuca scabra Vahl,2556.0,Small,Outdoor,,High,Spring
+Lamiaceae,1091.0,Thistle Sage,3506.0,Galium munzii Hilend & J.T. Howell,2557.0,Medium,Landscape,,Low,Winter
+Symplocaceae,1174.0,Nispero Cimarron,3907.0,Abelmoschus moschatus Medik.,2558.0,Small,Indoor,,Low,Winter
+Teloschistaceae,1176.0,Orange Lichen,3909.0,Mycoporum pycnocarpoides M√ºll. Arg.,2559.0,Medium,Outdoor,,Low,Summer
+Crassulaceae,1049.0,Fingertips,3288.0,Carex nudata W. Boott,2560.0,Small,Outdoor,,Medium,Winter
+Fabaceae,1066.0,Wilson's Milkvetch,3432.0,Typha angustifolia L.,2561.0,Medium,Indoor,,High,Spring
+Salicaceae,1164.0,Bog Willow,3849.0,Chrysopsis linearifolia Semple ssp. linearifolia,2562.0,Small,Landscape,,Medium,Summer
+Asteraceae,1020.0,Lanceleaf Blazing Star,3105.0,Nechamandra alternifolia (Roxb.) Thw.,2563.0,Small,Indoor,,Medium,Autumn
+Saxifragaceae,1166.0,Threeparted Miterwort,3859.0,Houstonia acerosa (A. Gray) A. Gray ex Benth. & Hook. f.,2564.0,Small,Indoor,,Low,Autumn
+Liliaceae,1098.0,Sexton Mountain Mariposa Lily,3535.0,Navarretia intertexta (Benth.) Hook. ssp. intertexta,2565.0,,Outdoor,,Medium,Autumn
+Peltigeraceae,1132.0,Chocolate Chip Lichen,3646.0,Brachythecium nelsonii Grout,2566.0,Large,Indoor,,Low,Spring
+Apiaceae,1011.0,Cedar Breaks Springparsley,3029.0,Woodwardia areolata (L.) T. Moore,2567.0,Small,Outdoor,,Low,Spring
+Campanulaceae,1035.0,Sierra Calicoflower,3234.0,Eriogonum deflexum Torr. var. nevadense Reveal,2568.0,Small,Outdoor,,High,Autumn
+Myrtaceae,1117.0,Mountainbay,3577.0,Allium cernuum Roth var. neomexicanum (Rydb.) J.F. Macbr.,2569.0,Large,Indoor,,Low,Spring
+Asteraceae,1020.0,Pasture Knapweed,3114.0,Gaura neomexicana Wooton ssp. neomexicana,2570.0,Small,Outdoor,,High,Summer
+Poaceae,1140.0,Patterson's Bluegrass,3700.0,Gaura neomexicana Wooton,2571.0,Medium,Landscape,,Low,Spring
+Saxifragaceae,1166.0,Tall Alumroot,3858.0,Rubus obsessus L.H. Bailey,2572.0,Medium,Indoor,,High,Autumn
+Rubiaceae,1161.0,Coffee,3832.0,Physaria newberryi A. Gray var. newberryi,2573.0,Large,Indoor,,Medium,Autumn
+Fabaceae,1066.0,African Locust-bean,3366.0,Pseuderanthemum variabile (R. Br.) Radlk.,2574.0,Medium,Indoor,,High,Autumn
+Apocynaceae,1012.0,White Rubber Vine,3040.0,Symplocos lanata Krug & Urb.,2575.0,Medium,Outdoor,,Low,Spring
+Annonaceae,1009.0,Royal False Pawpaw,3025.0,Festuca subverticillata (Pers.) Alexeev,2576.0,Large,Indoor,,Low,Winter
+Ranunculaceae,1155.0,Royal Knight's-spur,3785.0,Zizania palustris L. var. interior (Fassett) Dore,2577.0,Medium,Landscape,,Medium,Winter
+Lecanoraceae,1093.0,Lecidella Lichen,3511.0,Phacelia formosula Osterh.,2578.0,Large,Indoor,,Medium,Summer
+Portulacaceae,1147.0,Heckner's Lewisia,3760.0,Acacia notabilis F. Muell.,2579.0,Small,Outdoor,,Low,Spring
+Fabaceae,1066.0,Jamaican Broom,3401.0,Quercus texana Buckley,2580.0,Large,Landscape,,Low,Summer
+Onagraceae,1122.0,Tall Annual Willowherb,3603.0,Crataegus okennonii Phipps,2581.0,Large,Landscape,,Medium,Spring
+Opegraphaceae,1123.0,Bonpland's Scribble Lichen,3606.0,Packera quercetorum (Greene) C. Jeffrey,2582.0,Medium,Outdoor,,High,Spring
+Tamaricaceae,1175.0,Tamarisk,3908.0,Rubus mundus L.H. Bailey,2583.0,Medium,Indoor,,Medium,Winter
+Ranunculaceae,1155.0,Jones' Columbine,3783.0,Oncoba Forssk.,2584.0,Small,Landscape,,Medium,Summer
+Boraginaceae,1025.0,Borage,3164.0,Erigeron uniflorus L. ssp. eriocephalus (J. Vahl) Cronquist,2585.0,Large,Indoor,,Low,Winter
+Poaceae,1140.0,Gigantochloa,3682.0,Dryopteris unidentata (Hook. & Arn.) C. Chr.,2586.0,Large,Outdoor,,Low,Spring
+Solanaceae,1170.0,Chinese Desert-thorn,3899.0,Onosma echioides L.,2587.0,Large,Indoor,,Low,Autumn
+Fabaceae,1066.0,Lackschewitz's Milkvetch,3402.0,Ribes pinetorum Greene,2588.0,Medium,,,Low,Autumn
+Juncaceae,1090.0,Whiteroot Rush,3488.0,Caloplaca tiroliensis Zahlbr.,2589.0,Large,Landscape,,Low,Summer
+Malvaceae,1107.0,Whitestem Globemallow,3559.0,Caloplaca fraudans (Th. Fr.) H. Olivier,2590.0,Medium,Landscape,,High,Summer
+Poaceae,1140.0,Bosc's Panicgrass,3666.0,Heterotheca oregona (Nutt.) Shinners var. oregona,2591.0,Large,Outdoor,,Low,Winter
+Asteraceae,1020.0,Engelmann's Fleabane,3083.0,Sedum oreganum Nutt. ssp. tenue R.T. Clausen,2592.0,Small,Indoor,,Medium,Spring
+Caliciaceae,1033.0,Soot Lichen,3225.0,Clematis orientalis L.,2593.0,Medium,Outdoor,,Low,Autumn
+Papaveraceae,1128.0,Macleaya,3626.0,Origanum L.,2594.0,Medium,Outdoor,,Low,Summer
+Asteraceae,1020.0,Costmary,3073.0,Orthodontium pellucens (Hook.) Bruch & Schimp.,2595.0,Small,Indoor,,Medium,Winter
+Poaceae,1140.0,Mourning Lovegrass,3694.0,Zigadenus densus (Desr.) Fernald,2596.0,Small,Outdoor,,Low,Summer
+Lauraceae,1092.0,Lancewood,3510.0,Ottelia Pers.,2597.0,Small,Outdoor,,High,Winter
+Portulacaceae,1147.0,Bostock's Minerslettuce,3758.0,Arnoglossum ovatum (Walter) H. Rob.,2598.0,Large,Outdoor,,Low,Autumn
+Brachytheciaceae,1026.0,Brachythecium Moss,3182.0,Leucanthemum vulgare Lam.,2599.0,Small,Landscape,,Low,Autumn
+Pyrenulaceae,1153.0,Anthracothecium Lichen,3773.0,Sanicula crassicaulis Poepp. ex DC. var. tripartita (Suksd.) H. Wolff,2600.0,Large,Landscape,,High,Summer
+Asteraceae,1020.0,Gila Thistle,3089.0,Ctenitis squamigera (Hook. & Arn.) Copeland,2601.0,Small,Landscape,,Low,Summer
+Solanaceae,1170.0,Earleaf Nightshade,3901.0,Cladina portentosa (Dufour) Follmann ssp. pacifica (Ahti) Ahti,2602.0,Medium,Outdoor,,High,Summer
+Polemoniaceae,1141.0,Needleleaf Navarretia,3726.0,Linum bienne Mill.,2603.0,Medium,,,Medium,Winter
+Malvaceae,1107.0,Wood's Hau Kuahiwi,3561.0,Valerianella palmeri Dyal,2604.0,Small,Landscape,,Medium,Summer
+Fabaceae,1066.0,Royal Snoutbean,3418.0,Setaria palmifolia (J. Koenig) Stapf,2605.0,Large,Outdoor,,Low,Spring
+Dicranaceae,1055.0,Lindig's Dicranella Moss,3329.0,Mappia racemosa Jacq.,2606.0,Large,Outdoor,,Medium,Summer
+Asteraceae,1020.0,Arkansas Dozedaisy,3057.0,Dendropanax laurifolius (Marchal ex Urb.) R.C. Schneid.,2607.0,Medium,,,Medium,Summer
+Scrophulariaceae,1167.0,Hedgehyssop,3874.0,Astragalus douglasii (Torr. & A. Gray) A. Gray var. douglasii,2608.0,Large,Indoor,,Low,Spring
+Pinaceae,1135.0,Chinese Red Pine,3651.0,Plagiobothrys parishii I.M. Johnst.,2609.0,Large,Outdoor,,High,Autumn
+Ranunculaceae,1155.0,Colorado Buttercup,3779.0,Arabis fernaldiana Rollins var. fernaldiana,2610.0,Small,Outdoor,,Medium,Autumn
+Poaceae,1140.0,Pumpelly's Brome,3705.0,Parmelinopsis spumosa (Asah.) Elix & Hale,2611.0,Small,Outdoor,,Medium,Autumn
+Parmeliaceae,1129.0,Punctelia,3643.0,Parmelinopsis Elix & Hale,2612.0,Small,Outdoor,,Medium,Autumn
+Parmeliaceae,1129.0,Punctelia,3643.0,Parmotrema ultralucens (Krog) Hale,2613.0,Large,Indoor,,Low,Winter
+Scrophulariaceae,1167.0,Purdy's Penstemon,3885.0,Parmotrema internexum (Nyl.) Hale,2614.0,Medium,Landscape,,High,Summer
+Brassicaceae,1027.0,Purple Mistress,3200.0,Parmotrema endosulphureum (Hillm.) Hale,2615.0,Medium,Outdoor,,Low,Summer
+Asteraceae,1020.0,Walter's Aster,3145.0,Castilleja pilosa (S. Watson) Rydb.,2616.0,Medium,Outdoor,,Low,Summer
+Cyperaceae,1053.0,Walter's Sedge,3325.0,Penstemon parryi (A. Gray) A. Gray,2617.0,Small,Outdoor,,Medium,Winter
+Fabaceae,1066.0,Graying Clover,3397.0,Chamaesyce parryi (Engelm.) Rydb.,2618.0,Large,Landscape,,Medium,Winter
+Burseraceae,1029.0,Chinese White Olive,3214.0,Heliotropium tenellum (Nutt.) Torr.,2619.0,Small,Landscape,,High,Autumn
+Brachytheciaceae,1026.0,Brachythecium Moss,3182.0,Centaurea bovina Velen.,2620.0,Medium,Outdoor,,High,Summer
+Rutaceae,1163.0,Rue,3847.0,Poa abbreviata R. Br. ssp. pattersonii (Vasey) √Å. L√∂ve & D. L√∂ve & Kapoor,2621.0,,Indoor,,High,Autumn
+Rosaceae,1160.0,Tampa Blackberry,3828.0,Prunus persica (L.) Batsch,2622.0,Medium,Landscape,,High,Summer
+Polygonaceae,1143.0,Heermann's Buckwheat,3743.0,Trifolium polymorphum Poir.,2623.0,Large,Outdoor,,High,Winter
+Hymenophyllaceae,1085.0,Dotted Bristle Fern,3478.0,Silene tayloriae (B.L. Rob.) Hult√©n,2624.0,Medium,Outdoor,,Low,Summer
+Onagraceae,1122.0,New Mexico Beeblossom,3600.0,"Lycopodium hickeyi W.H. Wagner, Beitel & Moran",2625.0,Medium,Landscape,,Medium,Autumn
+Chenopodiaceae,1041.0,Winterfat,3269.0,Parietaria pensylvanica Muhl. ex Willd.,2626.0,Medium,Outdoor,,High,Spring
+Thymelaeaceae,1181.0,Heller's Cieneguillo,3914.0,Pentaclethra Benth.,2627.0,Small,Landscape,,Low,Summer
+Asteraceae,1020.0,Sneezeweed,3136.0,Ramalina peruviana Ach.,2628.0,Large,Landscape,,Low,Winter
+Aspleniaceae,1019.0,Ruffled Spleenwort,3054.0,Pennisetum petiolare (Hochst.) Chiov.,2629.0,Small,Outdoor,,High,Autumn
+Saxifragaceae,1166.0,Allegheny Brookfoam,3854.0,Philoxerus portulacoides A. St. Hil.,2630.0,Small,Landscape,,High,Summer
+Asteraceae,1020.0,Shadowy Goldenrod,3129.0,Phlox L.,2631.0,Medium,,,Low,Spring
+Viscaceae,1192.0,Colorado Desert Mistletoe,3946.0,Phoenicaulis Nutt.,2632.0,Small,Landscape,,Low,Winter
+Dryopteridaceae,1060.0,Hemidictyum,3338.0,"Pediomelum piedmontanum J.R. Allison, M.W. Morris & A.N. Egan",2633.0,Small,Landscape,,High,Summer
+Poaceae,1140.0,Henderson's Needlegrass,3686.0,Desmanthus pernambucanus (L.) Thell.,2634.0,Small,Landscape,,Medium,Winter
+Lycopodiaceae,1104.0,Fir Clubmoss,3549.0,Rhynchospora pineticola C.B. Clarke,2635.0,Medium,Outdoor,,Medium,Spring
+Crocyniaceae,1050.0,Crocynia Lichen,3291.0,Coryphantha sulcata (Engelm.) Britton & Rose,2636.0,,,,Low,Autumn
+Asteraceae,1020.0,Ward's False Goldenweed,3146.0,Agalinis divaricata (Chapm.) Pennell,2637.0,Small,Outdoor,,Medium,Summer
+Hydrophyllaceae,1083.0,Branching Phacelia,3468.0,Phoebanthus tenuifolius (Torr. & A. Gray) S.F. Blake,2638.0,Medium,Landscape,,Medium,Summer
+Asteraceae,1020.0,Dwarf Mountain Ragwort,3078.0,Lechea sessiliflora Raf.,2639.0,Small,Indoor,,Medium,Spring
+Boraginaceae,1025.0,Onosma,3174.0,Monotropa hypopitys L.,2640.0,Small,Indoor,,High,Autumn
+Boraginaceae,1025.0,Fulvous Popcornflower,3168.0,Drosera capillaris Poir.,2641.0,Medium,Indoor,,Low,Spring
+Caryophyllaceae,1039.0,Mouse-ear Chickweed,3253.0,Triteleia versicolor Hoover,2642.0,Small,Indoor,,High,Winter
+Collemataceae,1045.0,Rugose Skin Lichen,3280.0,Paspalum bifidum (Bertol.) Nash,2643.0,Small,Outdoor,,Medium,Summer
+Brassicaceae,1027.0,Dudley Bluffs Bladderpod,3188.0,Chenopodium berlandieri Moq. var. macrocalycium (Aellen) Cronquist,2644.0,Large,Landscape,,Low,Winter
+Fabaceae,1066.0,Spiny Milkvetch,3423.0,Poeltinula cerebrina (DC.) Hafellner,2645.0,Large,Indoor,,Medium,Spring
+Polemoniaceae,1141.0,Smooth Phlox,3730.0,Pireella pohlii (Schw√§gr.) Cardot,2646.0,Small,Landscape,,Medium,Autumn
+Poaceae,1140.0,Cotta Grass,3673.0,Pohlia brevinervis Lindb. & Arnell,2647.0,Large,Outdoor,,Low,Autumn
+Polemoniaceae,1141.0,Grayleaf Phlox,3725.0,Euphorbia pulcherrima Willd. ex Klotzsch,2648.0,Medium,Landscape,,Medium,Winter
+Parmeliaceae,1129.0,Ahti's Neofuscelia Lichen,3630.0,Polysporina urceolata (Anzi) Brodo,2649.0,Large,Indoor,,High,Spring
+Saxifragaceae,1166.0,Slightstemmed Miterwort,3857.0,Porpidia K√∂rb.,2650.0,Large,Indoor,,High,Winter
+Fabaceae,1066.0,Douglas' Silver Lupine,3386.0,Stellaria porsildii Chinnappa,2651.0,,Indoor,,High,Winter
+Apocynaceae,1012.0,Deviltree,3038.0,Viburnum nudum L. var. nudum,2652.0,Medium,Indoor,,High,Spring
+Moraceae,1113.0,Breadfruit,3568.0,Baccharis texana (Torr. & A. Gray) A. Gray,2653.0,Medium,Indoor,,Medium,Winter
+Acanthaceae,1000.0,Britton's Wild Petunia,3002.0,Erigeron strigosus Muhl. ex Willd. var. septentrionalis (Fernald & Wiegand) Fernald,2654.0,Medium,Landscape,,High,Spring
+Apocynaceae,1012.0,Herbaceous Periwinkle,3039.0,Lespedeza leptostachya Engelm.,2655.0,Small,Indoor,,High,Spring
+Liliaceae,1098.0,Sagebrush Mariposa Lily,3534.0,Calamovilfa longifolia (Hook.) Scribn. var. magna Scribn. & Merr.,2656.0,Large,Landscape,,High,Summer
+Parmeliaceae,1129.0,Parmotrema Lichen,3642.0,Ligustrum L.,2657.0,Small,Landscape,,Low,Spring
+Violaceae,1191.0,Salad Violet,3944.0,Panicum miliaceum L.,2658.0,Medium,Indoor,,Medium,Summer
+Asteraceae,1020.0,Ward's False Goldenweed,3146.0,Veronica prostrata L.,2659.0,Large,Outdoor,,High,Summer
+Lamiaceae,1091.0,Broadtooth Hedgenettle,3491.0,Egletes prostrata (Sw.) Kuntze,2660.0,Small,Landscape,,High,Autumn
+Blechnaceae,1024.0,Netted Chainfern,3162.0,Pseudocyphellaria crocata (L.) Vain.,2661.0,Large,Outdoor,,Medium,Autumn
+Cucurbitaceae,1051.0,Herbst's Bur Cucumber,3294.0,Psophocarpus palustris Desv.,2662.0,Small,Indoor,,Low,Winter
+Liliaceae,1098.0,White False Hellebore,3539.0,Brunfelsia portoricensis Krug & Urb.,2663.0,Medium,Indoor,,Low,Autumn
+Rosaceae,1160.0,New York Dewberry,3817.0,Lythrum maritimum Kunth,2664.0,Large,Landscape,,High,Spring
+Asteraceae,1020.0,Salinas Valley Goldfields,3125.0,Bromus inermis Leyss. ssp. pumpellianus (Scribn.) Wagnon var. pumpellianus (Scribn.) C.L. Hitchc.,2665.0,Small,Indoor,,High,Summer
+Poaceae,1140.0,Purple Sandgrass,3706.0,Punctelia subrudecta (Nyl.) Krog,2666.0,Medium,Outdoor,,Medium,Autumn
+Asteraceae,1020.0,Pussytoes,3119.0,Punctelia perreticulata (Rasanen) G. Wilh. & Ladd,2667.0,Small,Landscape,,Medium,Winter
+Apiaceae,1011.0,Water Cowbane,3035.0,Penstemon heterophyllus Lindl. ssp. purdyi D.D. Keck,2668.0,Medium,Indoor,,High,Spring
+Ranunculaceae,1155.0,Columbine,3780.0,Moricandia arvensis (L.) DC.,2669.0,Large,,,High,Autumn
+Hydrophyllaceae,1083.0,Saline Valley Phacelia,3473.0,Triplasis purpurea (Walter) Chapm.,2670.0,,Indoor,,High,Winter
+Brassicaceae,1027.0,Brown Mustard,3187.0,Antennaria √ómacounii Greene (pro sp.),2671.0,Medium,Landscape,,Medium,Autumn
+Acarosporaceae,1001.0,Polysporina Lichen,3009.0,Canbya Parry ex A. Gray,2672.0,Small,Landscape,,High,Winter
+Cyperaceae,1053.0,Smooth Sawgrass,3321.0,Pyrenocollema caesium (Nyl.) R.C. Harris,2673.0,Large,Landscape,,Medium,Summer
+Lecanoraceae,1093.0,Miriquidica Lichen,3512.0,Pyrenopsis fuscoatra Fink,2674.0,Large,Landscape,,Medium,Winter
+Cabombaceae,1031.0,Fish-grass,3216.0,Carex √óquebecensis Lepage,2675.0,Medium,Indoor,,Medium,Spring
+Fabaceae,1066.0,Brown's Pea,3378.0,Hieracium glomeratum Froel.,2676.0,Large,Outdoor,,High,Autumn
+Cladoniaceae,1043.0,Transcend Cup Lichen,3275.0,Flindersia brayleyana F. Muell.,2677.0,Medium,Outdoor,,High,Autumn
+Fabaceae,1066.0,Tarwi,3426.0,Quillaja Molina,2678.0,Large,Landscape,,Low,Autumn
+Ramalinaceae,1154.0,Peruvian Cartilage Lichen,3776.0,Schismatomma rappii (Zahlbr.) R.C. Harris,2679.0,Small,Indoor,,Low,Spring
+Uncertain Ascomycota Family,1186.0,Heterocyphelium Lichen,3922.0,Crotalaria alata Buch.-Ham. ex D. Don,2680.0,Small,Outdoor,,Medium,Autumn
+Plantaginaceae,1137.0,Buckhorn Plantain,3656.0,Prenanthes √ómainensis A. Gray (pro sp.),2681.0,Medium,Indoor,,Medium,Summer
+Orchidaceae,1125.0,Laelia,3617.0,Aesculus pavia L. var. pavia,2682.0,Large,Outdoor,,High,Autumn
+Asteraceae,1020.0,Ovateleaf Cacalia,3112.0,Eucalyptus sideroxylon A. Cunn. ex Woolls,2683.0,Medium,Indoor,,High,Summer
+Papaveraceae,1128.0,Pygmypoppy,3627.0,Passiflora princeps Lodd.,2684.0,Medium,Indoor,,Medium,Spring
+Plantaginaceae,1137.0,Ale,3655.0,Hesperaloe parviflora (Torr.) J.M. Coult.,2685.0,Large,Landscape,,Low,Summer
+Juncaceae,1090.0,Elliott's Rush,3487.0,Cornus sericea L. ssp. sericea,2686.0,Medium,Landscape,,High,Autumn
+Rosaceae,1160.0,Peach,3820.0,Clarkia speciosa F.H. Lewis & M.E. Lewis,2687.0,Medium,Landscape,,Medium,Autumn
+Primulaceae,1150.0,Spoonleaf Yellow Loosestrife,3767.0,Reinkella Darbish.,2688.0,Medium,Outdoor,,High,Spring
+Poaceae,1140.0,Bunch Cutgrass,3667.0,Helianthus resinosus Small,2689.0,Medium,,,Medium,Summer
+Heliconiaceae,1079.0,Wild Plantain,3461.0,Thelypteris resinifera (Desv.) Proctor,2690.0,Large,Landscape,,High,Summer
+Asteraceae,1020.0,Skyblue Aster,3134.0,Pleopeltis polypodioides (L.) Andrews & Windham,2691.0,Small,,,Low,Summer
+Rosaceae,1160.0,Sierra Horkelia,3825.0,Eriogonum contiguum (Reveal) Reveal,2692.0,Small,Outdoor,,Low,Autumn
+Amblystegiaceae,1007.0,Macoun's Calliergon Moss,3022.0,Hedeoma reverchonii (A. Gray) A. Gray var. reverchonii,2693.0,Large,,,Low,Summer
+Poaceae,1140.0,Southern Threeawn,3715.0,Rhachithecium Broth. ex Le Jolis,2694.0,Small,Outdoor,,Medium,Summer
+Asteraceae,1020.0,San Joaquin Tarweed,3126.0,Echinochloa phyllopogon (Stapf) Koso-Pol.,2695.0,Large,Landscape,,Low,Spring
+Asteraceae,1020.0,Western Silver Aster,3149.0,Selaginella arenicola Underw. ssp. riddellii (Van Eselt.) R. Tryon,2696.0,Medium,Outdoor,,Low,Autumn
+Piperaceae,1136.0,Maxon's Peperomia,3654.0,Lecanora muralis (Schreb.) Rabenh. var. versicolor (Pers.) Tuck.,2697.0,Small,Landscape,,Medium,Spring
+Parmeliaceae,1129.0,Melanelia Lichen,3639.0,Lecanora monticola H. Magn.,2698.0,Small,Outdoor,,Medium,Autumn
+Scrophulariaceae,1167.0,Menzies' Penstemon,3880.0,Lecanora dispersoareolata (Schaerer) Lamy,2699.0,Medium,Outdoor,,High,Summer
+Scrophulariaceae,1167.0,Menzies' Penstemon,3880.0,Lecanora cinereofusca H. Magn.,2700.0,Small,Indoor,,High,Summer
+Brassicaceae,1027.0,Menzies' Tansymustard,3196.0,Lecanora boligera (Norman ex Th. Fr.) Hedl.,2701.0,Large,Indoor,,High,Autumn
+Plantaginaceae,1137.0,Mexican Plantain,3657.0,Lecanora bicincta Ramond,2702.0,Small,Landscape,,Low,Spring
+Lamiaceae,1091.0,Mexican Sage,3498.0,Lecanora argopholis (Ach.) Ach.,2703.0,Small,Landscape,,Low,Autumn
+Liliaceae,1098.0,Lilyturf,3528.0,Aspicilia contigua (Lynge) J.W. Thomson,2704.0,Small,Landscape,,Low,Autumn
+Asteraceae,1020.0,Queen-devil Hawkweed,3120.0,Rinodina silicicola de Lesd.,2705.0,Large,Landscape,,Medium,Autumn
+Rutaceae,1163.0,Queensland Maple,3846.0,Rinodina milvina (Wahlenb.) Th. Fr.,2706.0,Medium,Landscape,,High,Spring
+Opegraphaceae,1123.0,Rapp's Schismatomma Lichen,3607.0,Rinodina lepida (Nyl.) M√ºll. Arg.,2707.0,Large,Outdoor,,Medium,Spring
+Asteraceae,1020.0,Oxeye Daisy,3113.0,Callistemon sieberi DC.,2708.0,Medium,Indoor,,Medium,Autumn
+Apiaceae,1011.0,Pacific Blacksnakeroot,3032.0,Eucalyptus camaldulensis Dehnh.,2709.0,Medium,Indoor,,Low,Summer
+Piperaceae,1136.0,Higuillo,3653.0,Lotus denticulatus (E. Drew) Greene,2710.0,Medium,Landscape,,Low,Autumn
+Ericaceae,1063.0,Dacite Manzanita,3351.0,Lobelia robusta Graham var. portoricensis (A. DC.) McVaugh,2711.0,Small,Landscape,,Low,Winter
+Papaveraceae,1128.0,Spotted Asian Poppy,3628.0,Roccella decipiens Darbish.,2712.0,Small,Outdoor,,High,Autumn
+Euphorbiaceae,1065.0,Sandmat,3362.0,Panicum beecheyi Hook. & Arn.,2713.0,Large,Outdoor,,Low,Summer
+Arecaceae,1015.0,Fishtail Palm,3047.0,Carex petricosa Dewey var. misandroides (Fernald) B. Boivin,2714.0,Medium,Indoor,,Low,Spring
+Asteraceae,1020.0,Greater Knapweed,3093.0,Euphorbia roemeriana Scheele,2715.0,Medium,Outdoor,,Medium,Autumn
+Porpidiaceae,1146.0,Crust Porpidia Lichen,3756.0,Echinocereus √óroetteri (Englem.) Rumpler  √óroetteri ,2716.0,Small,Landscape,,Medium,Summer
+Rosaceae,1160.0,Hollyleaf Cherry,3812.0,Trifolium rollinsii J.M. Gillett,2717.0,,Landscape,,High,Summer
+Poaceae,1140.0,Bur Bristlegrass,3668.0,Baccharis neglecta Britton,2718.0,Small,,,Medium,Winter
+Fabaceae,1066.0,Chamaecytisus,3381.0,Woodwardia radicans (L.) J. Sm.,2719.0,Small,Landscape,,Medium,Winter
+Rhamnaceae,1157.0,Mt. Vision Ceanothus,3792.0,Zephyranthes grandiflora Lindl.,2720.0,Medium,Outdoor,,Low,Winter
+Fabaceae,1066.0,Rattlebox,3415.0,Physcia tenella (Scop.) DC.,2721.0,Medium,Outdoor,,Medium,Summer
+Caryophyllaceae,1039.0,Common Chickweed,3250.0,Draba asprella Greene var. asprella,2722.0,Medium,Outdoor,,High,Spring
+Cyperaceae,1053.0,Tawny Cottongrass,3322.0,Rubus lasiococcus A. Gray,2723.0,Medium,Landscape,,Low,Winter
+Fagaceae,1067.0,Bur Oak,3436.0,Rudbeckia scabrifolia L.E. Brown,2724.0,Small,Indoor,,Low,Autumn
+Papaveraceae,1128.0,Tufted Poppy,3629.0,Heuchera cylindrica Douglas ex Hook. var. cylindrica,2725.0,Large,Outdoor,,Low,Autumn
+Polygonaceae,1143.0,Chiricahua Mountain Dock,3738.0,Lithospermum obtusifolium I.M. Johnst.,2726.0,Small,Landscape,,Low,Summer
+Commelinaceae,1046.0,Aneilema,3281.0,Deeringothamnus pulchellus Small,2727.0,Small,Outdoor,,Low,Summer
+Polemoniaceae,1141.0,Southern Gilia,3731.0,Consolida regalis Gray,2728.0,Large,Outdoor,,Low,Spring
+Neckeraceae,1118.0,Homaliadelphus Moss,3584.0,Rhynchosia cytisoides (Bertol.) Wilbur,2729.0,Small,Indoor,,Low,Spring
+Asteraceae,1020.0,Tree Seaside Tansy,3143.0,Ruta L.,2730.0,Small,Indoor,,High,Summer
+Orchidaceae,1125.0,Autumn Coralroot,3610.0,Asplenium plenum E.P. St. John ex Small,2731.0,Large,Landscape,,Medium,Autumn
+Fabaceae,1066.0,Egg Milkvetch,3390.0,Leptogium rugosum Sierk,2732.0,Small,Landscape,,Medium,Winter
+Poaceae,1140.0,Muhly,3695.0,Calochortus macrocarpus Douglas,2733.0,Small,Landscape,,High,Winter
+Rubiaceae,1161.0,Yellow Spring Bedstraw,3840.0,Viola √óesculenta Elliott (pro sp.),2734.0,Large,Outdoor,,High,Summer
+Fagaceae,1067.0,Bur Oak,3436.0,Lasthenia leptalea (A. Gray) Ornduff,2735.0,Large,Landscape,,Low,Spring
+Lamiaceae,1091.0,Lemon Beebalm,3497.0,Phacelia amabilis Constance,2736.0,Small,Landscape,,High,Winter
+Nyctaginaceae,1120.0,Burrowing Four O'clock,3587.0,Holocarpha obconica (J.C. Clausen & D.D. Keck) D.D. Keck ssp. obconica,2737.0,Medium,Indoor,,Medium,Autumn
+Betulaceae,1023.0,Green Alder,3161.0,Chamaesyce pergamena (Small) Small,2738.0,Large,Outdoor,,High,Winter
+Boraginaceae,1025.0,Parish's Popcornflower,3175.0,Tripterocalyx (Torr.) Hook.,2739.0,,Outdoor,,Low,Autumn
+Rosaceae,1160.0,Bush's Blackberry,3800.0,Deinandra minthornii (Jeps.) B.G. Baldw.,2740.0,Medium,Indoor,,Low,Autumn
+Scrophulariaceae,1167.0,Shaggy Hedgehyssop,3887.0,Eriastrum sapphirinum (Eastw.) H. Mason,2741.0,Large,,,High,Winter
+Theaceae,1177.0,Tea,3910.0,Malus sargentii Rehder,2742.0,Large,Landscape,,Low,Summer
+Amblystegiaceae,1007.0,Macoun's Calliergon Moss,3022.0,Satureja L.,2743.0,Medium,Indoor,,Medium,Spring
+Scrophulariaceae,1167.0,Water Figwort,3892.0,Penstemon centranthifolius (Benth.) Benth.,2744.0,Small,Outdoor,,Low,Spring
+Poaceae,1140.0,Nodding Fescue,3697.0,Sphaeralcea coccinea (Nutt.) Rydb. ssp. coccinea,2745.0,Medium,Indoor,,High,Autumn
+Violaceae,1191.0,Downy Yellow Violet,3940.0,Schaefferia Jacq.,2746.0,Large,Outdoor,,High,Spring
+Caprifoliaceae,1038.0,Honeysuckle,3242.0,Acacia schaffneri (S. Watson) F.J. Herm. var. bravoensis Isely,2747.0,Medium,Indoor,,Low,Summer
+Umbilicariaceae,1185.0,Crusty Navel Lichen,3919.0,Ancistrocactus scheeri (Salm-Dyck) Britton & Rose,2748.0,Large,Outdoor,,Low,Winter
+Liliaceae,1098.0,Fragrant Fritillary,3521.0,Campylopus schimperi Milde,2749.0,Small,Indoor,,High,Winter
+Loganiaceae,1103.0,Koolau Range Labordia,3548.0,Graphis dumastioides Fink,2750.0,Large,Outdoor,,Low,Autumn
+Apiaceae,1011.0,Butte Desertparsley,3028.0,Lipochaeta succulenta (Hook. & Arn.) DC.,2751.0,Medium,Indoor,,Medium,Winter
+Asteraceae,1020.0,Green And Gold,3094.0,Ditrysinia Raf.,2752.0,Medium,Landscape,,Low,Summer
+Asteraceae,1020.0,Flat-top Goldentop,3087.0,Carex √ózahnii Kneucker,2753.0,Medium,Indoor,,Medium,Summer
+Amblystegiaceae,1007.0,Compact Conardia Moss,3020.0,Cardamine pachystigma (S. Watson) Rollins var. pachystigma,2754.0,Medium,Indoor,,Medium,Winter
+Liliaceae,1098.0,Compact Onion,3520.0,Draba oreibata J.F. Macbr. & Payson ex Payson var. serpentina Tiehm & P.K. Holmgren,2755.0,Medium,Outdoor,,High,Spring
+Fabaceae,1066.0,Fleshy Lupine,3393.0,Carex serpenticola P. Zika,2756.0,Small,Indoor,,Medium,Autumn
+Liliaceae,1098.0,Muilla,3529.0,Calochortus indecorus Ownbey & M. Peck,2757.0,Large,Landscape,,High,Autumn
+Rubiaceae,1161.0,Butterwick's Starviolet,3831.0,Solidago sciaphila Steele,2758.0,Small,Indoor,,Low,Winter
+Asteraceae,1020.0,Water Ragwort,3147.0,Gratiola pilosa Michx.,2759.0,Medium,Landscape,,High,Winter
+Araliaceae,1014.0,Spikenard,3045.0,Rhamnus arguta Maxim.,2760.0,Large,Outdoor,,Low,Winter
+Lamiaceae,1091.0,Green Monardella,3495.0,Argythamnia candicans Sw.,2761.0,Large,Landscape,,High,Summer
+Lamiaceae,1091.0,Edmonton Hempnettle,3493.0,Hypericum harperi R. Keller,2762.0,Small,,,Medium,Winter
+Ericaceae,1063.0,Hooker's Manzanita,3353.0,Hoffmannseggia oxycarpa Benth. ex A. Gray,2763.0,Small,,,High,Summer
+Fagaceae,1067.0,Daimyo Oak,3438.0,Jasione montana L.,2764.0,Large,Outdoor,,Low,Spring
+Dryopteridaceae,1060.0,Pacific Lacefern,3342.0,Eucalyptus nitens (H. Deane & Maiden) Maiden,2765.0,Small,Landscape,,High,Autumn
+Monotropaceae,1112.0,Pinesap,3567.0,Spiranthes lucida (H.H. Eaton) Ames,2766.0,Small,Landscape,,High,Spring
+Brassicaceae,1027.0,Tenweeks Stock,3205.0,Spiraea corymbosa Raf.,2767.0,Large,Outdoor,,Medium,Spring
+Gentianaceae,1071.0,Chiricahua Mountain Dwarf Gentian,3450.0,Hackelia hispida (A. Gray) I.M. Johnst. var. hispida,2768.0,Small,Indoor,,High,Winter
+Cyperaceae,1053.0,Buxbaum's Sedge,3303.0,Machaeranthera carnosa (A. Gray) G.L. Nesom,2769.0,Medium,Indoor,,Medium,Summer
+Poaceae,1140.0,African Rice,3660.0,Sanchezia speciosa Leonard,2770.0,Large,Landscape,,High,Winter
+Buxbaumiaceae,1030.0,Buxbaumia Moss,3215.0,Dubautia linearis (Gaudich.) D.D. Keck ssp. linearis,2771.0,,Indoor,,High,Spring
+Nyctaginaceae,1120.0,Sandpuffs,3589.0,Trisetum sibiricum Rupr.,2772.0,,Outdoor,,High,Autumn
+Parmeliaceae,1129.0,Duplicate Tube Lichen,3634.0,Atriplex sibirica L.,2773.0,Large,Outdoor,,High,Autumn
+Verbenaceae,1189.0,Chiricahua Mountain Mock Vervain,3928.0,Argusia sibirica (L.) Dandy,2774.0,Small,Landscape,,Low,Summer
+Asteraceae,1020.0,Daisy,3075.0,Downingia montana Greene,2775.0,Small,Outdoor,,High,Winter
+Cyperaceae,1053.0,Texan Flatsedge,3323.0,Horkelia congesta Douglas ex Hook. ssp. nemorosa D.D. Keck,2776.0,Large,Outdoor,,Medium,Summer
+Valerianaceae,1188.0,Edwards Plateau Cornsalad,3925.0,Hypericum parvulum Greene,2777.0,Large,Indoor,,High,Summer
+Fabaceae,1066.0,Woolly Senna,3433.0,Dermatocarpon Eschw.,2778.0,Small,Landscape,,High,Autumn
+Malpighiaceae,1106.0,Cafe Falso,3554.0,Centaurea uniflora Turra ssp. nervosa (Willd.) Bonnier & Layens,2779.0,Large,Outdoor,,Low,Autumn
+Leucodontaceae,1096.0,California Antitrichia Moss,3516.0,Hymenoclea monogyra Torr. & A. Gray,2780.0,Medium,Landscape,,High,Spring
+Poaceae,1140.0,Palmgrass,3699.0,Nephroma helveticum Ach. ssp. sipeanum (Gyel.) Goward & Ahti,2781.0,Medium,Outdoor,,Medium,Winter
+Clusiaceae,1044.0,Sierra Madre St. Johnswort,3278.0,Eriogonum siskiyouense Small,2782.0,Medium,Indoor,,Medium,Summer
+Asteraceae,1020.0,Santa Susana Tarweed,3127.0,Gymnopogon P. Beauv.,2783.0,Large,Landscape,,Medium,Spring
+Berberidaceae,1022.0,California Barberry,3158.0,Symphyotrichum oolentangiense (Riddell) G.L. Nesom var. oolentangiense,2784.0,Small,Landscape,,High,Autumn
+Rhamnaceae,1157.0,Sharp-tooth Buckthorn,3793.0,Polemonium eximium Greene,2785.0,Medium,Indoor,,Medium,Autumn
+Apiaceae,1011.0,False Snowparsley,3030.0,Cyclanthera gracillima Cogn.,2786.0,Large,Landscape,,Low,Autumn
+Verrucariaceae,1190.0,Silverskin Lichen,3935.0,Eriogonum gracile Benth.,2787.0,Large,Landscape,,Low,Autumn
+Apiaceae,1011.0,Turnip-root Chervil,3034.0,Mitella caulescens Nutt.,2788.0,Small,Outdoor,,Low,Autumn
+Polemoniaceae,1141.0,Sapphire Woollystar,3728.0,Aristida longespica Poir. var. longespica,2789.0,Small,Indoor,,Low,Spring
+Asteraceae,1020.0,Texas Aster,3140.0,Sanguisorba minor Scop.,2790.0,Large,Outdoor,,High,Winter
+Calyceraceae,1034.0,Madam Gorgon,3226.0,Teucrium cubense Jacq. var. densum Jeps.,2791.0,Small,Indoor,,Low,Summer
+Fabaceae,1066.0,Peanut Clover,3409.0,Circaea alpina L. ssp. alpina,2792.0,Medium,Indoor,,Medium,Spring
+Rosaceae,1160.0,Sargent's Apple,3823.0,Vulpia microstachys (Nutt.) Munro,2793.0,Small,Landscape,,High,Spring
+Lamiaceae,1091.0,Savory,3502.0,Miscanthus oligostachyus Stapf,2794.0,Large,Outdoor,,High,Winter
+Droseraceae,1059.0,Pink Sundew,3334.0,Prescotia oligantha (Sw.) Lindl.,2795.0,Medium,Indoor,,Low,Autumn
+Flacourtiaceae,1068.0,Cuero De Rana,3444.0,Sclerocactus parviflorus Clover & Jotter,2796.0,Medium,Indoor,,Low,Winter
+Orchidaceae,1125.0,Shining Lady's Tresses,3618.0,Polygala nudata Brandegee,2797.0,Medium,Landscape,,Low,Autumn
+Asteraceae,1020.0,Gray Rockdaisy,3092.0,Eriocaulon microcephalum Kunth,2798.0,Medium,Outdoor,,Low,Winter
+Arecaceae,1015.0,Manac,3048.0,Mentha √ósmithiana Graham,2799.0,Medium,Landscape,,Low,Spring
+Cladoniaceae,1043.0,Pacific Reindeer Lichen,3274.0,Eucalyptus nitida Hook. f.,2800.0,Large,Landscape,,High,Summer
+Aceraceae,1002.0,California Boxelder,3010.0,"Bidens laevis (L.) Britton, Sterns & Poggenb.",2801.0,Large,Outdoor,,High,Winter
+Scrophulariaceae,1167.0,Waxleaf Penstemon,3893.0,Penstemon subglaber Rydb.,2802.0,Small,Outdoor,,High,Spring
+Euphorbiaceae,1065.0,Sharpleaf Silverbush,3364.0,Phlox glaberrima L.,2803.0,Large,Outdoor,,Medium,Autumn
+Flacourtiaceae,1068.0,Oncoba,3445.0,Marattia laevis Sm.,2804.0,Medium,Landscape,,Low,Winter
+Poaceae,1140.0,Florida Gamagrass,3680.0,Cladium mariscoides (Muhl.) Torr.,2805.0,Small,Outdoor,,Low,Summer
+Caprifoliaceae,1038.0,American Black Elderberry,3239.0,Rhus glabra L.,2806.0,Large,Landscape,,High,Spring
+Orobanchaceae,1126.0,California Broomrape,3622.0,Helenium amarum (Raf.) H. Rock var. badium (A. Gray ex S. Watson) Waterf.,2807.0,Medium,Indoor,,High,Winter
+Asteraceae,1020.0,California Helianthella,3063.0,Achillea ptarmica L.,2808.0,Small,Landscape,,Medium,Spring
+Poaceae,1140.0,Wedgescale,3716.0,Castilleja nivea Pennell & Ownbey,2809.0,Large,Indoor,,Medium,Summer
+Poaceae,1140.0,Wedgescale,3716.0,Synthyris reniformis (Douglas ex Benth.) Benth. var. cordata A. Gray,2810.0,Medium,,,Medium,Autumn
+Hookeriaceae,1081.0,Hookeria Moss,3463.0,Acacia boomanii Maiden,2811.0,Small,Indoor,,Low,Spring
+Liliaceae,1098.0,White Fawnlily,3540.0,Solorinella Anzi,2812.0,Medium,Outdoor,,Low,Summer
+Scrophulariaceae,1167.0,Scarlet Bugler,3886.0,Koeleria vallesiana (Honck.) Gaudin,2813.0,Large,Landscape,,Medium,Winter
+Pottiaceae,1149.0,Hornschuch's Molendoa Moss,3764.0,Lupinus arizonicus (S. Watson) S. Watson ssp. sonorensis Christian & D. Dunn,2814.0,Large,Landscape,,Medium,Spring
+Cladoniaceae,1043.0,Cup Lichen,3273.0,Cyphelium brachysporum Nadv.,2815.0,Large,Landscape,,Medium,Winter
+Clusiaceae,1044.0,Sharplobe St. Johnswort,3277.0,Saltugilia australis (H. Mason & A.D. Grant) L.A. Johnson,2816.0,Medium,Outdoor,,Medium,Winter
+Linaceae,1100.0,Pale Flax,3545.0,Eucalyptus botryoides Sm.,2817.0,Large,Landscape,,High,Autumn
+Trypetheliaceae,1183.0,Confused Astrothelium Lichen,3917.0,Lepidium austrinum Small,2818.0,Small,Outdoor,,Medium,Winter
+Sphagnaceae,1172.0,Lescur's Sphagnum,3905.0,Phacelia austromontana J.T. Howell,2819.0,Small,Landscape,,Medium,Summer
+Malvaceae,1107.0,Scarlet Globemallow,3556.0,Aristida simpliciflora Chapm.,2820.0,Small,Indoor,,Medium,Winter
+Boraginaceae,1025.0,Parish's Popcornflower,3175.0,Anulocaulis leiosolenus (Torr.) Standl. var. howardii Spellenb. & Wootten,2821.0,Medium,Indoor,,Medium,Autumn
+Zingiberaceae,1194.0,Mango Ginger,3951.0,Mentha spicata L.,2822.0,Large,Landscape,,Low,Winter
+Asteraceae,1020.0,Arrowleaf Balsamroot,3058.0,Aralia L.,2823.0,Small,Outdoor,,Low,Autumn
+Anthocerotaceae,1010.0,Hornwort,3026.0,Astragalus kentrophyta A. Gray var. danaus (Barneby) Barneby,2824.0,Small,Indoor,,Low,Spring
+Eriocaulaceae,1064.0,Smallhead Pipewort,3356.0,Lysimachia mauritiana Lam.,2825.0,Small,Landscape,,Low,Summer
+Porpidiaceae,1146.0,Porpidia Lichen,3757.0,Roemeria refracta DC.,2826.0,Large,,,Medium,Spring
+Cucurbitaceae,1051.0,California Manroot,3292.0,Eutrochium maculatum (L.) E.E. Lamont var. bruneri (A. Gray) E.E. Lamont,2827.0,Medium,Landscape,,Low,Winter
+Papaveraceae,1128.0,California Poppy,3625.0,Centaurea stoebe L. ssp. micranthos (Gugler) Hayek,2828.0,Large,Landscape,,High,Summer
+Liliaceae,1098.0,Lady Tulip,3527.0,Ribes divaricatum Douglas,2829.0,Medium,,,High,Winter
+Caryophyllaceae,1039.0,Apetalous Catchfly,3245.0,Torilis arvensis (Huds.) Link,2830.0,Large,Outdoor,,Low,Spring
+Polygonaceae,1143.0,Goodman's Buckwheat,3741.0,Arctostaphylos stanfordiana Parry,2831.0,Large,Outdoor,,Low,Winter
+Liliaceae,1098.0,Agapanthus,3519.0,Hygrophila corymbosa (Blume) Lindau,2832.0,Small,Outdoor,,Medium,Winter
+Poaceae,1140.0,Munnik Fescue,3696.0,Maianthemum stellatum (L.) Link,2833.0,Small,Indoor,,Low,Autumn
+Oleaceae,1121.0,Hueso Prieto,3593.0,Astragalus praelongus Sheldon var. lonchopus Barneby,2834.0,Small,Outdoor,,Medium,Autumn
+Fabaceae,1066.0,Downy Beach Pea,3387.0,Minuartia L.,2835.0,Medium,Outdoor,,Medium,Autumn
+Orchidaceae,1125.0,Texas Crested Coralroot,3620.0,Fragaria √óananassa (Weston) Duchesne ex Rozier (pro sp.),2836.0,Large,Indoor,,Medium,Winter
+Rubiaceae,1161.0,Munz's Bedstraw,3836.0,Hippeastrum striatum (Lam.) H.E. Moore,2837.0,Small,Indoor,,High,Winter
+Sphagnaceae,1172.0,Girgensohn's Sphagnum,3904.0,Diplazium striatum (L.) C. Presl,2838.0,Medium,Outdoor,,High,Summer
+Ericaceae,1063.0,Western Azalea,3355.0,Pedicularis sudetica Willd. ssp. interior (Hult√©n) Hult√©n,2839.0,Large,Landscape,,High,Autumn
+Asteraceae,1020.0,Singleflower Knapweed,3132.0,Eriogonum umbellatum Torr. var. modocense (Greene) S. Stokes,2840.0,Small,Indoor,,Medium,Spring
+Iridaceae,1088.0,Yellowleaf Iris,3485.0,Vitis aestivalis Michx. var. aestivalis,2841.0,Large,Outdoor,,High,Winter
+Onagraceae,1122.0,Small Enchanter's Nightshade,3602.0,Phemeranthus parviflorus (Nutt.) Kiger,2842.0,Small,Indoor,,Low,Winter
+Boraginaceae,1025.0,Lija,3170.0,Phacelia vallis-mortae J. Voss var. heliophila (J.F. Macbr.) J. Voss,2843.0,Small,Indoor,,Medium,Autumn
+Flacourtiaceae,1068.0,Caloncoba,3443.0,Amberboa moschata (L.) DC.,2844.0,Large,Outdoor,,Medium,Spring
+Orthotrichaceae,1127.0,Hutchins' Ulota Moss,3624.0,Hedysarum L.,2845.0,Medium,Indoor,,Low,Spring
+Linaceae,1100.0,Asian Flax,3543.0,Syagrus Mart.,2846.0,Small,Outdoor,,Low,Summer
+Violaceae,1191.0,Alakai Swamp Violet,3938.0,Acer pseudoplatanus L.,2847.0,Medium,Indoor,,High,Autumn
+Caprifoliaceae,1038.0,Twinberry Honeysuckle,3244.0,Heuchera chlorantha Piper,2848.0,Medium,Landscape,,Medium,Autumn
+Caryophyllaceae,1039.0,Peel River Catchfly,3254.0,Epilobium brachycarpum C. Presl,2849.0,Medium,Indoor,,Medium,Autumn
+Verbenaceae,1189.0,White Vervain,3934.0,Tamarix dioica Roxb. ex Roth,2850.0,Small,Indoor,,Low,Summer
+Liliaceae,1098.0,Texas False Garlic,3538.0,Rubus audax L.H. Bailey,2851.0,Small,Landscape,,Low,Spring
+Fagaceae,1067.0,Hybrid Oak,3440.0,Lupinus mutabilis Sweet,2852.0,Small,Landscape,,High,Spring
+Fabaceae,1066.0,Florida Hoarypea,3394.0,Eriophorum virginicum L.,2853.0,Large,Outdoor,,Low,Autumn
+Ruppiaceae,1162.0,Widgeonweed,3842.0,Camellia sinensis (L.) Kuntze var. sinensis,2854.0,Large,Outdoor,,High,Winter
+Pottiaceae,1149.0,Convoluted Barbula Moss,3763.0,Matthiola incana (L.) W.T. Aiton,2855.0,Small,Outdoor,,Low,Summer
+Cyperaceae,1053.0,Florida Keys Nutrush,3308.0,Cyperus polystachyos Rottb. var. texensis (Torr.) Fernald,2856.0,Large,Outdoor,,Low,Winter
+Hydrophyllaceae,1083.0,Calthaleaf Phacelia,3469.0,Symphyotrichum eulae (Shinners) G.L. Nesom,2857.0,Small,Indoor,,Low,Summer
+Liliaceae,1098.0,Pinto Triteleia,3532.0,Hexalectris warnockii Ames & Correll,2858.0,Small,Landscape,,Low,Winter
+Malvaceae,1107.0,Musk Okra,3555.0,Nothoscordum texanum M.E. Jones,2859.0,Large,Outdoor,,Medium,Summer
+Cladoniaceae,1043.0,Cup Lichen,3273.0,Opuntia engelmannii Salm-Dyck ex Engelm. var. lindheimeri (Engelm.) Parfitt & Pinkava,2860.0,Large,Outdoor,,Low,Winter
+Rosaceae,1160.0,Oldfield Dewberry,3819.0,Thaumatococcus Benth.,2861.0,Medium,Landscape,,High,Autumn
+Convolvulaceae,1047.0,Wright's Morning-glory,3285.0,Thelidium minimum (A. Massal. ex K√∂rb.) Arnold,2862.0,Large,Outdoor,,Low,Autumn
+Asteraceae,1020.0,White Prairie Aster,3151.0,Theobroma angustifolium Moc. & Sess√© ex DC.,2863.0,Large,Indoor,,Medium,Autumn
+Fabaceae,1066.0,Florida Milkvetch,3395.0,Carex macloviana d'Urv.,2864.0,Small,Outdoor,,High,Summer
+Dipterocarpaceae,1057.0,Camphor,3332.0,Senecio crassulus A. Gray,2865.0,Small,Landscape,,Low,Spring
+Scrophulariaceae,1167.0,Chiricahua Mountain Mudwort,3866.0,Cryptantha crassisepala (Torr. & A. Gray) Greene,2866.0,Small,Outdoor,,Low,Spring
+Boraginaceae,1025.0,Manyflowered Stoneseed,3172.0,Salvia carduacea Benth.,2867.0,Medium,,,Low,Summer
+Agavaceae,1003.0,Twistleaf Yucca,3014.0,Mitella trifida Graham var. trifida,2868.0,,Indoor,,Medium,Spring
+Poaceae,1140.0,Woodland Tribisee,3720.0,Citharexylum tristachyum Turcz.,2869.0,Large,Outdoor,,Low,Spring
+Asteraceae,1020.0,Goatsbeard,3090.0,Elatine triandra Schkuhr,2870.0,Small,Indoor,,High,Spring
+Asteraceae,1020.0,Canada Goldenrod,3064.0,Packera tridenticulata (Rydb.) W.A. Weber & √Å. L√∂ve,2871.0,Large,Outdoor,,Low,Winter
+Fagaceae,1067.0,Hybrid Oak,3440.0,Desmodium sericophyllum Schltdl.,2872.0,Large,Landscape,,High,Autumn
+Scrophulariaceae,1167.0,Allegheny Monkeyflower,3863.0,Amaranthus cannabinus (L.) Sauer,2873.0,Large,,,Medium,Spring
+Cactaceae,1032.0,Texas Pricklypear,3224.0,Malus toringo (Siebold) Siebold ex de Vriese,2874.0,Large,Landscape,,Medium,Spring
+Cactaceae,1032.0,Smallflower Fishhook Cactus,3223.0,Tortula subulata Hedw.,2875.0,Medium,Outdoor,,Medium,Spring
+Fabaceae,1066.0,Sharppod Rushpea,3420.0,Polemonium foliosissimum A. Gray var. foliosissimum,2876.0,Medium,Landscape,,Medium,Summer
+Ericaceae,1063.0,Eastwood's Manzanita,3352.0,Cladonia transcendens (Vain.) Vain.,2877.0,Large,Outdoor,,Low,Spring
+Asteraceae,1020.0,Canada Lettuce,3065.0,Borrichia arborescens (L.) DC.,2878.0,Medium,Landscape,,Low,Summer
+Oleaceae,1121.0,Lilac,3594.0,Tricardia Torr. ex S. Watson,2879.0,Large,Landscape,,High,Autumn
+Cactaceae,1032.0,Kingcup Cactus,3218.0,Tricharia cretacea Vezda,2880.0,Small,Outdoor,,High,Spring
+Brassicaceae,1027.0,Fringepod,3191.0,Trichodon cylindricus (Hedw.) Schimp.,2881.0,Medium,Outdoor,,Low,Summer
+Polygalaceae,1142.0,Smallflower Milkwort,3735.0,Trichostomum sinaloense (E.B. Bartram) R.H. Zander,2882.0,Large,Indoor,,Medium,Autumn
+Verbenaceae,1189.0,Threespike Fiddlewood,3931.0,Richardia brasiliensis Gomes,2883.0,Small,Indoor,,Medium,Winter
+Onagraceae,1122.0,Glaucus Willowherb,3599.0,Woodsia √ótryonis B. Boivin,2884.0,Large,Landscape,,Low,Summer
+Campanulaceae,1035.0,Dane's Blood,3227.0,Githopsis tenella Morin,2885.0,Small,,,Medium,Autumn
+Rosaceae,1160.0,Woolly Cinquefoil,3830.0,Verbena rigida Spreng.,2886.0,Medium,Indoor,,Low,Winter
+Fabaceae,1066.0,Twoflower Rattlebox,3428.0,Saxifraga caespitosa L. ssp. subgemmifera Engl. & Irmsch.,2887.0,Medium,Indoor,,Low,Summer
+Caryophyllaceae,1039.0,Porsild's Starwort,3255.0,Eschscholzia caespitosa Benth.,2888.0,Medium,Indoor,,Low,Spring
+Fabaceae,1066.0,Arcane Milkvetch,3369.0,Chaerophyllum bulbosum L.,2889.0,Large,Outdoor,,High,Winter
+Salicaceae,1164.0,Diamondleaf Willow,3850.0,Lonicera involucrata (Richardson) Banks ex Spreng. var. involucrata,2890.0,Small,Landscape,,High,Spring
+Fabaceae,1066.0,Alefeld's Pea,3367.0,Yucca pallida McKelvey,2891.0,Medium,Indoor,,Low,Spring
+Fagaceae,1067.0,Hybrid Oak,3440.0,Crotalaria biflora L.,2892.0,Small,Indoor,,Medium,Spring
+Fagaceae,1067.0,Hybrid Oak,3440.0,Astragalus bisulcatus (Hook.) A. Gray var. bisulcatus,2893.0,Medium,Indoor,,Medium,Winter
+Fabaceae,1066.0,Twogrooved Milkvetch,3429.0,Heuchera elegans Abrams,2894.0,Small,Outdoor,,High,Spring
+Rosaceae,1160.0,Hybrid Rose,3813.0,Hedysarum boreale Nutt. ssp. boreale,2895.0,Large,,,Medium,Autumn
+Dryopteridaceae,1060.0,Duss' Tonguefern,3337.0,Atriplex cuneata A. Nelson ssp. cuneata,2896.0,Medium,Landscape,,Medium,Winter
+Asteraceae,1020.0,Dwarf Alpine Hawksbeard,3077.0,Atriplex cuneata A. Nelson,2897.0,Medium,Outdoor,,Medium,Autumn
+Poaceae,1140.0,Downy Danthonia,3675.0,Schiedea nuttallii Hook.,2898.0,Small,Indoor,,Low,Summer
+Bryaceae,1028.0,Green's Pohlia Moss,3209.0,Chamaesyce multiformis (Gaudich. ex Hook. & Arn.) Croizat & O. Deg. var. multiformis,2899.0,Small,Landscape,,High,Autumn
+Poaceae,1140.0,Wildrye,3718.0,Wikstroemia sandwicensis Meisn.,2900.0,Medium,Landscape,,Low,Winter
+Myrtaceae,1117.0,Southern Mahogany,3583.0,Clematis viorna L.,2901.0,Small,Landscape,,Low,Spring
+Violaceae,1191.0,Hybrid Violet,3942.0,Senna lindheimeriana (Scheele) Irwin & Barneby,2902.0,Large,Landscape,,Medium,Summer
+Poaceae,1140.0,Northern Wildrice,3698.0,Abutilon theophrasti Medik.,2903.0,,Outdoor,,Low,Winter
+Elatinaceae,1062.0,Threestamen Waterwort,3348.0,Houstonia purpurea L. var. calycosa A. Gray,2904.0,Large,Landscape,,Medium,Summer
+Poaceae,1140.0,Woolly Fingergrass,3721.0,Verbena √óperriana Moldenke,2905.0,Medium,Indoor,,Low,Autumn
+Caryophyllaceae,1039.0,Canadian Sandspurry,3249.0,Bidens campylotheca Sch. Bip.,2906.0,Large,Indoor,,Low,Spring
+Fabaceae,1066.0,Dwarf Stickpea,3389.0,"Lechea maritima Leggett ex Britton, Sterns & Poggenb. var. virginica Hodgdon",2907.0,Medium,Landscape,,Low,Spring
+Teloschistaceae,1176.0,Orange Lichen,3909.0,Virola theiodora (Spruce ex Benth.) Warb.,2908.0,Small,Landscape,,Low,Summer
+Hydrophyllaceae,1083.0,Northpark Phacelia,3472.0,Bastardia viscosa (L.) Kunth,2909.0,Medium,Landscape,,Medium,Summer
+Brassicaceae,1027.0,Aleutian Draba,3185.0,Lampranthus vredenbergensis L. Bolus,2910.0,Small,Landscape,,Medium,Autumn
+Betulaceae,1023.0,Asian White Birch,3160.0,Pritchardia perlmanii C.E. Gemmill,2911.0,Medium,Indoor,,Low,Summer
+Asteraceae,1020.0,Singlewhorl Burrobrush,3133.0,Eriogonum pendulum S. Watson,2912.0,Medium,Outdoor,,Low,Summer
+Myrtaceae,1117.0,Coolabah,3573.0,Phoenicaulis cheiranthoides Nutt.,2913.0,Medium,Outdoor,,Low,Summer
+Fabaceae,1066.0,Candelabra Wattle,3379.0,Symphyotrichum walteri (Alexander) G.L. Nesom,2914.0,Large,Outdoor,,Medium,Winter
+Araliaceae,1014.0,Flynn's 'ohe,3043.0,Carex striata Michx. var. brevis L.H. Bailey,2915.0,Small,Indoor,,High,Summer
+Crassulaceae,1049.0,Candleholder Liveforever,3287.0,Oonopsis wardii (A. Gray) Greene,2916.0,Medium,Outdoor,,High,Spring
+Fabaceae,1066.0,Arctic Locoweed,3370.0,Oxypolis filiformis (Walter) Britton,2917.0,Large,Outdoor,,Low,Spring
+Caryophyllaceae,1039.0,Western Fringed Catchfly,3258.0,Scrophularia umbrosa Dumort.,2918.0,Large,,,High,Summer
+Cyperaceae,1053.0,Capitate Sedge,3304.0,Senecio hydrophilus Nutt.,2919.0,Medium,Indoor,,High,Winter
+Caryophyllaceae,1039.0,Western Pearlwort,3259.0,Penstemon nitidus Douglas ex Benth. var. nitidus,2920.0,Large,Landscape,,High,Summer
+Celastraceae,1040.0,Schaefferia,3261.0,Sphenopholis Scribn.,2921.0,Large,Landscape,,High,Autumn
+Fabaceae,1066.0,Schaffner's Wattle,3419.0,Sphenopholis √ópallens (Biehler) Scribn. (pro sp.),2922.0,Medium,Outdoor,,High,Spring
+Scrophulariaceae,1167.0,Granite Hedgehyssop,3872.0,Rhododendron occidentale (Torr. & A. Gray) A. Gray var. occidentale,2923.0,Medium,,,Medium,Summer
+Solanaceae,1170.0,Downy Desert-thorn,3900.0,Silene nuda (S. Watson) C.L. Hitchc. & Maguire ssp. nuda,2924.0,Small,,,High,Spring
+Campanulaceae,1035.0,Downy Lobelia,3228.0,Sagina decumbens (Elliott) Torr. & A. Gray ssp. occidentalis (S. Watson) Crow,2925.0,Small,Landscape,,Medium,Spring
+Salicaceae,1164.0,Arctic Willow,3848.0,Ammoselinum giganteum J.M. Coult. & Rose,2926.0,Small,Landscape,,Low,Autumn
+Zingiberaceae,1194.0,Cardamom,3950.0,Eurybia conspicua (Lindl.) G.L. Nesom,2927.0,Medium,Landscape,,High,Winter
+Asteraceae,1020.0,Carelessweed,3066.0,Symphyotrichum sericeum (Vent.) G.L. Nesom,2928.0,Large,Outdoor,,Medium,Summer
+Linaceae,1100.0,Laredo Flax,3544.0,Elodea nuttallii (Planch.) H. St. John,2929.0,,Landscape,,Low,Summer
+Cactaceae,1032.0,Scheer's Fishhook Cactus,3222.0,Thinopyrum √Å. L√∂ve,2930.0,Large,Indoor,,High,Spring
+Lamiaceae,1091.0,Dwarf False Pennyroyal,3492.0,Atriplex elegans (Moq.) D. Dietr. var. thornberi M.E. Jones,2931.0,Medium,Outdoor,,Low,Winter
+Saxifragaceae,1166.0,Urnflower Alumroot,3861.0,Saxifraga flagellaris Willd. ex Sternb. ssp. flagellaris Willd. ex Sternb. [excluded],2932.0,Large,Indoor,,Low,Autumn
+Zygophyllaceae,1195.0,Caribbean Caltrop,3952.0,Boltonia asteroides (L.) L'H√©r. var. asteroides,2933.0,Large,Outdoor,,Low,Winter
+Mycoporaceae,1114.0,Mycoporum Lichen,3569.0,Veratrum album L. ssp. album,2934.0,Small,Indoor,,Low,Autumn
+Cyperaceae,1053.0,Naked Sedge,3315.0,Erythronium albidum Nutt.,2935.0,Small,Indoor,,Low,Autumn
+Asteraceae,1020.0,Narrowleaf Goldenaster,3108.0,Limnanthes alba Hartw. ex Benth.,2936.0,Large,Landscape,,High,Spring
+Nephromataceae,1119.0,Sipe's Kidney Lichen,3585.0,Eriogonum gracilipes S. Watson,2937.0,Small,Landscape,,Medium,Autumn
+Poaceae,1140.0,Caribbean Fingergrass,3669.0,Symphyotrichum falcatum (Lindl.) G.L. Nesom var. commutatum (Torr. & A. Gray) G.L. Nesom,2938.0,Small,Outdoor,,High,Summer
+Asteraceae,1020.0,Arizona Ragwort,3056.0,Landolphia owariensis P. Beauv.,2939.0,Large,Outdoor,,Low,Winter
+Asteraceae,1020.0,Woolly Fleabane,3155.0,Verbena urticifolia L. var. leiocarpa L.M. Perry & Fernald,2940.0,Large,Landscape,,Low,Spring
+Campanulaceae,1035.0,Lobelia,3230.0,Juncus brachycarpus Engelm.,2941.0,Large,Landscape,,Low,Spring
+Fabaceae,1066.0,Notable Wattle,3407.0,Sphaeralcea munroana (Douglas) Spach ssp. subrhomboidea (Rydb.) Kearney,2942.0,Medium,Outdoor,,Low,Autumn
+Amaranthaceae,1006.0,Tidalmarsh Amaranth,3018.0,Ruppia L.,2943.0,Medium,Indoor,,Medium,Summer
+Asteraceae,1020.0,Chisos Mountain Brickellbush,3071.0,Cynoglossum virginianum L.,2944.0,Medium,Outdoor,,Low,Spring
+Rosaceae,1160.0,Littlehead Horkelia,3815.0,Dietes grandiflora N.E. Br.,2945.0,Small,Outdoor,,Low,Spring
+Orchidaceae,1125.0,Lady's Tresses,3616.0,Heliconia deflexa G.S. Daniels & F.G. Stiles,2946.0,Large,Landscape,,High,Spring
+Typhaceae,1184.0,Narrowleaf Cattail,3918.0,Tulipa sylvestris L.,2947.0,Medium,Outdoor,,Medium,Autumn
+Dicranaceae,1055.0,Schimper's Campylopus Moss,3330.0,Elymus pendulina (Nevski) Tzvel.,2948.0,Small,Outdoor,,Medium,Winter
+Nyctaginaceae,1120.0,Australasian Catchbirdtree,3586.0,Arthonia willeyi Tuck.,2949.0,Small,Outdoor,,High,Winter
+Amblystegiaceae,1007.0,Hygrohypnum Moss,3021.0,Astragalus lentiginosus Douglas ex Hook. var. wilsonii (Greene) Barneby,2950.0,Large,Indoor,,Low,Spring
+Graphidaceae,1075.0,Script Lichen,3456.0,Lolium rigidum Gaudin,2951.0,Medium,Outdoor,,Medium,Spring
+Asteraceae,1020.0,King's Ragwort,3103.0,Cyrtandra sessilis H. St. John & Storey,2952.0,Small,Landscape,,Low,Winter
+Fagaceae,1067.0,Nuttall Oak,3442.0,Callirhoe digitata Nutt.,2953.0,,Outdoor,,Low,Spring
+Polygonaceae,1143.0,Siskiyou Buckwheat,3746.0,Eriogonum alatum Torr. var. glabriusculum Torr.,2954.0,Small,Outdoor,,Low,Winter
+Parmeliaceae,1129.0,Parmelinopsis,3641.0,Mirabilis alipes (S. Watson) Pilz,2955.0,Medium,Landscape,,Medium,Autumn
+Lycopodiaceae,1104.0,Pennsylvania Clubmoss,3550.0,Ludwigia decurrens Walter,2956.0,Large,Landscape,,Medium,Autumn
+Iridaceae,1088.0,Dwarf Iris,3483.0,Krascheninnikovia Guldenstaedt,2957.0,Large,Landscape,,Medium,Spring
+Urticaceae,1187.0,Pennsylvania Pellitory,3924.0,"Oenothera wolfii (Munz) P.H. Raven, W. Dietr. & Stubbe",2958.0,Small,Outdoor,,High,Summer
+Rosaceae,1160.0,O'kennon's Hawthorn,3818.0,Hibiscadelphus woodii D.H. Lorence & W.L. Wagner,2959.0,Small,Outdoor,,Medium,Autumn
+Cuscutaceae,1052.0,Globe Dodder,3299.0,Dryopteris √óleedsii Wherry,2960.0,Large,,,Low,Spring
+Asteraceae,1020.0,Carolina Elephantsfoot,3067.0,Lactuca floridana (L.) Gaertn. var. villosa (Jacq.) Cronquist,2961.0,Medium,Outdoor,,Low,Autumn
+Ranunculaceae,1155.0,Carolina Larkspur,3778.0,Monolopia gracilens A. Gray,2962.0,Small,Outdoor,,Medium,Winter
+Acanthaceae,1000.0,Carolina Scalystem,3003.0,Layia gaillardioides (Hook. & Arn.) DC.,2963.0,Small,Indoor,,High,Spring
+Asteraceae,1020.0,Seaside Nehe,3128.0,Lasiacis sorghoidea (Desv. ex Ham.) Hitchc. & Chase var. patentiflora (Hitchc. & Chase) Davidse,2964.0,Small,Outdoor,,High,Autumn
+Marantaceae,1108.0,Thaumatococcus,3563.0,Potentilla hippiana Lehm.,2965.0,Medium,Indoor,,Medium,Summer
+Euphorbiaceae,1065.0,Sebastian-bush,3363.0,Digitaria eriantha Steud. ssp. pentzii (Stent) Kok,2966.0,Medium,Landscape,,Low,Winter
+Poaceae,1140.0,Carpetgrass,3670.0,Erigeron lanatus Hook.,2967.0,Small,Landscape,,Low,Summer
+Parmeliaceae,1129.0,Hypotrachyna Lichen,3636.0,Senna hirsuta (L.) Irwin & Barneby var. hirsuta,2968.0,Large,Indoor,,Low,Winter
+Asteraceae,1020.0,Elliott's Goldenrod,3081.0,Ipomoea wrightii A. Gray,2969.0,Large,Indoor,,High,Autumn
+Fabaceae,1066.0,Copaifera,3383.0,Thelypodium wrightii A. Gray,2970.0,,Indoor,,Medium,Winter
+Cyperaceae,1053.0,Quebec Sedge,3317.0,Pertusaria wulfenioides de Lesd.,2971.0,Medium,Landscape,,Medium,Autumn
+Poaceae,1140.0,Pitchfork Crowngrass,3702.0,Wullschlaegelia Rchb. f.,2972.0,Medium,,,Medium,Autumn
+Brassicaceae,1027.0,Southern Pepperwort,3204.0,Aquilegia flavescens S. Watson,2973.0,Small,Indoor,,Medium,Winter
+Asteraceae,1020.0,Oneflower Fleabane,3110.0,Nymphoides peltata (S.G. Gmel.) Kuntze,2974.0,Small,Landscape,,High,Summer
+Apiaceae,1011.0,Western Sandparsley,3036.0,Castilleja flava S. Watson var. flava,2975.0,Large,Indoor,,Low,Autumn
+Lamiaceae,1091.0,Smith's Mint,3504.0,Lysimachia √óproducta (A. Gray) Fernald (pro sp.),2976.0,Large,Outdoor,,High,Winter
+Fabaceae,1066.0,Illinois Bundleflower,3400.0,Astragalus flavus Nutt.,2977.0,Large,Landscape,,Low,Spring
+Asteraceae,1020.0,Threetooth Ragwort,3142.0,Galium verum L.,2978.0,Large,Outdoor,,Medium,Winter
+Hydrophyllaceae,1083.0,Southern Sierra Phacelia,3474.0,Anemone ranunculoides L.,2979.0,Large,Indoor,,Medium,Autumn
+Campanulaceae,1035.0,Sheepbit,3233.0,Eriastrum luteum (Benth.) H. Mason,2980.0,Small,Indoor,,Medium,Summer
+Ramalinaceae,1154.0,Cartilage Lichen,3775.0,Holocarpha virgata (A. Gray) D.D. Keck ssp. virgata,2981.0,Medium,,,Low,Winter
+Cyperaceae,1053.0,Littlehead Nutrush,3313.0,Iris chrysophylla Howell,2982.0,Medium,Indoor,,Medium,Autumn
+Onagraceae,1122.0,New Mexico Beeblossom,3600.0,Huperzia taxifolia (Sw.) Trevis.,2983.0,Large,Outdoor,,High,Autumn
+Asteraceae,1020.0,Oak Creek Ragwort,3109.0,Cienfuegosia yucatanensis Millsp.,2984.0,Small,Indoor,,Low,Spring
+Fabaceae,1066.0,Ticktrefoil,3427.0,Luculia intermedia Hutch.,2985.0,Medium,Outdoor,,High,Spring
+Brassicaceae,1027.0,Wright's Thelypody,3207.0,Catapyrenium zahlbruckneri (Hasse) J.W. Thomson,2986.0,Small,Outdoor,,High,Summer
+Aristolochiaceae,1016.0,Littlebrownjug,3051.0,Sisyrinchium rosulatum E.P. Bicknell - europe,20281.0,Large,Outdoor,,Medium,Spring
+Poaceae,1140.0,Littleseed Canarygrass,3689.0,Isoetes melanospora Engelm. - ,20981.0,Large,,,Low,Winter
+Fagaceae,1067.0,Interior Live Oak,3441.0,Quercus macrocarpa Michx. - 12m,21251.0,Large,Outdoor,,Medium,Spring
+Graphidaceae,1075.0,Elegant Script Lichen,3455.0,Calystegia macrostegia (Greene) Brummitt ssp. arida (Greene) Brummitt - lei,24501.0,,Outdoor,,High,Spring
+Fabaceae,1066.0,Yellow Milkvetch,3434.0,Isodendrion A. Gray Light,24511.0,Large,Outdoor,,High,Summer
+Poaceae,1140.0,Amazon Sprangletop,3661.0,Calliergon macounii Karcz.,25161.0,Large,Landscape,,Low,Summer
+Brassicaceae,1027.0,Wallflower Phoenicaulis,3206.0,Penstemon davidsonii Greene var. menziesii (D.D. Keck) Cronquist Asia,25301.0,Small,Indoor,,Low,Spring
+Araceae,1013.0,Chinese Taro,3041.0,Plagiobothrys parishii I.M. Johnst. F21,26091.0,Large,,,High,Summer
+Bryaceae,1028.0,Bryum Moss,3208.0,Hieracium glomeratum Froel. Xx,26761.0,Medium,Indoor,,High,Autumn
+Rosaceae,1160.0,Quillaja,3821.0,Rinodina milvina (Wahlenb.) Th. Fr. South Americas,27061.0,Small,Landscape,,Medium,Spring
+Brassicaceae,1027.0,Park Rockcress,3198.0,Anulocaulis leiosolenus (Torr.) Standl. var. howardii Spellenb. & Wootten Africa,28211.0,Large,Landscape,,Low,Spring
+Lauraceae,1092.0,Canelillo,3509.0,Oonopsis wardii (A. Gray) Greene g23,29161.0,Large,Indoor,,High,Spring
+Hypnaceae,1086.0,Hypnum Moss,3479.0,Astragalus lentiginosus Douglas ex Hook. var. wilsonii (Greene) Barneby - fea,29501.0,Medium,Indoor,,High,Spring
+Euphorbiaceae,1065.0,Variable Sandmat,3365.0,Castilleja affinis Hook. & Arn. ssp. affinis,2198.0,Medium,Landscape,,Low,Summer
+Gentianaceae,1071.0,Catchfly Prairie Gentian,3449.0,Betula platyphylla Sukaczev var. platyphylla,2050.0,Large,Outdoor,,Medium,Summer
+Poaceae,1140.0,Purple Sandgrass,3706.0,Punctelia subrudecta (Nyl.) Krog,2666.0,Medium,Outdoor,,Medium,Autumn
+Nyctaginaceae,1120.0,Southwestern Ringstem,3590.0,Gouania hillebrandii Oliv. ex Hillebr.,2399.0,Large,Outdoor,,High,Autumn
+Scrophulariaceae,1167.0,Maritime Eyebright,3879.0,Lecidella effugiens (Nilson) Knoph & Hertel,2485.0,Small,Outdoor,,Medium,Autumn
+Cyperaceae,1053.0,Baldwin's Spikerush,3301.0,Solidago altissima L.,2143.0,Large,Outdoor,,High,Spring
+Aristolochiaceae,1016.0,Littlebrownjug,3051.0,Sisyrinchium rosulatum E.P. Bicknell - europe,20281.0,Large,Outdoor,,Medium,Spring
+Poaceae,1140.0,Amazon Sprangletop,3661.0,Calliergon macounii Karcz.,25161.0,Large,Landscape,,Low,Summer
+Asteraceae,1020.0,Spotted Joe Pye Weed,3137.0,Crataegus mendosa Beadle,2012.0,Large,Outdoor,,Low,Autumn
+Boraginaceae,1025.0,Siberian Sea Rosemary,3179.0,Eriogonum heermannii Durand & Hilg. var. heermannii,2417.0,Small,Landscape,,High,Autumn
+Orchidaceae,1125.0,Autumn Coralroot,3610.0,Asplenium plenum E.P. St. John ex Small,2731.0,Large,Landscape,,Medium,Autumn
+Rosaceae,1160.0,Tampa Blackberry,3828.0,Prunus persica (L.) Batsch,2622.0,Medium,Landscape,,High,Summer
+Salicaceae,1164.0,Greenscale Willow,3852.0,Astragalus alpinus L. var. alpinus,2019.0,Medium,Indoor,,Medium,Autumn
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Elymus churchii J.J.N. Campb.,2189.0,Large,Landscape,,Medium,Winter
+Brachytheciaceae,1026.0,Brachythecium Moss,3182.0,Centaurea bovina Velen.,2620.0,Medium,Outdoor,,High,Summer
+Asteraceae,1020.0,Salinas Valley Goldfields,3125.0,Bromus inermis Leyss. ssp. pumpellianus (Scribn.) Wagnon var. pumpellianus (Scribn.) C.L. Hitchc.,2665.0,Small,Indoor,,High,Summer
+Betulaceae,1023.0,Green Alder,3161.0,Chamaesyce pergamena (Small) Small,2738.0,Large,Outdoor,,High,Winter
+Ranunculaceae,1155.0,Colorado Buttercup,3779.0,Arabis fernaldiana Rollins var. fernaldiana,2610.0,,Outdoor,,Medium,Autumn
+Ericaceae,1063.0,Western Azalea,3355.0,Pedicularis sudetica Willd. ssp. interior (Hult√©n) Hult√©n,2839.0,Large,Landscape,,High,Autumn
+Boraginaceae,1025.0,Cliffdweller's Cryptantha,3165.0,Draba pauciflora R. Br.,2315.0,Large,Landscape,,Low,Summer
+Polygonaceae,1143.0,Fowler's Knotweed,3739.0,Dicranella heteromalla (Hedw.) Schimp.,2250.0,Large,Indoor,,Medium,Winter
+Polypodiaceae,1144.0,Resurrection Fern,3753.0,Leptochloa panicoides (J. Presl) Hitchc.,2022.0,Large,Landscape,,High,Autumn
+Ranunculaceae,1155.0,Carolina Larkspur,3778.0,Monolopia gracilens A. Gray,2962.0,Small,Outdoor,,Medium,Winter
+Asteraceae,1020.0,Pineland False Sunflower,3115.0,Schiedeella Schltr.,2474.0,Large,Indoor,,Medium,Spring
+Orchidaceae,1125.0,Autumn Coralroot,3610.0,Asplenium plenum E.P. St. John ex Small,2731.0,Large,Landscape,,Medium,Autumn
+Fagaceae,1067.0,Bartram Oak,3435.0,Anthemis L.,2167.0,Medium,Outdoor,,High,Winter
+Polygonaceae,1143.0,Chaparral Buckwheat,3737.0,Myosotis L.,2334.0,Medium,Landscape,,Low,Spring
+Lamiaceae,1091.0,Spearmint,3505.0,Ceanothus gloriosus J.T. Howell var. porrectus J.T. Howell,2553.0,Small,Outdoor,,Low,Summer
+Araceae,1013.0,Chinese Taro,3041.0,Plagiobothrys parishii I.M. Johnst. F21,26091.0,Large,Landscape,,High,Summer
+Anacardiaceae,1008.0,Smooth Sumac,3023.0,Ramalina paludosa B. Moore,2158.0,Medium,Outdoor,,Medium,Summer
+Cyperaceae,1053.0,Kral's Sedge,3311.0,Grimmia hamulosa Lesq.,2378.0,,Outdoor,,Low,Autumn
+Parmeliaceae,1129.0,Parmelinopsis,3641.0,Mirabilis alipes (S. Watson) Pilz,2955.0,Medium,Landscape,,Medium,Autumn
+Brassicaceae,1027.0,Brown Mustard,3187.0,Antennaria √ómacounii Greene (pro sp.),2671.0,Medium,Landscape,,Medium,Autumn
+Fabaceae,1066.0,Balloon Sack Clover,3372.0,Cyclachaena xanthiifolia (Nutt.) Fresen.,2151.0,Medium,Landscape,,High,Autumn
+Parmeliaceae,1129.0,Beard Lichen,3631.0,Crepis nana Richardson ssp. nana,2272.0,Small,Indoor,,Medium,Summer
+Fabaceae,1066.0,Manystem Pea,3404.0,Aniba bracteata (Nees) Mez,2148.0,Medium,Outdoor,,Low,Spring
+Theaceae,1177.0,Tea,3910.0,Malus sargentii Rehder,2742.0,Large,Landscape,,Low,Summer
+Lamiaceae,1091.0,Reverchon's False Pennyroyal,3501.0,Paspalum notatum Fluegg√© var. saurae Parodi,2062.0,Small,Indoor,,Low,Autumn
+Boraginaceae,1025.0,Cretan Viper's Bugloss,3166.0,Opuntia chisosensis (Anthony) D.J. Ferguson,2186.0,Medium,Landscape,,Medium,Autumn
+Polemoniaceae,1141.0,Needleleaf Navarretia,3726.0,Linum bienne Mill.,2603.0,Medium,Outdoor,,Medium,Winter
+Cornaceae,1048.0,Redosier Dogwood,3286.0,Plantago coronopus L.,2122.0,Small,Outdoor,,Low,Summer
+Cyperaceae,1053.0,Quebec Sedge,3317.0,Pertusaria wulfenioides de Lesd.,2971.0,Medium,Landscape,,Medium,Autumn
+Fabaceae,1066.0,Argentine Screwbean,3371.0,Carissa macrocarpa (Eckl.) A. DC.,2021.0,Small,Landscape,,Medium,Winter
+Amaranthaceae,1006.0,Philoxerus,3017.0,Aplectrum hyemale (Muhl. ex Willd.) Torr.,2004.0,Medium,Landscape,,Low,Spring
+Fabaceae,1066.0,Royal Snoutbean,3418.0,Setaria palmifolia (J. Koenig) Stapf,2605.0,Large,Outdoor,,Low,Spring
+Cyperaceae,1053.0,Pine Barren Beaksedge,3316.0,Pleurothallis domingensis Cogn.,2381.0,Large,Landscape,,Medium,Winter
+Rutaceae,1163.0,Rue,3847.0,Poa abbreviata R. Br. ssp. pattersonii (Vasey) √Å. L√∂ve & D. L√∂ve & Kapoor,2621.0,Small,Indoor,,High,Autumn
+Cladoniaceae,1043.0,Cup Lichen,3273.0,Cyphelium brachysporum Nadv.,2815.0,Large,Landscape,,Medium,Winter
+Onagraceae,1122.0,Small Enchanter's Nightshade,3602.0,Phemeranthus parviflorus (Nutt.) Kiger,2842.0,Small,Indoor,,Low,Winter
+Polemoniaceae,1141.0,Yellow Woollystar,3733.0,Phoradendron macrophyllum (Engelm.) Cockerell ssp. macrophyllum,2203.0,Small,Outdoor,,Medium,Autumn
+Gentianaceae,1071.0,Harvestbells,3451.0,Galactia heterophylla A. Gray,2366.0,Small,,,Medium,Summer
+Asteraceae,1020.0,Leafy Rockdaisy,3106.0,Phacelia egena (Greene ex Brand) Greene ex J.T. Howell,2460.0,Large,Outdoor,,Medium,Summer
+Uncertain Ascomycota Family,1186.0,Hassea Lichen,3921.0,Trifolium canescens Willd.,2367.0,Small,Indoor,,High,Spring
+Fabaceae,1066.0,Blue Wild Indigo,3376.0,Vernonia √óconcinna Gleason (pro sp.),2448.0,Large,Landscape,,Medium,Autumn
+Boraginaceae,1025.0,Siberian Sea Rosemary,3179.0,Eriogonum heermannii Durand & Hilg. var. heermannii,2417.0,Small,Landscape,,High,Autumn
+Polygonaceae,1143.0,Reveal's Buckwheat,3745.0,"Phragmites australis (Cav.) Trin. ex Steud. ssp. americanus Saltonst., P.M. Peterson & Soreng",2025.0,Medium,Landscape,,Medium,Winter
+Parmeliaceae,1129.0,Ahti's Neofuscelia Lichen,3630.0,Polysporina urceolata (Anzi) Brodo,2649.0,Large,Indoor,,High,Spring
+Papaveraceae,1128.0,California Poppy,3625.0,Centaurea stoebe L. ssp. micranthos (Gugler) Hayek,2828.0,Large,Landscape,,High,Summer
+Bartramiaceae,1021.0,Bartramidula Moss,3157.0,Erigeron versicolor (Greenm.) G.L. Nesom,2168.0,Large,Landscape,,High,Autumn
+Violaceae,1191.0,Isodendrion,3943.0,Quercus √óhowellii Tucker,2437.0,Small,Landscape,,Medium,Spring
+Rosaceae,1160.0,Hansen's Cinquefoil,3810.0,Tephrosia florida (F.G. Dietr.) C.E. Wood,2330.0,Large,Landscape,,High,Autumn
+Scrophulariaceae,1167.0,Elmer's Snapdragon,3870.0,Dudleya candelabrum Rose,2147.0,Small,Landscape,,Medium,Summer
+Pteridaceae,1151.0,Indian's Dream,3771.0,Quercus macrocarpa Michx.,2125.0,Large,Outdoor,,High,Winter
+Parmeliaceae,1129.0,Beard Lichen,3631.0,Matricaria discoidea DC.,2254.0,Large,Indoor,,Low,Summer
+Poaceae,1140.0,Palmgrass,3699.0,Nephroma helveticum Ach. ssp. sipeanum (Gyel.) Goward & Ahti,2781.0,Medium,Outdoor,,Medium,Winter
+Asteraceae,1020.0,Coastal Tarweed,3072.0,Descurainia pinnata (Walter) Britton ssp. menziesii (DC.) Detling,2531.0,Medium,Outdoor,,Low,Autumn
+Parmeliaceae,1129.0,Beard Lichen,3631.0,Matricaria discoidea DC.,2254.0,Large,Indoor,,Low,Summer
+Lamiaceae,1091.0,Smith's Mint,3504.0,Lysimachia √óproducta (A. Gray) Fernald (pro sp.),2976.0,Large,Outdoor,,High,Winter
+Brassicaceae,1027.0,Fringepod,3191.0,Trichodon cylindricus (Hedw.) Schimp.,2881.0,Medium,Outdoor,,Low,Summer
+Fabaceae,1066.0,Michaux's Snoutbean,3405.0,Antitrichia californica Sull.,2133.0,Medium,Indoor,,High,Winter
+Poaceae,1140.0,Mission Grass,3691.0,Agapanthus L'H√©r.,2007.0,Medium,Outdoor,,High,Autumn
+Cucurbitaceae,1051.0,Slender Cyclanthera,3297.0,Bartramiopsis Kindb.,2070.0,Small,Outdoor,,Medium,Winter
+Boraginaceae,1025.0,Borage,3164.0,Erigeron uniflorus L. ssp. eriocephalus (J. Vahl) Cronquist,2585.0,Large,Indoor,,Low,Winter
+Zingiberaceae,1194.0,Cardamom,3950.0,Eurybia conspicua (Lindl.) G.L. Nesom,2927.0,Medium,Landscape,,High,Winter
+Hymenophyllaceae,1085.0,Dotted Bristle Fern,3478.0,Silene tayloriae (B.L. Rob.) Hult√©n,2624.0,Medium,Outdoor,,Low,Summer
+Celastraceae,1040.0,Schaefferia,3261.0,Sphenopholis Scribn.,2921.0,Large,Landscape,,High,Autumn
+Piperaceae,1136.0,Hawai'i Peperomia,3652.0,Desmanthus illinoensis (Michx.) MacMill. ex B.L. Rob. & Fernald,2443.0,Large,Indoor,,Medium,Summer
+Ranunculaceae,1155.0,Cursed Buttercup,3781.0,Campanula glomerata L.,2239.0,Small,Outdoor,,High,Spring
+Zingiberaceae,1194.0,Mango Ginger,3951.0,Mentha spicata L.,2822.0,Large,Landscape,,Low,Winter
+Cyperaceae,1053.0,Australian Flatsedge,3300.0,Asclepias scaposa Vail,2074.0,Large,Outdoor,,High,Summer
+Violaceae,1191.0,Salad Violet,3944.0,Panicum miliaceum L.,2658.0,,Indoor,,Medium,Summer
+Portulacaceae,1147.0,Goodding's Fameflower,3759.0,Arctostaphylos hookeri G. Don,2428.0,Small,Landscape,,High,Autumn
+Polemoniaceae,1141.0,Downy Phlox,3724.0,Celastrus L.,2090.0,Large,Outdoor,,High,Winter
+Rosaceae,1160.0,Small Burnet,3826.0,Talinum gooddingii P. Wilson,2361.0,Medium,Indoor,,High,Autumn
+Ranunculaceae,1155.0,Cursed Buttercup,3781.0,Campanula glomerata L.,2239.0,Small,Outdoor,,High,Spring
+Cactaceae,1032.0,Kingcup Cactus,3218.0,Tricharia cretacea Vezda,2880.0,Small,Outdoor,,High,Spring
+Myrtaceae,1117.0,Smithton Peppermint Gum,3582.0,Adiantum fragile Sw. var. fragile,2337.0,Medium,Landscape,,High,Summer
+Fabaceae,1066.0,Piedmont Breadroot,3411.0,Eurystyles Wawra,2233.0,Medium,Indoor,,High,Winter
+Cistaceae,1042.0,Virginia Pinweed,3272.0,Keckiella Straw,2461.0,Large,Landscape,,High,Winter
+Funariaceae,1069.0,Funaria Moss,3446.0,Cystopteris √óillinoensis R.C. Moran,2099.0,Small,Outdoor,,Low,Spring
+Asteraceae,1020.0,Resindot Sunflower,3122.0,Eopyrenula R.C. Harris,2299.0,Medium,Indoor,,High,Winter
+Fabaceae,1066.0,Copaifera,3383.0,Thelypodium wrightii A. Gray,2970.0,Large,,,Medium,Winter
+Ericaceae,1063.0,Western Azalea,3355.0,Pedicularis sudetica Willd. ssp. interior (Hult√©n) Hult√©n,2839.0,,Landscape,,High,Autumn
+Apocynaceae,1012.0,Amatungulu,3037.0,Hygrohypnum subeugyrium (Renauld & Cardot) Broth.,2440.0,Medium,Indoor,,Medium,Autumn
+Aspleniaceae,1019.0,Ruffled Spleenwort,3054.0,Pennisetum petiolare (Hochst.) Chiov.,2629.0,Small,Outdoor,,High,Autumn
+Apiaceae,1011.0,Mock Parsley,3031.0,Allium vineale L. ssp. compactum (Thuill.) Coss. & Germ.,2207.0,Medium,Landscape,,Medium,Summer
+Papaveraceae,1128.0,Tufted Poppy,3629.0,Heuchera cylindrica Douglas ex Hook. var. cylindrica,2725.0,Large,,,Low,Autumn
+Zygophyllaceae,1195.0,Caribbean Caltrop,3952.0,Boltonia asteroides (L.) L'H√©r. var. asteroides,2933.0,Large,Outdoor,,Low,Winter
+Malvaceae,1107.0,Scarlet Globemallow,3556.0,Aristida simpliciflora Chapm.,2820.0,Small,Indoor,,Medium,Winter
+Asteraceae,1020.0,Awapa Fleabane,3059.0,Senecio arizonicus Greene,2040.0,Large,Landscape,,Medium,Winter
+Rubiaceae,1161.0,Venus' Pride,3839.0,Gratiola graniticola D. Estes,2363.0,Large,Outdoor,,Low,Autumn
+Cactaceae,1032.0,Roetter's Hedgehog Cactus,3221.0,Achnatherum hendersonii (Vasey) Barkworth,2420.0,Large,Indoor,,Medium,Summer
+Polemoniaceae,1141.0,Grayleaf Phlox,3725.0,Euphorbia pulcherrima Willd. ex Klotzsch,2648.0,Medium,Landscape,,Medium,Winter
+Scrophulariaceae,1167.0,Sudetic Lousewort,3891.0,Potentilla concinna Richardson var. bicrenata (Rydb.) S.L. Welsh & B.C. Johnst.,2290.0,Small,Indoor,,Medium,Summer
+Flacourtiaceae,1068.0,Cuero De Rana,3444.0,Sclerocactus parviflorus Clover & Jotter,2796.0,Medium,Indoor,,Low,Winter
+Poaceae,1140.0,Rock Panicgrass,3708.0,Echinochloa crus-pavonis (Kunth) Schult. var. crus-pavonis,2382.0,Small,Landscape,,Low,Spring
+Polygonaceae,1143.0,Sulphur-flower Buckwheat,3748.0,Potentilla glandulosa Lindl. ssp. hansenii (Greene) D.D. Keck,2402.0,Medium,Landscape,,Medium,Winter
+Arecaceae,1015.0,Syagrus,3049.0,Horkelia fusca Lindl. ssp. pseudocapitata (Rydb. ex Howell) D.D. Keck,2498.0,Small,Indoor,,High,Winter
+Apiaceae,1011.0,Cedar Breaks Springparsley,3029.0,Woodwardia areolata (L.) T. Moore,2567.0,Small,Outdoor,,Low,Spring
+Parmeliaceae,1129.0,Ahti's Neofuscelia Lichen,3630.0,Polysporina urceolata (Anzi) Brodo,2649.0,Large,Indoor,,High,Spring
+Boraginaceae,1025.0,Wild Comfrey,3181.0,Julella vitrispora (Cooke & Harkness) M.E. Barr,2458.0,Small,Indoor,,Medium,Summer
+Asteraceae,1020.0,Field Sowthistle,3086.0,Carex granularis Muhl. ex Willd.,2492.0,Large,Outdoor,,Medium,Summer
+Cactaceae,1032.0,Pineapple Cactus,3220.0,Pelexia Poit. ex Lindl.,2385.0,Small,Outdoor,,High,Autumn
+Sphagnaceae,1172.0,Girgensohn's Sphagnum,3904.0,Diplazium striatum (L.) C. Presl,2838.0,Medium,Outdoor,,High,Summer
+Nyctaginaceae,1120.0,Burrowing Four O'clock,3587.0,Holocarpha obconica (J.C. Clausen & D.D. Keck) D.D. Keck ssp. obconica,2737.0,Medium,Indoor,,Medium,Autumn
+Fabaceae,1066.0,Egg Milkvetch,3390.0,Leptogium rugosum Sierk,2732.0,Small,Landscape,,Medium,Winter
+Saxifragaceae,1166.0,Threeparted Miterwort,3859.0,Houstonia acerosa (A. Gray) A. Gray ex Benth. & Hook. f.,2564.0,Small,Indoor,,Low,Autumn
+Alismataceae,1005.0,Guyanese Arrowhead,3016.0,Baptisia australis (L.) R. Br. var. aberrans (Larisey) M. Mendenhall,2102.0,Medium,Landscape,,Medium,Summer
+Liliaceae,1098.0,White Fawnlily,3540.0,Solorinella Anzi,2812.0,Medium,Outdoor,,Low,Summer
+Lamiaceae,1091.0,Mexican Skullcap,3499.0,Lecidea plebeja Nyl.,2484.0,Medium,Outdoor,,Low,Spring
+Cactaceae,1032.0,Texas Pricklypear,3224.0,Malus toringo (Siebold) Siebold ex de Vriese,2874.0,Large,Landscape,,Medium,Spring
+Caprifoliaceae,1038.0,American Black Elderberry,3239.0,Rhus glabra L.,2806.0,Large,Landscape,,High,Spring
+Zingiberaceae,1194.0,Mango Ginger,3951.0,Mentha spicata L.,2822.0,Large,Landscape,,Low,Winter
+Polygonaceae,1143.0,Reveal's Buckwheat,3745.0,"Phragmites australis (Cav.) Trin. ex Steud. ssp. americanus Saltonst., P.M. Peterson & Soreng",2025.0,Medium,Landscape,,Medium,Winter
+Oleaceae,1121.0,Privet,3595.0,Parmotrema dominicanum (Vain.) Hale,2256.0,Large,Indoor,,High,Summer
+Collemataceae,1045.0,Luzon Jelly Lichen,3279.0,Monarda citriodora Cerv. ex Lag. ssp. austromontana (Epling) Scora,2486.0,Large,Outdoor,,Low,Summer
+Simmondsiaceae,1169.0,Jojoba,3897.0,Laetia procera (Poepp.) Eichl.,2227.0,Medium,Outdoor,,Medium,Winter
+Asteraceae,1020.0,Beaver Mountain Ragwort,3060.0,Parasenecio auriculatus (DC.) J.R. Grant,2279.0,Large,Outdoor,,Low,Autumn
+Lythraceae,1105.0,Pukamole,3552.0,Usnea michauxii I. Tav.,2535.0,Small,Landscape,,High,Spring
+Sphagnaceae,1172.0,Girgensohn's Sphagnum,3904.0,Diplazium striatum (L.) C. Presl,2838.0,Medium,Outdoor,,High,Summer
+Cucurbitaceae,1051.0,Luffa,3296.0,Scutellaria ovata Hill ssp. pseudoarguta Epling,2414.0,Small,Outdoor,,Medium,Spring
+Asteraceae,1020.0,Shrubland Dubautia,3131.0,Rheum rhabarbarum L.,2345.0,,Indoor,,Low,Spring
+Marantaceae,1108.0,Thaumatococcus,3563.0,Potentilla hippiana Lehm.,2965.0,Medium,Indoor,,Medium,Summer
+Crassulaceae,1049.0,Oregon Stonecrop,3290.0,Myrsine pukooensis (Levl.) Hosaka,2542.0,Large,Landscape,,Medium,Spring
+Asteraceae,1020.0,Resindot Sunflower,3122.0,Eopyrenula R.C. Harris,2299.0,Medium,Indoor,,High,Winter
+Cladoniaceae,1043.0,Cup Lichen,3273.0,Cyphelium brachysporum Nadv.,2815.0,Large,Landscape,,Medium,Winter
+Saxifragaceae,1166.0,Allegheny Brookfoam,3854.0,Philoxerus portulacoides A. St. Hil.,2630.0,Small,Landscape,,High,Summer
+Theaceae,1177.0,Tea,3910.0,Malus sargentii Rehder,2742.0,Large,Landscape,,Low,Summer
+Lecanoraceae,1093.0,Rim Lichen,3513.0,Paspalidium chapmanii (Vasey) Pohl,2171.0,Small,Indoor,,Low,Spring
+Rosaceae,1160.0,Arizona Whitefeather,3798.0,Tetraplasandra flynnii Lowry & K.R. Wood,2333.0,Medium,Landscape,,High,Spring
+Cyperaceae,1053.0,Buxbaum's Sedge,3303.0,Machaeranthera carnosa (A. Gray) G.L. Nesom,2769.0,Medium,Indoor,,Medium,Summer
+Convolvulaceae,1047.0,Bejuco De Puerco,3283.0,Solidago latissimifolia Mill.,2293.0,Small,,,Medium,Summer
+Arecaceae,1015.0,Syagrus,3049.0,Horkelia fusca Lindl. ssp. pseudocapitata (Rydb. ex Howell) D.D. Keck,2498.0,Small,Indoor,,High,Winter
+Myrsinaceae,1116.0,Marlberry,3571.0,Miriquidica leucophaea (Fl√∂rke ex Rabenh.) Hertel & Rambold,2537.0,Medium,Outdoor,,Medium,Autumn
+Parmeliaceae,1129.0,Punctelia,3643.0,Parmelinopsis Elix & Hale,2612.0,Small,Outdoor,,Medium,Autumn
+Brassicaceae,1027.0,Tenweeks Stock,3205.0,Spiraea corymbosa Raf.,2767.0,Large,Outdoor,,Medium,Spring
+Campanulaceae,1035.0,Dane's Blood,3227.0,Githopsis tenella Morin,2885.0,Small,Indoor,,Medium,Autumn
+Cyperaceae,1053.0,Pine Barren Beaksedge,3316.0,Pleurothallis domingensis Cogn.,2381.0,Large,Landscape,,Medium,Winter
+Poaceae,1140.0,Carpetgrass,3670.0,Erigeron lanatus Hook.,2967.0,Small,Landscape,,Low,Summer
+Malvaceae,1107.0,Scarlet Globemallow,3556.0,Aristida simpliciflora Chapm.,2820.0,Small,Indoor,,Medium,Winter
+Fabaceae,1066.0,Wilson's Milkvetch,3432.0,Typha angustifolia L.,2561.0,Medium,Indoor,,High,Spring
+Orchidaceae,1125.0,Hachuela,3615.0,Senna artemisioides (Gaudich. ex DC.) Randell ssp. helmsii (Symon) Randell,2104.0,Medium,Outdoor,,High,Spring
+Fabaceae,1066.0,Arctic Locoweed,3370.0,Oxypolis filiformis (Walter) Britton,2917.0,Large,Outdoor,,Low,Spring
+Commelinaceae,1046.0,Birdbill Dayflower,3282.0,Calendula arvensis L.,2318.0,Small,Landscape,,High,Winter
+Asteraceae,1020.0,Eared Indian Plantain,3079.0,Cladonia humilis (With.) J.R. Laundon,2229.0,Small,Outdoor,,Medium,Spring
+Asteraceae,1020.0,Gila Thistle,3089.0,Ctenitis squamigera (Hook. & Arn.) Copeland,2601.0,Small,Landscape,,Low,Summer
+Scrophulariaceae,1167.0,Hedgehyssop,3874.0,Astragalus douglasii (Torr. & A. Gray) A. Gray var. douglasii,2608.0,Large,Indoor,,Low,Spring
+Solorinellaceae,1171.0,Solorinella Lichen,3903.0,Ranunculus sceleratus L. var. multifidus Nutt.,2231.0,Medium,Outdoor,,High,Summer
+Fabaceae,1066.0,Alefeld's Pea,3367.0,Yucca pallida McKelvey,2891.0,Medium,,,Low,Spring
+Dryopteridaceae,1060.0,Hemidictyum,3338.0,"Pediomelum piedmontanum J.R. Allison, M.W. Morris & A.N. Egan",2633.0,Small,Landscape,,High,Summer
+Boraginaceae,1025.0,Fulvous Popcornflower,3168.0,Drosera capillaris Poir.,2641.0,Medium,Indoor,,Low,Spring
+Apiaceae,1011.0,Turnip-root Chervil,3034.0,Mitella caulescens Nutt.,2788.0,,Outdoor,,Low,Autumn
+Uncertain Ascomycota Family,1186.0,Hassea Lichen,3921.0,Haematoxylum L.,2386.0,Large,Indoor,,High,Winter
+Poaceae,1140.0,Siberian Oatgrass,3709.0,Eriogonum umbellatum Torr. var. goodmanii Reveal,2362.0,Medium,Landscape,,Low,Summer
+Parmeliaceae,1129.0,Beard Lichen,3631.0,Chrysanthemum majus (Desf.) Asch.,2238.0,Medium,Indoor,,High,Winter
+Saxifragaceae,1166.0,Roundleaf Alumroot,3856.0,Muhlenbergia Schreb.,2554.0,Large,,,Low,Summer
+Pottiaceae,1149.0,Tortula Moss,3765.0,Citrus limetta Risso,2088.0,Large,Indoor,,Medium,Summer
+Asteraceae,1020.0,Woodland Lettuce,3152.0,Glandularia chiricahensis Umber,2182.0,Medium,,,Low,Spring
+Poaceae,1140.0,Skeletongrass,3710.0,Pleopeltis thyssanolepis (A. Braun ex Klotzsch) Andrews & Windham [excluded],2041.0,Large,Outdoor,,Medium,Summer
+Asteraceae,1020.0,Queen-devil Hawkweed,3120.0,Rinodina silicicola de Lesd.,2705.0,Large,Landscape,,Medium,Autumn
+Fabaceae,1066.0,Peanut Clover,3409.0,Circaea alpina L. ssp. alpina,2792.0,Medium,Indoor,,Medium,Spring
+Dryopteridaceae,1060.0,Cliff Fern,3336.0,Lesquerella congesta Rollins,2269.0,Medium,Outdoor,,High,Winter
+Lichinaceae,1097.0,Pyrenopsis Lichen,3518.0,Solorina octospora (Arnold) Arnold,2188.0,Small,Indoor,,High,Spring
+Poaceae,1140.0,Wedgescale,3716.0,Synthyris reniformis (Douglas ex Benth.) Benth. var. cordata A. Gray,2810.0,Medium,Landscape,,Medium,Autumn
+Asteraceae,1020.0,Hawkweed,3101.0,Chamaecrista glandulosa (L.) Greene var. glandulosa,2453.0,Medium,Landscape,,Medium,Autumn
+Rhamnaceae,1157.0,Hairyfruit Chewstick,3791.0,Lupinus elegans Kunth,2291.0,Medium,Indoor,,Medium,Spring
+Poaceae,1140.0,Bur Bristlegrass,3668.0,Baccharis neglecta Britton,2718.0,Small,Outdoor,,Medium,Winter
+Saxifragaceae,1166.0,Heartleaf Saxifrage,3855.0,Rhynchosia michauxii Vail,2536.0,Large,Indoor,,Medium,Spring
+Asteraceae,1020.0,Coastal Tarweed,3072.0,Descurainia pinnata (Walter) Britton ssp. menziesii (DC.) Detling,2531.0,Medium,,,Low,Autumn
+Cistaceae,1042.0,Chisos Mountain Pinweed,3270.0,Brachythecium trachypodium (Brid.) Schimp.,2113.0,Medium,Indoor,,Medium,Winter
+Pinaceae,1135.0,Chinese Red Pine,3651.0,Plagiobothrys parishii I.M. Johnst.,2609.0,Large,Outdoor,,High,Autumn
+Caryophyllaceae,1039.0,Apetalous Catchfly,3245.0,Torilis arvensis (Huds.) Link,2830.0,Large,Outdoor,,Low,Spring
+Parmeliaceae,1129.0,Parmelinopsis,3641.0,Mirabilis alipes (S. Watson) Pilz,2955.0,Medium,Landscape,,Medium,Autumn
+Iridaceae,1088.0,Yellowleaf Iris,3485.0,Vitis aestivalis Michx. var. aestivalis,2841.0,Large,Outdoor,,High,Winter
+Brassicaceae,1027.0,Serpentine Bittercress,3202.0,Ipomopsis ramosa Al Schneid. & Bregar,2212.0,Large,Indoor,,Medium,Spring
+Fagaceae,1067.0,Hybrid Oak,3440.0,Crotalaria biflora L.,2892.0,Small,Indoor,,Medium,Spring
+Fabaceae,1066.0,Ticktrefoil,3427.0,Luculia intermedia Hutch.,2985.0,Medium,Outdoor,,High,Spring
+Ranunculaceae,1155.0,Colorado Buttercup,3779.0,Arabis fernaldiana Rollins var. fernaldiana,2610.0,Small,Outdoor,,Medium,Autumn
+Salicaceae,1164.0,Greenscale Willow,3852.0,Astragalus alpinus L. var. alpinus,2019.0,Medium,Indoor,,Medium,Autumn
+Flacourtiaceae,1068.0,Caloncoba,3443.0,Amberboa moschata (L.) DC.,2844.0,Large,Outdoor,,Medium,Spring
+Liliaceae,1098.0,Lilyturf,3528.0,Aspicilia contigua (Lynge) J.W. Thomson,2704.0,Small,Landscape,,Low,Autumn
+Chenopodiaceae,1041.0,Valley Saltbush,3267.0,Veronica persica Poir.,2087.0,Medium,Outdoor,,Low,Spring
+Lobariaceae,1102.0,Pseudocyphellaria Lichen,3547.0,Cetraria islandica (L.) Ach. ssp. crispiformis (Rasanen) Karnefelt,2449.0,Medium,Landscape,,Low,Spring
+Fabaceae,1066.0,Woolly Senna,3433.0,Dermatocarpon Eschw.,2778.0,Small,Landscape,,High,Autumn
+Portulacaceae,1147.0,Heckner's Lewisia,3760.0,Acacia notabilis F. Muell.,2579.0,Small,Outdoor,,Low,Spring
+Polygalaceae,1142.0,Crevajosa,3734.0,Echinocereus triglochidiatus Engelm.,2464.0,Small,Indoor,,Medium,Spring
+Hydrophyllaceae,1083.0,Northpark Phacelia,3472.0,Bastardia viscosa (L.) Kunth,2909.0,Medium,Landscape,,Medium,Summer
+Lamiaceae,1091.0,Dwarf False Pennyroyal,3492.0,Atriplex elegans (Moq.) D. Dietr. var. thornberi M.E. Jones,2931.0,Medium,Outdoor,,Low,Winter
+Rosaceae,1160.0,Oldfield Dewberry,3819.0,Thaumatococcus Benth.,2861.0,Medium,Landscape,,High,Autumn
+Acanthaceae,1000.0,Night And Afternoon,3005.0,Bunchosia glandulifera (Jacq.) Kunth,2132.0,Small,Outdoor,,High,Spring
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
